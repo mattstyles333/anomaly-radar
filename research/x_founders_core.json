@@ -1,0 +1,786 @@
+{
+  "metadata": {
+    "source": "X (Twitter) via Aside Browser (personal profile)",
+    "collectedAt": "2026-12-18",
+    "worker": "Worker 1 — Anomaly Founders & Core Team",
+    "accountCount": 6
+  },
+  "accounts": [
+    {
+      "displayName": "dax",
+      "handle": "@thdxr",
+      "realName": "Dax Raad",
+      "bio": "building @opencode at @anomalyco\nnot the ceo",
+      "role": "Co-founder / Core Engineer",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/1602333093485891584/mmVqjFNI_400x400.jpg",
+      "followerCount": 200837,
+      "website": null,
+      "posts": [
+        {
+          "productName": "darkline",
+          "summary": "RT of @anomalyco announcing darkline, a free open-source PDF viewer and editor.",
+          "date": "2026-12-18",
+          "tweetUrl": "https://x.com/thdxr/status/2133920031516062138",
+          "externalLinks": [
+            "https://t.co/a1gdxxsn8V"
+          ],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Blood Motion",
+          "summary": "Teases 'Bogle's Room of Requirement' quoting a 'blood motion man' video demo.",
+          "date": "2026-12-18",
+          "tweetUrl": "https://x.com/thdxr/status/2133722450735116289",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://pbs.twimg.com/amplify_video_thumb/2133604991151509504/img/1aa-1nX33XVejCFS.jpg"
+          ]
+        },
+        {
+          "productName": "Anomaly GPT-6.3 Astra Moon Landing Enhancement",
+          "summary": "Video demo showing Apollo moon landing footage enhanced with GPT-6.3 Astra alongside extracted astronaut conversation.",
+          "date": "2026-12-17",
+          "tweetUrl": "https://x.com/thdxr/status/2133674639612424636",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2133674309012897792/pl/u5b58DnUwNF_7-pa.m3u8?tag=29&v=cfc"
+          ]
+        },
+        {
+          "productName": "Blender + Baku + Blood Motion Workflow",
+          "summary": "Quotes walkthrough of how Blender + Baku + Blood Motion were used to produce a video, noting it was built with vanilla OpenCode + effort rather than a magic skill.",
+          "date": "2026-12-17",
+          "tweetUrl": "https://x.com/thdxr/status/2133569436355600390",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://pbs.twimg.com/amplify_video_thumb/2133568058429952000/img/pOYKfoiMwtotlL9K.jpg"
+          ]
+        },
+        {
+          "productName": "OpenCode Desktop (Rune + Blood Native Rewrite)",
+          "summary": "Details the no-Electron cross-platform native rewrite of OpenCode Desktop: built on Anomaly's Rust UI library Rune (now also using Blood), mostly built by a 23-year-old Australian engineer in one month.",
+          "date": "2026-12-17",
+          "tweetUrl": "https://x.com/thdxr/status/2133553786144657677",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Video Demo Post",
+          "summary": "Video clip shared on timeline.",
+          "date": "2026-12-17",
+          "tweetUrl": "https://x.com/thdxr/status/2133636987907109317",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://pbs.twimg.com/amplify_video_thumb/2133636698114256896/img/8SCH95FTupDl_f2k.jpg"
+          ]
+        },
+        {
+          "productName": "Blood (Programming Language & Compiler)",
+          "summary": "Status update on Anomaly's Blood compiler: running a bit behind (asking for a few months vs years for a language), internal team members only received access the prior week, and Anomaly never ships anything they haven't battle-tested internally.",
+          "date": "2026-12-16",
+          "tweetUrl": "https://x.com/thdxr/status/2133232709740998788",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Rootless Single-Binary Docker Build (in Blood)",
+          "summary": "Announces a faster Docker build reimplementation: runs rootless, single binary, no Docker-in-Docker needed, written in Blood.",
+          "date": "2026-12-16",
+          "tweetUrl": "https://x.com/thdxr/status/2133219262168785148",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Embeddable Library-First CLI Tools",
+          "summary": "Architectural note: all CLI tools Anomaly is building are structured as embeddable libraries with a thin CLI layer on top so everything can be embedded.",
+          "date": "2026-12-16",
+          "tweetUrl": "https://x.com/thdxr/status/2133237900926140579",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "ChinUp / Blood Community Game",
+          "summary": "Endorses community game built around @thdxr's Blood adventures ('this is actually a good game').",
+          "date": "2026-12-15",
+          "tweetUrl": "https://x.com/thdxr/status/2132945758697521570",
+          "externalLinks": [
+            "https://chinupgame.app"
+          ],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://pbs.twimg.com/amplify_video_thumb/2132876705828110337/img/xZxZBn-wM0BYBYBg.jpg"
+          ]
+        },
+        {
+          "productName": "Anomaly Inference Pricing",
+          "summary": "Announces popping the inference pricing bubble, starting with DeepSeek Flash and GLM 5.3 priced 60% lower than Fireworks/Baseten (seen via @adamdotdev RT).",
+          "date": "2026-11-22",
+          "tweetUrl": "https://x.com/thdxr/status/2124300277402444031",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        }
+      ],
+      "otherAnomalyMentions": [
+        "Bogle (Anomaly teammate — 'Bogle's Room of Requirement' / Blood Motion)",
+        "23-year-old Australian engineer (built most of native Rune OpenCode Desktop in 1 month)",
+        "Aiden (referenced in B300 GPU node procurement quote)",
+        "@opencode",
+        "@anomalyco"
+      ]
+    },
+    {
+      "displayName": "Jay",
+      "handle": "@jayair",
+      "realName": "Jay V",
+      "bio": "CEO @anomalyco @opencode",
+      "role": "Co-founder & CEO",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2035788426537254912/LvNpYSjQ_400x400.jpg",
+      "followerCount": 27000,
+      "website": null,
+      "posts": [
+        {
+          "productName": "OpenTUI / Rune / Psychoscript / Blood",
+          "summary": "Lists Anomaly's four core foundational tools/platforms: 'OpenTUI Rune Psychoscript Blood'.",
+          "date": "2026-12-17",
+          "tweetUrl": "https://x.com/jayair/status/2133539470213513431",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HZaVZKIaoAAlAJD?format=png&name=240x240"
+          ]
+        },
+        {
+          "productName": "Anomaly GPU Infrastructure",
+          "summary": "'For everybody asking how we get our GPUs' — GPU sourcing post with photo.",
+          "date": "2026-12-17",
+          "tweetUrl": "https://x.com/jayair/status/2133605791886094797",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HZv9gscWoAALxW0?format=jpg&name=small"
+          ]
+        },
+        {
+          "productName": "OpenCode 56T Daily Token Milestone",
+          "summary": "'Uhh 56T now apparently' — daily token throughput jumps to 56 trillion tokens/day.",
+          "date": "2026-12-16",
+          "tweetUrl": "https://x.com/jayair/status/2133060631360077847",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/amplify_video_thumb/2133038497334489088/img/UPBB3AIdz9Vt-E0p.jpg"
+          ]
+        },
+        {
+          "productName": "Anomaly Team Photos Update",
+          "summary": "'time to finally update our photos' — updated company/team portraits.",
+          "date": "2026-12-16",
+          "tweetUrl": "https://x.com/jayair/status/2133330576371507501",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HZsczEcXkAAB7D_",
+            "https://pbs.twimg.com/media/HZscz0GWUAEsFfQ"
+          ]
+        },
+        {
+          "productName": "Anomaly Model Targeting Video",
+          "summary": "'okay this was pretty funny' — meme video about Anomaly targeting models.",
+          "date": "2026-12-16",
+          "tweetUrl": "https://x.com/jayair/status/2133331570643669389",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2132947715780681728/pl/",
+            "https://pbs.twimg.com/amplify_video_thumb/2132947715780681728/img/iiUP-BZDAGswzOkQ.jpg"
+          ]
+        },
+        {
+          "productName": "YC Top Companies Ranking",
+          "summary": "'We are basically dead last on this list' — commentary on YC top companies ranking.",
+          "date": "2026-12-16",
+          "tweetUrl": "https://x.com/jayair/status/2133285481437958630",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HZrYhPWbIAEQkY9"
+          ]
+        },
+        {
+          "productName": "OpenCode 50T Daily Token Milestone",
+          "summary": "'Our first 50T token day' — celebrates hitting 50 trillion daily tokens.",
+          "date": "2026-12-15",
+          "tweetUrl": "https://x.com/jayair/status/2132656455824355724",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2132656442263932929/pl/A3YgF_iVuz6SDATS.m3u8?tag=29"
+          ]
+        },
+        {
+          "productName": "DeepSeek Agent Swarming",
+          "summary": "'FYI, swarming deepseeks wasn't just a meme' — confirms production DeepSeek swarm usage.",
+          "date": "2026-12-14",
+          "tweetUrl": "https://x.com/jayair/status/2132533347079569433",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "2026 Year Recap",
+          "summary": "'what a crazy year' — year-in-review image.",
+          "date": "2026-12-14",
+          "tweetUrl": "https://x.com/jayair/status/2132580162294141398",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HZhv7p_WIAA5fcf.jpg"
+          ]
+        }
+      ],
+      "otherAnomalyMentions": [
+        "@anomalyco",
+        "@opencode"
+      ]
+    },
+    {
+      "displayName": "Frank Wang",
+      "handle": "@fanjie",
+      "realName": "Frank Wang",
+      "bio": "@opencode | @anomalyco",
+      "role": "Co-founder / Core Engineer & Inference Infrastructure",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2122812541592072193/BQM0udmC_400x400.jpg",
+      "followerCount": 17402,
+      "website": null,
+      "posts": [
+        {
+          "productName": "OpenCode B300 DeepSeek Cluster",
+          "summary": "Explains quirky GPU procurement: OTF coach bought 16 B300 nodes from Aiden's high school friend to deploy DeepSeek ('nothing at opencode makes any sense').",
+          "date": "2026-12-16",
+          "tweetUrl": "https://x.com/fanjie/status/2133320092800950389",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "DeepSeek Flash Ultra Fast + Codemode",
+          "summary": "RT @adamhearn praising DeepSeek Flash Ultra Fast + full codemode.",
+          "date": "2026-12-16",
+          "tweetUrl": "https://x.com/fanjie/status/2133320566283346002",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "OpenCode Inference Team",
+          "summary": "'our inference team is getting dangerously good' — benchmark/metrics screenshot.",
+          "date": "2026-12-14",
+          "tweetUrl": "https://x.com/fanjie/status/2132357455292362913",
+          "externalLinks": [
+            "https://t.co/6iCBX9mSHu"
+          ],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HZenyqzW4AE8CYC.jpg"
+          ]
+        },
+        {
+          "productName": "50x DeepSeek Swarm",
+          "summary": "'yall zoomer have no idea what 50 deepseek feels like' — video demo.",
+          "date": "2026-12-14",
+          "tweetUrl": "https://x.com/fanjie/status/2132313054452887708",
+          "externalLinks": [
+            "https://t.co/asK0OUqWjx"
+          ],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/tweet_video/HZd_anwWAAEoqsI.mp4"
+          ]
+        },
+        {
+          "productName": "Baku (Warm Headless Blender in Psychoscript)",
+          "summary": "'no one at opencode works on opencode anymore' — quotes @kmdrfx launching Baku, warm headless Blender for agents with snapshots and rollback, written in Psychoscript.",
+          "date": "2026-12-13",
+          "tweetUrl": "https://x.com/fanjie/status/2132262494119084480",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2131824574715060224/pl/V_552JUDEgAMLrMN.m3u8?tag=29&v=53a"
+          ]
+        },
+        {
+          "productName": "OpenCode Go ($10 for $100 Economics)",
+          "summary": "Explains how $10 buys $100 of usage across 500k subscribers: (1) subsidy, (2) routing cheap spare inference capacity, (3) extreme inference optimization.",
+          "date": "2026-12-03",
+          "tweetUrl": "https://x.com/fanjie/status/2128576826515607970",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "GLM 5.4 on OpenCode Go",
+          "summary": "Asks for time to optimize inference and sort commercial licensing with Z.ai while quoting @opencode GLM 5.4 launch.",
+          "date": "2026-12-03",
+          "tweetUrl": "https://x.com/fanjie/status/2128571842768310558",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "OpenCode 45T Token Milestone",
+          "summary": "'45T on the turkey night' — Thanksgiving traffic chart.",
+          "date": "2026-11-28",
+          "tweetUrl": "https://x.com/fanjie/status/2126540234582327656",
+          "externalLinks": [
+            "https://t.co/UAbfgvjYdP"
+          ],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HYL8_GmXgAAWYMN.png"
+          ]
+        },
+        {
+          "productName": "In-House Model Teaser",
+          "summary": "'a few drinks in and the team thinks it can build a model'.",
+          "date": "2026-11-27",
+          "tweetUrl": "https://x.com/fanjie/status/2126197710785249405",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Kimi K3.1 Pro + DeepSeek V4.1 Orchestration (OpenCode Go)",
+          "summary": "Recommends Kimi K3.1 to orchestrate + DeepSeek V4.1 for sub-agents; quotes @opencode Kimi Phase 1 ($60 Kimi K3.1 Pro for $10 on OpenCode Go).",
+          "date": "2026-11-25",
+          "tweetUrl": "https://x.com/fanjie/status/2125474357522620544",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Antarctica Shipping Container Simulator",
+          "summary": "RT @anomalyco: 'ian is training to bike across antarctica so he made an antarctica simulator out of a shipping container'.",
+          "date": "2026-11-18",
+          "tweetUrl": "https://x.com/fanjie/status/2122891834968162576",
+          "externalLinks": [
+            "https://t.co/ztYOZ"
+          ],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Operation GLM Phase 1 ($100 -> $200 Quota)",
+          "summary": "Updates GLM 5.3 quota on OpenCode Go ($100 then $200 usage for $10).",
+          "date": "2026-11-17",
+          "tweetUrl": "https://x.com/fanjie/status/2122617150997414294",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        }
+      ],
+      "otherAnomalyMentions": [
+        "@kmdrfx (Baku creator, implied Anomaly/OpenCode team member: 'no one at opencode works on opencode anymore')",
+        "Ian (Antarctica simulator in a shipping container, via @anomalyco RT)",
+        "Aiden (referenced in 16x B300 GPU node purchase)",
+        "@JackJ2481",
+        "@adamhearn",
+        "@jayair",
+        "@opencode",
+        "@anomalyco"
+      ]
+    },
+    {
+      "displayName": "Adam",
+      "handle": "@adamdotdev",
+      "realName": "Adam Elmore",
+      "bio": "@opencode at @anomalyco",
+      "role": "Core Engineer / DevTools & DX",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/1723491276245377024/kKEQqE-8_400x400.jpg",
+      "followerCount": 45364,
+      "website": null,
+      "posts": [
+        {
+          "productName": "OpenCode Free DeepSeek V4.1 Flash 1214",
+          "summary": "RT @opencode: DeepSeek V4.1 Flash 1214 is now free in OpenCode.",
+          "date": "2026-12-15",
+          "tweetUrl": "https://x.com/opencode/status/2132832793633968634",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Anomaly Inference Pricing",
+          "summary": "RT @thdxr: popping the pricing bubble with DeepSeek Flash & GLM 5.3 priced 60% lower than Fireworks/Baseten.",
+          "date": "2026-11-22",
+          "tweetUrl": "https://x.com/thdxr/status/2124300277402444031",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "OpenCode Browse",
+          "summary": "RT @opencode: OpenCode Browse is now available — lets your agent control your real browser with your tabs, logins, and extensions.",
+          "date": "2026-11-07",
+          "tweetUrl": "https://x.com/opencode/status/2118908553255600580",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "textjs / console.log Doom",
+          "summary": "Prototype demo running Doom inside browser DevTools via console.log rendering ('Someone is going to be the first person to beat Doom in the devtools console').",
+          "date": "2026-11-03",
+          "tweetUrl": "https://x.com/adamdotdev/status/2117649259227197454",
+          "externalLinks": [
+            "https://t.co/fmJCGehDXs",
+            "https://t.co/7PxMML4UvY"
+          ],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2117649205900550144/pl/XIr6Ow4b7DLL-7jb.m3u8?tag=29&v=cfc"
+          ]
+        },
+        {
+          "productName": "OpenCode in Browser DevTools",
+          "summary": "Rebuilt OpenCode to run inside browser DevTools using console.log statements; includes a framework for console apps, a VS Code extension, and a Chrome DevTools extension.",
+          "date": "2026-11-02",
+          "tweetUrl": "https://x.com/adamdotdev/status/2117348728046846376",
+          "externalLinks": [
+            "https://t.co/7pozkDiGTF",
+            "https://t.co/kBKzwWohi"
+          ],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HWJVcQ7XoAATO3S.jpg"
+          ]
+        }
+      ],
+      "otherAnomalyMentions": [
+        "@opencode",
+        "@anomalyco",
+        "@thdxr",
+        "Anomaly company offsite (Nov 2026)"
+      ]
+    },
+    {
+      "displayName": "David Hill",
+      "handle": "@iamdavidhill",
+      "realName": "David Hill",
+      "bio": "Head of Design @opencode and @anomalyco • Previously @terminaldotshop and @laravel",
+      "role": "Head of Design",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/1498250817773895688/qagV4qOD_400x400.jpg",
+      "followerCount": 25129,
+      "website": "https://opencode.ai",
+      "posts": [
+        {
+          "productName": "OpenCode Prompt & Design Process Visual Summary",
+          "summary": "Shares a visual summary of his prompts and design process using OpenCode ('Nothing smart by me, everything smart coming from the model').",
+          "date": "2026-12-17",
+          "tweetUrl": "https://x.com/iamdavidhill/status/2133623898868416865",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://pbs.twimg.com/amplify_video_thumb/2133459970817437696/img/joj81G7GhzEUwTCQ?format=jpg&name=240x240"
+          ]
+        },
+        {
+          "productName": "OpenCode Personal Assistant Automation",
+          "summary": "Highlights using OpenCode as a personal assistant for daily automations.",
+          "date": "2026-12-17",
+          "tweetUrl": "https://x.com/iamdavidhill/status/2133613196711763981",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Commit Messages Visualization",
+          "summary": "Design visualization of OpenCode commit messages.",
+          "date": "2026-12-17",
+          "tweetUrl": "https://x.com/iamdavidhill/status/2133454815791370582",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "OpenCode Git History Visualization",
+          "summary": "Visual design demo exploring OpenCode's git history.",
+          "date": "2026-12-16",
+          "tweetUrl": "https://x.com/iamdavidhill/status/2133107530041622798",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "OpenCode 50T & 56T Token Milestones",
+          "summary": "'yesterday was our first 50T day / today was our first 56T day'.",
+          "date": "2026-12-16",
+          "tweetUrl": "https://x.com/iamdavidhill/status/2133056767290716291",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Generative Typeface in Blood (WASM + WebGPU)",
+          "summary": "Real-time generative typeface written in Blood, compiled to WebAssembly and rendered with WebGPU: every glyph is unique, stroke varies with typing speed, holding a key drips blood/ink, pausing refills, backspace smudges.",
+          "date": "2026-12-14",
+          "tweetUrl": "https://x.com/iamdavidhill/status/2132612539468955715",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "OpenMono",
+          "summary": "Maintenance update fixing minor reported issues in OpenMono (Anomaly/OpenCode custom monospace font).",
+          "date": "2026-12-12",
+          "tweetUrl": "https://x.com/iamdavidhill/status/2131769070240645462",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        }
+      ],
+      "otherAnomalyMentions": [
+        "@opencode",
+        "@anomalyco",
+        "@terminaldotshop"
+      ]
+    },
+    {
+      "displayName": "OpenCode",
+      "handle": "@opencode",
+      "realName": "OpenCode (Official)",
+      "bio": "Open source coding agent",
+      "role": "Official Flagship Product Account",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2112947466375192576/o5WKNyyk_400x400.jpg",
+      "followerCount": 258000,
+      "website": "https://opencode.ai",
+      "posts": [
+        {
+          "productName": "OpenCode Desktop (Native Rewrite)",
+          "summary": "Announces complete native rewrite of OpenCode Desktop with zero Electron for macOS, Windows, and Linux — faster feel and lower memory usage.",
+          "date": "2026-12-17",
+          "tweetUrl": "https://x.com/opencode/status/2133552919609778442",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "DeepSeek V4.1 Flash Fast 1214 (OpenCode Go, Pinned)",
+          "summary": "Pinned announcement: DeepSeek V4.1 Flash Fast 1214 now available in OpenCode Go.",
+          "date": "2026-12-15",
+          "tweetUrl": "https://x.com/opencode/status/2132967743993352201",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "OpenCode API (DeepSeek V4.1 Flash / Fast / Ultra Fast 1214)",
+          "summary": "Updates DeepSeek V4.1 Flash, Fast, and Ultra Fast to 1214 on OpenCode API; also makes DeepSeek V4.1 Flash 1214 free in OpenCode.",
+          "date": "2026-12-15",
+          "tweetUrl": "https://x.com/opencode/status/2132813611437314179",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "OpenCode Go Gifting",
+          "summary": "Launches ability to gift OpenCode Go subscriptions with promo video.",
+          "date": "2026-12-11",
+          "tweetUrl": "https://x.com/opencode/status/2131442151129018728",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://pbs.twimg.com/amplify_video_thumb/2131441885767954433/img/sd6gvIdGyGDhtqT7.jpg"
+          ]
+        },
+        {
+          "productName": "Google Ultra Plan Integration",
+          "summary": "Official support for Google Ultra plan in OpenCode, unlocking Gemini Neon, Hydrogen, Carbon, and Flash.",
+          "date": "2026-12-09",
+          "tweetUrl": "https://x.com/opencode/status/2130794494970769689",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "DeepSeek Flash Ultra Fast (OpenCode API)",
+          "summary": "Launches DeepSeek Flash Ultra Fast on OpenCode API.",
+          "date": "2026-12-09",
+          "tweetUrl": "https://x.com/opencode/status/2130716914465042700",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Meta Muse Ember 1.1 / SubQ Savant 1.4 / Tinsel Alpha",
+          "summary": "Series of free/stealth model drops in OpenCode: Meta Muse Ember 1.1 (agentic coding, Dec 8), SubQ Savant 1.4 (4M context multimodal, Dec 6), Tinsel Alpha (1M context multimodal, Dec 5).",
+          "date": "2026-12-08",
+          "tweetUrl": "https://x.com/opencode/status/2130354508513657010",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "OpenCode Go Model Drops (Step5, MiniMax M4, GLM 5.4, Kimi K3.1 Pro)",
+          "summary": "OpenCode Go bundles: Step5 ($60 for $10, Dec 7), MiniMax M4 (2.74T/66B 1M ctx, Dec 3), GLM 5.4 (Dec 3), Kimi K3.1 Pro ($60 for $10, Nov 25).",
+          "date": "2026-12-07",
+          "tweetUrl": "https://x.com/opencode/status/2129969714910884194",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "OpenCode Mobile (iPhone & Android)",
+          "summary": "Launches OpenCode Mobile ('your coding sessions on your phone') for iPhone and Android with launch video.",
+          "date": "2026-11-30",
+          "tweetUrl": "https://x.com/opencode/status/2127483593572139374",
+          "externalLinks": [
+            "https://t.co/jsa8ojPtpm"
+          ],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://pbs.twimg.com/amplify_video_thumb/2127483012266729472/img/wzx8c9um_LQZE9Z_.jpg"
+          ]
+        },
+        {
+          "productName": "OpenCode Data (AI Model Usage Rankings)",
+          "summary": "Publishes AI Model Usage Rankings showing Hy4 Flash reaching 125T tokens across 164.8K users in 2 weeks and Step5 (HungerG) hitting 9T tokens / 31.4K users in week 1.",
+          "date": "2026-11-30",
+          "tweetUrl": "https://x.com/opencode/status/2127442432409399313",
+          "externalLinks": [
+            "https://t.co/gmVlXUzRoK"
+          ],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HYYxbN7acAA6TCd?format=png&name=small",
+            "https://pbs.twimg.com/media/HYYrANubgAALe1e?format=png&name=small",
+            "https://pbs.twimg.com/media/HYCnvfSXIAAf-QI?format=png&name=small",
+            "https://pbs.twimg.com/card_img/2133923272475717632/uo8if2cN?format=jpg&name=small"
+          ]
+        },
+        {
+          "productName": "OpenCode Automations (OpenCode 2.4.0)",
+          "summary": "Launches Automations in OpenCode 2.4.0 (Nov 23) + video showcase (Nov 29): agents create scheduled or MCP-event-triggered automations running prompts, shell commands, or codemode scripts.",
+          "date": "2026-11-29",
+          "tweetUrl": "https://x.com/opencode/status/2127112496519528559",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://pbs.twimg.com/amplify_video_thumb/2127112183116906496/img/KXy0V2qiePaFG9bG.jpg"
+          ]
+        },
+        {
+          "productName": "OpenCode Rune",
+          "summary": "Early public preview of OpenCode Rune (github.com/anomalyco/opencode-rune), the next-generation native desktop client built on Anomaly's native app framework with embeddable Rune session crates and no Electron.",
+          "date": "2026-11-27",
+          "tweetUrl": "https://x.com/opencode/status/2126433856370638952",
+          "externalLinks": [
+            "https://t.co/p5kkCrjNae"
+          ],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/card_img/2131883624295182336/VPGBq1vi?format=jpg&name=small"
+          ]
+        },
+        {
+          "productName": "OpenCode Video Generation Tool",
+          "summary": "Adds native video generation tool to OpenCode with Grok Imagine and Gemini Omni via OpenCode Console.",
+          "date": "2026-11-25",
+          "tweetUrl": "https://x.com/opencode/status/2125737965871681587",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://pbs.twimg.com/amplify_video_thumb/2125736571961847808/img/Ncf7Rvxtpl4WoSVp.jpg"
+          ]
+        },
+        {
+          "productName": "Psychoscript",
+          "summary": "Extracts the runtime powering codemode into a standalone project (Psychoscript): no WebAssembly, executes JS directly with mid-execution pause/resume, Rust implementation underway for native app scripting.",
+          "date": "2026-11-25",
+          "tweetUrl": "https://x.com/opencode/status/2125702030832349374",
+          "externalLinks": [
+            "https://t.co/mAc26BRC0c"
+          ],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/card_img/2133304622249021440/hT-N6I4s?format=jpg&name=small"
+          ]
+        },
+        {
+          "productName": "OpenCode Console (Keyless OIDC Auth & Gemini 4 Neon)",
+          "summary": "Adds keyless OIDC authentication for CI/OIDC environments (Nov 21), Gemini 4 Neon availability (Nov 24), and 60% price cuts on GLM 5.3 & DeepSeek V4.1 Flash (Nov 21).",
+          "date": "2026-11-21",
+          "tweetUrl": "https://x.com/opencode/status/2124037654639468759",
+          "externalLinks": [
+            "https://t.co/FsyNAciDT1"
+          ],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/card_img/2131422313337765889/QbPRscSu?format=png&name=small"
+          ]
+        },
+        {
+          "productName": "OpenCode Browse",
+          "summary": "Launches OpenCode Browse, letting agents control the user's real browser with existing tabs, logins, and extensions (via @adamdotdev RT).",
+          "date": "2026-11-07",
+          "tweetUrl": "https://x.com/opencode/status/2118908553255600580",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        }
+      ],
+      "otherAnomalyMentions": [
+        "@anomalyco (GitHub org: anomalyco/opencode-rune)"
+      ]
+    }
+  ],
+  "discoveredTeamAndProjects": {
+    "additionalEmployeesAndCollaborators": [
+      {
+        "name": "Bogle",
+        "context": "Referenced by @thdxr ('Bogle's Room of Requirement') in connection with Blood Motion (2026-12-18)."
+      },
+      {
+        "name": "Ian",
+        "context": "Featured by @anomalyco (RT'd by @fanjie): training to bike across Antarctica using a homemade shipping-container Antarctica simulator (2026-11-18)."
+      },
+      {
+        "name": "Aiden",
+        "context": "Referenced by @fanjie & @thdxr in connection with sourcing 16 B300 GPU nodes for DeepSeek deployment (2026-12-16)."
+      },
+      {
+        "name": "23-year-old Australian engineer",
+        "context": "Credited by @thdxr for building most of the native Rune-based OpenCode Desktop rewrite in one month (2026-12-17)."
+      },
+      {
+        "name": "@kmdrfx",
+        "context": "Creator of Baku (warm headless Blender for agents in Psychoscript); quoted by @fanjie with 'no one at opencode works on opencode anymore' (2026-12-13)."
+      }
+    ],
+    "hiddenAndEcosystemProjects": [
+      "Blood — Anomaly's new systems programming language & compiler (used internally for Rune, rootless Docker build, and WASM+WebGPU generative typography)",
+      "Blood Motion — motion/video tooling paired with Blender + Baku",
+      "Rune (anomalyco/opencode-rune) — Rust cross-platform native UI framework replacing Electron, now integrating Blood",
+      "Psychoscript — standalone non-WASM pausable/resumable JS runtime extracted from codemode, with Rust port underway",
+      "OpenTUI — core Anomaly TUI framework (listed by @jayair alongside Rune, Psychoscript, Blood)",
+      "darkline — free open-source PDF viewer & editor announced by @anomalyco (2026-12-18)",
+      "Baku — warm headless Blender for agents with snapshots/rollback written in Psychoscript",
+      "OpenMono — custom monospace typeface maintained by David Hill",
+      "OpenCode Mobile — iPhone & Android companion app for coding sessions",
+      "OpenCode Browse — real-browser agent control with user tabs, logins, and extensions",
+      "OpenCode Data — AI Model Usage Rankings dashboard",
+      "OpenCode DevTools / textjs — console.log renderer running OpenCode & Doom in browser DevTools",
+      "Rootless Single-Binary Docker Build — faster no-DinD Docker build tool written in Blood",
+      "Anomaly Custom Inference Infrastructure — 16x B300 clusters, 50T–56T daily tokens, 60% cheaper DeepSeek/GLM serving"
+    ]
+  }
+}

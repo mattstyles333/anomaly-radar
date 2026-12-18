@@ -1,0 +1,711 @@
+{
+  "generatedAt": "2026-12-18T23:35:00+09:00",
+  "source": "X (Twitter) via Aside MCP personal profile",
+  "worker": "Worker 2 — Anomaly (@anomalyco) Labs & Systems Builders",
+  "accounts": [
+    {
+      "displayName": "Kit Langton",
+      "handle": "@kitlangton",
+      "bio": "Over 9,000x Developer ⋅ 𝚘𝚙𝚎𝚗𝚌𝚘𝚍𝚎 ⋅ 𝚋𝚕𝚘𝚘𝚍",
+      "role": "Systems & Language Builder at Anomaly (@anomalyco / OpenCode). Creator of Blood, Hex, Spaceman, and Blood ecosystem tools.",
+      "location": "San Francisco, CA",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2132049343385628672/_JpV9mo1_400x400.jpg",
+      "followerCount": "37,000 (3.7만)",
+      "website": "https://kitlangton.com",
+      "confirmedAtAnomaly": {
+        "confirmed": true,
+        "evidence": "Bio lists '𝚘𝚙𝚎𝚗𝚌𝚘𝚍𝚎 ⋅ 𝚋𝚕𝚘𝚘𝚍'; posted 'before / after joining @anomalyco' (2026-12-14, https://x.com/kitlangton/status/2132571847732629726); announced Blood repo at https://github.com/anomalyco/blood (2026-12-12); hosts Hex at https://anoma.ly/hex and https://anoma.ly/hex/skill.md."
+      },
+      "products": [
+        {
+          "productName": "Blood",
+          "summary": "Safe systems programming language with zero unsafe, typed effect system, metaprogramming, zero-cost worktrees, semantic merging, and content-addressed code stored in SQLite; claims to be faster than Rust. Self-hosted repo at anomalyco/blood; also compiles to Blood WASM (used to synthesize per-package audio jingles in real time).",
+          "date": "2026-11-07",
+          "tweetUrl": "https://x.com/kitlangton/status/2119137520529375499",
+          "externalLinks": [
+            "https://blood-lang.org/",
+            "https://github.com/anomalyco/blood"
+          ],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/card_img/2131451266064916480/X3c3ti8L?format=png&name=small",
+            "https://pbs.twimg.com/card_img/2131954918961676289/P_JSaTge?format=jpg&name=small"
+          ]
+        },
+        {
+          "productName": "Blood CLI Suite (bgrep, bdu, bfd, bawk, bjq)",
+          "summary": "Five safe systems CLI tools written in Blood benchmarked faster and lower-memory than top Rust counterparts: bgrep (ripgrep-compatible search), bdu (1.12x faster than dua, 12.6x less RAM than dust), bfd (1.88x faster than fd, 3.58x less RAM), bawk (3.04x faster than best competitor), and bjq.",
+          "date": "2026-12-11",
+          "tweetUrl": "https://x.com/kitlangton/status/2131451823701872902",
+          "externalLinks": [
+            "https://blood-lang.org/?v=2",
+            "https://blood-lang.org/bgrep"
+          ],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/card_img/2131451266064916480/X3c3ti8L?format=png&name=small",
+            "https://pbs.twimg.com/card_img/2133717164528173056/Vn4NqSTO?format=png&name=small"
+          ]
+        },
+        {
+          "productName": "Blood Motion",
+          "summary": "3D / VFX / motion graphics generation engine built in the Blood stack, used by Kit for his 3D posts and widely used across Anomaly (e.g. Ryan Vogel and gsimone).",
+          "date": "2026-12-15",
+          "tweetUrl": "https://x.com/kitlangton/status/2132885807459713304",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://pbs.twimg.com/amplify_video_thumb/2132745604233310208/img/Et5Q961cE1Zq8-L8?format=jpg&name=120x120"
+          ]
+        },
+        {
+          "productName": "Blood Rune",
+          "summary": "Native UI / app framework built on Blood + Rune, nearing release ('putting finishing touches on it'). Also powers Blood Hex and Ryan Vogel's Crypt rewrite.",
+          "date": "2026-12-15",
+          "tweetUrl": "https://x.com/kitlangton/status/2132731851055976615",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "blood-gpu",
+          "summary": "Real-time WebGPU + Blood graphics engine ('before / after joining @anomalyco' quoting 'blood-gpu, real time webgpu+blood').",
+          "date": "2026-12-14",
+          "tweetUrl": "https://x.com/kitlangton/status/2132571847732629726",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "blood render / bloodner",
+          "summary": "3D rendering and Blender-like 3D tooling experiments written in Blood ('blood render progress', 'bloodner is coming along well').",
+          "date": "2026-12-14",
+          "tweetUrl": "https://x.com/kitlangton/status/2132403765529776320",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Hex (and Blood Hex)",
+          "summary": "Free local voice dictation app (Mac, Windows, Linux) with a tiny non-LLM tagger cleanup model (removes filler words, stutters, self-corrections with zero hallucination), an 'annotate' mode, and 100% agent-controllable CLI exposed via skill.md. Also being rebuilt as Blood Hex in Blood Rune.",
+          "date": "2026-12-10",
+          "tweetUrl": "https://x.com/kitlangton/status/2130938000846807366",
+          "externalLinks": [
+            "https://anoma.ly/hex/",
+            "https://anoma.ly/hex/skill.md"
+          ],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Spaceman",
+          "summary": "macOS tiling window manager with stable logical windows, 3+ monitor support (v0.3.3), and CLI workspace assignment (`spaceman workspaces assign`, `spaceman displays`).",
+          "date": "2026-11-23",
+          "tweetUrl": "https://x.com/kitlangton/status/2124985443691499543",
+          "externalLinks": [
+            "https://anoma.ly/spaceman"
+          ],
+          "mediaType": "none",
+          "mediaUrls": []
+        }
+      ],
+      "otherAnomalyMentions": [
+        {
+          "type": "organization",
+          "name": "Anomaly",
+          "handle": "@anomalyco",
+          "context": "Posted 'before / after joining @anomalyco' and hosts Blood repo under github.com/anomalyco/blood and Hex under anoma.ly/hex.",
+          "tweetUrl": "https://x.com/kitlangton/status/2132571847732629726"
+        },
+        {
+          "type": "project",
+          "name": "Rune",
+          "handle": null,
+          "context": "Referenced Anomaly's spooky naming theme ('hex, rune, etc.') and Blood Rune.",
+          "tweetUrl": "https://x.com/kitlangton/status/2131184999621853545"
+        },
+        {
+          "type": "project",
+          "name": "OpenCode",
+          "handle": "@opencode",
+          "context": "Listed in bio ('𝚘𝚙𝚎𝚗𝚌𝚘𝚍𝚎 ⋅ 𝚋𝚕𝚘𝚘𝚍').",
+          "tweetUrl": null
+        }
+      ]
+    },
+    {
+      "displayName": "vogel",
+      "handle": "@ryanvogel",
+      "bio": "@anomalyco\n\nhttps://youtube.com/@vogeldev",
+      "role": "Builder / Systems & Desktop App Engineer at Anomaly (@anomalyco / OpenCode). Creator of Nightmail, Crypt, IsoCast, and Graft.",
+      "location": "Florida",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2122739480096329729/tYFWBSKq_400x400.jpg",
+      "followerCount": "28,395 (2.8만)",
+      "website": "https://ryan.ceo",
+      "confirmedAtAnomaly": {
+        "confirmed": true,
+        "evidence": "Bio explicitly states '@anomalyco'; tweeted 'projects currently being worked on at @anomalyco: obliterator, banshee, isocast, isotake, rebase, secops' (2026-10-24); praised Anomaly's internal stack (OpenCode, Deadbolt, Rune, IsoCast) and Anomaly Slack."
+      },
+      "products": [
+        {
+          "productName": "Nightmail",
+          "summary": "Email platform ('Nightmail: email, finally fixed') supporting outbound SMTP + IMAP, multi-domain personal inbox management, forwarded replies from a single non-Nightmail inbox, and BYO AWS login (pay AWS directly while Nightmail features are free). Open-sourced under anomalyco/nightmail.",
+          "date": "2026-12-03",
+          "tweetUrl": "https://x.com/ryanvogel/status/2128639226845577408",
+          "externalLinks": [
+            "https://github.com/anomalyco/nightmail",
+            "https://nightmail.dev"
+          ],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://pbs.twimg.com/amplify_video_thumb/2128638807045988352/img/8kVN8P6N6UFbx8OD.jpg",
+            "https://pbs.twimg.com/card_img/2133284321431597056/qN5vqMrI?format=jpg&name=small"
+          ]
+        },
+        {
+          "productName": "Crypt",
+          "summary": "Local-first, agent-first mail client ('Crypt: your mail, on your machines') shipping with IMAP by default for Gmail (checking every minute) plus iCloud/generic IMAP, automatic action notes on emails requiring follow-up, currently being rewritten in Blood Rune.",
+          "date": "2026-12-11",
+          "tweetUrl": "https://x.com/ryanvogel/status/2131460791195070615",
+          "externalLinks": [
+            "https://anoma.ly/crypt"
+          ],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HZxlI-7WoAAW6jx?format=png&name=small",
+            "https://pbs.twimg.com/media/HZmDMWZXEAEvs3h?format=png&name=small"
+          ]
+        },
+        {
+          "productName": "Blood Motion (demos & VFX experiments)",
+          "summary": "VFX / 3D motion video demos created '100% by opencode' using Blood Motion (one-shot VFX prompts, window reflections, final + breakdown videos).",
+          "date": "2026-12-15",
+          "tweetUrl": "https://x.com/ryanvogel/status/2132845304026186206",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2132845212619673600/pl/6wKlq8zfWHacXA3t.m3u8?tag=29&v=cfc",
+            "https://pbs.twimg.com/amplify_video_thumb/2133604991151509504/img/1aa-1nX33XVejCFS.jpg",
+            "https://pbs.twimg.com/amplify_video_thumb/2132845212619673600/img/36em28vb3iCSoMYO?format=jpg&name=240x240",
+            "https://pbs.twimg.com/media/HZmuvWHWwAAJ7xf?format=jpg&name=small"
+          ]
+        },
+        {
+          "productName": "Graft",
+          "summary": "GitHub Desktop rebuilt 1:1 in Rust with Rune; shared as an unpolished one-shot experiment under anomalyco/graft.",
+          "date": "2026-12-02",
+          "tweetUrl": "https://x.com/ryanvogel/status/2128156072149950627",
+          "externalLinks": [
+            "https://github.com/anomalyco/graft"
+          ],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/card_img/2133238507942318080/Wn2R60oZ?format=jpg&name=small"
+          ]
+        },
+        {
+          "productName": "IsoCast",
+          "summary": "Free, open-source macOS OBS alternative (recording each source as its own file) with a reusable video encoder shared across Anomaly projects and a native OpenCode diagnostic helper.",
+          "date": "2026-10-22",
+          "tweetUrl": "https://x.com/ryanvogel/status/2113332877433639264",
+          "externalLinks": [
+            "https://isocast.com"
+          ],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HWTsxe6WQAAtHG2?format=jpg&name=small",
+            "https://pbs.twimg.com/media/HVaBuRnXcAA7-Sd?format=jpg&name=small"
+          ]
+        },
+        {
+          "productName": "Hark (paging setup for Nightmail)",
+          "summary": "Critical infrastructure/email alerting using Hark paging with Apple Critical Alerts to wake Ryan up for Nightmail incidents.",
+          "date": "2026-12-07",
+          "tweetUrl": "https://x.com/ryanvogel/status/2129738632080625754",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HY5Z_8aWsAAVxli?format=jpg&name=small",
+            "https://pbs.twimg.com/amplify_video_thumb/2129716924305027072/img/-W495x_yIJ62K9us?format=jpg&name=240x240"
+          ]
+        }
+      ],
+      "otherAnomalyMentions": [
+        {
+          "type": "project",
+          "name": "obliterator, banshee, isocast, isotake, rebase, secops",
+          "handle": null,
+          "context": "Listed as active projects being worked on at @anomalyco in a teaser post.",
+          "tweetUrl": "https://x.com/ryanvogel/status/2114043743355682823"
+        },
+        {
+          "type": "project",
+          "name": "Deadbolt, Rune, OpenCode (auth & client/server)",
+          "handle": "@opencode",
+          "context": "Described Anomaly's shared internal ecosystem: OpenCode auth + client/server architecture, Deadbolt sync, Rune UI library, and IsoCast video encoder.",
+          "tweetUrl": "https://x.com/ryanvogel/status/2116176238318682551"
+        },
+        {
+          "type": "project",
+          "name": "iOS OpenCode & Hex",
+          "handle": null,
+          "context": "Mentioned compiling isocast, iOS OpenCode, Hex, and Rust projects on his Mac Studio.",
+          "tweetUrl": "https://x.com/ryanvogel/status/2123799260076601813"
+        },
+        {
+          "type": "project",
+          "name": "Blood Rune",
+          "handle": null,
+          "context": "Rewriting Crypt in Blood Rune.",
+          "tweetUrl": "https://x.com/ryanvogel/status/2133696103287771446"
+        }
+      ]
+    },
+    {
+      "displayName": "kmdr",
+      "handle": "@kmdrfx",
+      "bio": "opentui/opencode @anomalyco\n\nStaff Software Chef, Father, husband",
+      "role": "Staff Software Engineer ('Staff Software Chef') at Anomaly (@anomalyco). Real name: Sebastian Herrlinger. Creator of OpenTUI, Baku, Darkline, and Bon Voyage.",
+      "location": "Berlin",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2070178240694521857/NZfpt39V_400x400.jpg",
+      "followerCount": "9,130",
+      "website": null,
+      "confirmedAtAnomaly": {
+        "confirmed": true,
+        "evidence": "Bio states 'opentui/opencode @anomalyco'; posted about Anomaly offsite (2026-11-11), 'The situation at Anomaly headquarters is dire. Kit needs to get some sleep.' (2026-12-17), optimizing the Blood self-hosting compiler, and shipping OpenCode session fork-awareness."
+      },
+      "products": [
+        {
+          "productName": "Baku",
+          "summary": "Warm, headless Blender for AI agents with snapshots and exact rollback where agents write Psychoscript instead of Python. Launched 2026-12-12; v0.6.1 added Windows & multi-agent production tools; v0.7.0 (2026-12-16) added native 3D GPU fluid simulation (148-563x faster than Manta, 4-phase mixing, OpenVDB, foam), full native video editing & audio DSP, 3D clipping/UV stretch linting, and cross-OS P2P Cycles render farm.",
+          "date": "2026-12-12",
+          "tweetUrl": "https://x.com/kmdrfx/status/2131825649447043423",
+          "externalLinks": [
+            "https://anoma.ly/baku"
+          ],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://pbs.twimg.com/amplify_video_thumb/2133030999025983488/img/LeDj9os3GbpETesL?format=jpg&name=small",
+            "https://pbs.twimg.com/amplify_video_thumb/2131824574715060224/img/aRxxTuy09-KMzzWv?format=jpg&name=small",
+            "https://pbs.twimg.com/amplify_video_thumb/2133429933191938048/img/wPk1WXhy9N4bR1Je?format=jpg&name=small",
+            "https://pbs.twimg.com/card_img/2133617535581040640/pXM7KVnz?format=jpg&name=small"
+          ]
+        },
+        {
+          "productName": "OpenTUI (and @opentui/keymap)",
+          "summary": "Zig + TypeScript terminal UI framework powering OpenCode (and used by OmGhostty's 1.5MB native Zig installer). Includes maintained @opentui/keymap package enabling rich Vim/plugin keybindings in OpenCode 2.",
+          "date": "2026-08-25",
+          "tweetUrl": "https://x.com/kmdrfx/status/2092244568070566116",
+          "externalLinks": [
+            "https://github.com/anomalyco/opentui/issues",
+            "https://www.npmjs.com/package/@opentui/keymap",
+            "https://opentui.com/"
+          ],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://pbs.twimg.com/amplify_video_thumb/2092066539298054144/img/7y1xc-wSFWn8Xw9u?format=jpg&name=240x240"
+          ]
+        },
+        {
+          "productName": "Darkline",
+          "summary": "100% free, open-source native PDF viewer and editor working across Mac, Linux, Windows, Web, and MCP ('Goodbye Adobe'). Announced open-source by @anomalyco on 2026-12-18 (built by kommander/kmdr).",
+          "date": "2026-12-18",
+          "tweetUrl": "https://x.com/anomalyco/status/2133918292561789087",
+          "externalLinks": [
+            "https://anoma.ly/darkline"
+          ],
+          "mediaType": "video",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Bon Voyage",
+          "summary": "Multiplayer travel game/experience built during the flight to the Anomaly offsite using plane Starlink Wi-Fi.",
+          "date": "2026-11-11",
+          "tweetUrl": "https://x.com/kmdrfx/status/2120320943415341414",
+          "externalLinks": [
+            "https://bonvoyage.game/"
+          ],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://pbs.twimg.com/amplify_video_thumb/2120320909726666752/img/T5I43D8YfKSQ1baN?format=jpg&name=small",
+            "https://pbs.twimg.com/card_img/2133018849830166528/E8H2CpJy?format=png&name=small"
+          ]
+        },
+        {
+          "productName": "OpenCode (fork-aware sessions plugin & mobile/cloud workflows)",
+          "summary": "Built internal fork-awareness plugin and fork hook for OpenCode sessions so forked sessions don't interfere with parent sessions; also builds OpenCode 2.0 SDK/TUI and mobile thumb-first cloud agent workflows.",
+          "date": "2026-11-11",
+          "tweetUrl": "https://x.com/kmdrfx/status/2120435471461372350",
+          "externalLinks": [
+            "https://anoma.ly/notes/opencode-2-0/",
+            "https://apps.apple.com/us/app/opencode/id6788226734"
+          ],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HYN_L8kWEAA3HZj?format=png&name=360x360"
+          ]
+        },
+        {
+          "productName": "Boo",
+          "summary": "Project listed alongside OpenTUI, Cloud Agents, and OpenCode as a topic for his X/Twitch developer stream.",
+          "date": "2026-09-14",
+          "tweetUrl": "https://x.com/kmdrfx/status/2099641750532874418",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": []
+        }
+      ],
+      "otherAnomalyMentions": [
+        {
+          "type": "employee",
+          "name": "Kit Langton",
+          "handle": "@kitlangton",
+          "context": "Posted video 'The situation at Anomaly headquarters is dire. Kit needs to get some sleep.' and joked about bankrupting the company optimizing the Blood self-hosting compiler.",
+          "tweetUrl": "https://x.com/kmdrfx/status/2133496953828700294"
+        },
+        {
+          "type": "employee",
+          "name": "Dax Raad",
+          "handle": "@thdxr",
+          "context": "Posted 'Dax is taking the day off today.'",
+          "tweetUrl": "https://x.com/kmdrfx/status/2123433175355666568"
+        },
+        {
+          "type": "project",
+          "name": "Blood (self-hosting compiler)",
+          "handle": null,
+          "context": "Helped optimize the Blood self-hosting compiler ('So to optimize the blood self hosting compiler I may have accidentally bankrupted the company. Worth it.') and posted 'blood is the new GTA6'.",
+          "tweetUrl": "https://x.com/kmdrfx/status/2120331553947455923"
+        },
+        {
+          "type": "project",
+          "name": "Psychoscript",
+          "handle": null,
+          "context": "Baku uses James Long's Psychoscript as the agent scripting language driving Blender.",
+          "tweetUrl": "https://x.com/kmdrfx/status/2131825649447043423"
+        },
+        {
+          "type": "project",
+          "name": "OpenCode iOS",
+          "handle": "@opencode",
+          "context": "Quoted launch of OpenCode for iOS on App Store (id6788226734).",
+          "tweetUrl": "https://x.com/kmdrfx/status/2126780113291186531"
+        }
+      ]
+    },
+    {
+      "displayName": "James Long",
+      "handle": "@jlongster",
+      "bio": "work at @opencode. prev @stripe, maker of @actualbudget, @mozilla. also started prettier.",
+      "role": "Systems & Runtime Engineer at Anomaly / OpenCode (@opencode). Creator of Tear, PsychoScript, Grim, Actual Budget, and Prettier.",
+      "location": "Richmond, VA",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2120597132834930688/z_TbYJRF_400x400.jpg",
+      "followerCount": "34,173 (3.4만)",
+      "website": "https://jlongster.com",
+      "confirmedAtAnomaly": {
+        "confirmed": true,
+        "evidence": "Bio says 'work at @opencode'; open-sourced Tear under https://github.com/anomalyco/tear and quoted @anomalyco's Tear launch post + @thdxr (Dax); extracted PsychoScript from OpenCode's codemode; ships OpenCode subagent_join and TUI improvements."
+      },
+      "products": [
+        {
+          "productName": "Tear",
+          "summary": "Open-source deterministic simulation and model-based testing tool under anomalyco/tear. Runs programs in simulated environments and speaks/proxies the MySQL protocol to reorder valid statements and inject faults, finding consistency bugs without a formal specification.",
+          "date": "2026-12-10",
+          "tweetUrl": "https://x.com/jlongster/status/2131110838581027025",
+          "externalLinks": [
+            "https://github.com/anomalyco/tear"
+          ],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://pbs.twimg.com/amplify_video_thumb/2131077079256977409/img/iYvN9IbTZT4LxysJ.jpg",
+            "https://pbs.twimg.com/amplify_video_thumb/2131503030876930048/img/rOuVBDz3-Gg0BuY8.jpg",
+            "https://video.twimg.com/amplify_video/2131077079256977409/pl/avc1/640x360/FfVBws9QO3MOf7pq.m3u8",
+            "https://video.twimg.com/amplify_video/2131503030876930048/vid/avc1/12000/15000/480x270/10GyH1ibSsFBe9dl.m4s"
+          ]
+        },
+        {
+          "productName": "PsychoScript",
+          "summary": "Confined, lightweight JavaScript runtime & bytecode VM (no WebAssembly) extracted from OpenCode's codemode that can pause and resume mid-execution, plus a Rust port for embedding JS scripting in native apps (also adopted by kmdr's Baku).",
+          "date": "2026-11-25",
+          "tweetUrl": "https://x.com/jlongster/status/2125705548020543902",
+          "externalLinks": [
+            "https://psychoscript.com",
+            "https://jamesbox.exe.xyz/vmblog/"
+          ],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Grim",
+          "summary": "A place to think with your agents: markdown editor, shared filesystem, hosted git, and interactive agent execution with feedback and output inspection.",
+          "date": "2026-10-31",
+          "tweetUrl": "https://x.com/jlongster/status/2116574586045428063",
+          "externalLinks": [
+            "https://grimnotes.app/"
+          ],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "OpenCode subagent_join & TUI",
+          "summary": "Flag-gated OpenCode feature (`subagent_join`) allowing subagents to decide when to report back, wait for background work, and ignore long-lived servers; plus OpenCode TUI design improvements.",
+          "date": "2026-12-17",
+          "tweetUrl": "https://x.com/jlongster/status/2133640717981385197",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://pbs.twimg.com/amplify_video_thumb/2133640092874870784/img/wkWsrN_rOlgolpTq.jpg"
+          ]
+        },
+        {
+          "productName": "Unnamed Systems Understanding Library",
+          "summary": "A small library James is building 'to help you understand systems', demonstrated in a 30-second video.",
+          "date": "2026-12-17",
+          "tweetUrl": "https://x.com/jlongster/status/2133650410921415082",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://pbs.twimg.com/amplify_video_thumb/2133649977343705089/img/4Y-vxokis4uIssT_.jpg"
+          ]
+        },
+        {
+          "productName": "Lightfall",
+          "summary": "Interactive black-hole visualization created with Astra 6.3 in a few prompts and published on jlongster.com.",
+          "date": "2026-12-12",
+          "tweetUrl": "https://x.com/jlongster/status/2131788864054600087",
+          "externalLinks": [
+            "https://jlongster.com/"
+          ],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://pbs.twimg.com/amplify_video_thumb/2131788490111119360/img/52mDt9yuKsLy81Hz.jpg",
+            "https://pbs.twimg.com/card_img/2131782940040556546/Mds53xWH?format=jpg&name=small"
+          ]
+        },
+        {
+          "productName": "Actual Budget (prior work)",
+          "summary": "Local-first personal finance app credited in bio (@actualbudget).",
+          "date": null,
+          "tweetUrl": null,
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Prettier (prior work)",
+          "summary": "Code formatter credited in bio ('also started prettier').",
+          "date": null,
+          "tweetUrl": null,
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        }
+      ],
+      "otherAnomalyMentions": [
+        {
+          "type": "organization",
+          "name": "Anomaly",
+          "handle": "@anomalyco",
+          "context": "Quoted @anomalyco on 'tear is now open source' (2026-12-10).",
+          "tweetUrl": "https://x.com/jlongster/status/2131110838581027025"
+        },
+        {
+          "type": "employee",
+          "name": "Dax Raad",
+          "handle": "@thdxr",
+          "context": "Quoted @thdxr discussing having agents stress-test OpenCode under diverse conditions over ~6 months.",
+          "tweetUrl": "https://x.com/jlongster/status/2131110838581027025"
+        },
+        {
+          "type": "project",
+          "name": "OpenCode",
+          "handle": "@opencode",
+          "context": "Employer; extracted PsychoScript from OpenCode codemode and quoted OpenCode DeepSeek agent swarm.",
+          "tweetUrl": "https://x.com/jlongster/status/2125705548020543902"
+        }
+      ]
+    },
+    {
+      "displayName": "Adam Hearn",
+      "handle": "@adamhearn",
+      "bio": "software engineer, functional programmer, husband, Christian. Making effect systems the default",
+      "role": "Software Engineer at Anomaly (@anomalyco), working on OpenCode, Wrath, and internal Blood/compiler experiments.",
+      "location": "Newport Beach, CA",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/1857824460159725568/KKGWrwlN_400x400.jpg",
+      "followerCount": "1,969",
+      "website": "https://hearn.ai",
+      "confirmedAtAnomaly": {
+        "confirmed": true,
+        "evidence": "Pinned post (2026-11-30, https://x.com/adamhearn/status/2127460874495656359): \"I've joined @anomalyco, making @opencode the best place to build.\" Subsequent posts reference 'anomaly slack', 'blood is leaking everywhere at anomaly', and 'a second compiler has just hit the anomaly slack'."
+      },
+      "products": [
+        {
+          "productName": "OpenCode",
+          "summary": "Core product Adam joined Anomaly to build; highlighted DeepSeek 4.1 Flash token efficiency on opencode free/go/api, full codemode, and `opencode serve` handling multiple agents in one server process.",
+          "date": "2026-11-30",
+          "tweetUrl": "https://x.com/adamhearn/status/2127460874495656359",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2127460746640728064/pl/aSX3PTcz_BWyEPIN.m3u8?tag=29&v=20c",
+            "https://pbs.twimg.com/amplify_video_thumb/2127460746640728064/img/l6d2Nx2Uj7hhyfa7.jpg"
+          ]
+        },
+        {
+          "productName": "Wrath",
+          "summary": "Upcoming Anomaly tool teased by Adam ('wrath is coming soon to fix this') in response to spawning too many separate OpenCode server processes.",
+          "date": "2026-12-17",
+          "tweetUrl": "https://x.com/adamhearn/status/2133575876277367190",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Blood2 / Blood3 & Second Internal Compiler",
+          "summary": "Internal bootstrapped compiler iterations at Anomaly ('blood is leaking everywhere at anomaly', 'blood2 achieved internally', 'Blood3 achieved internally', 'a second compiler has just hit the anomaly slack', 'rust was too slow. Its bootstrapped').",
+          "date": "2026-12-16",
+          "tweetUrl": "https://x.com/adamhearn/status/2133677493605556636",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HZxYWDMaoAAf13c.jpg"
+          ]
+        }
+      ],
+      "otherAnomalyMentions": [
+        {
+          "type": "organization",
+          "name": "Anomaly",
+          "handle": "@anomalyco",
+          "context": "Joined @anomalyco on 2026-11-30 to work on @opencode; frequently references Anomaly Slack.",
+          "tweetUrl": "https://x.com/adamhearn/status/2127460874495656359"
+        },
+        {
+          "type": "employee",
+          "name": "Kit Langton",
+          "handle": "@kitlangton",
+          "context": "Joked 'should i post the compiler before kit?' referencing Kit Langton's Blood compiler.",
+          "tweetUrl": "https://x.com/adamhearn/status/2133079413260705855"
+        },
+        {
+          "type": "project",
+          "name": "Blood",
+          "handle": null,
+          "context": "Multiple posts on Blood / Blood2 / Blood3 compiler milestones internally at Anomaly.",
+          "tweetUrl": "https://x.com/adamhearn/status/2133037007538679956"
+        }
+      ]
+    },
+    {
+      "displayName": "gsimone",
+      "handle": "@Gsimone",
+      "bio": "Product Eng",
+      "role": "Product Engineer & Game/Graphics Builder (Italy). Heavily builds on Anomaly's Blood & Rune stack (blood-gpu, blood-motion, blood-blood, OpenCode Rune) and collaborates in the same coding-agent team/Slack.",
+      "location": "Italy",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2104871044322316288/xE-daY_Q_400x400.jpg",
+      "followerCount": "8,473",
+      "website": "https://github.com/gsimone",
+      "confirmedAtAnomaly": {
+        "confirmed": false,
+        "evidence": "X profile bio ('Product Eng') and scrolled posts do not explicitly name Anomaly or @anomalyco. However, strong circumstantial links: works on a coding-agent team with internal Slack, actively builds with blood-gpu / blood-motion / Baku / OpenCode Rune, praised @LukeParkerDev's instant OpenCode Rune updates, and quoted @ryanvogel and @kmdrfx."
+      },
+      "products": [
+        {
+          "productName": "Parabox",
+          "summary": "Small Sokoban puzzle game (max 10 mechanics, 4 environments so far) built in blood-gpu, planned for PC and mobile.",
+          "date": "2026-12-17",
+          "tweetUrl": "https://x.com/Gsimone/status/2133654525068357653",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2133654175653232640/pl/gQy4ikfGTx41oPpF.m3u8?tag=29",
+            "https://pbs.twimg.com/amplify_video_thumb/2133654175653232640/img/MzswGeJ-MWIN6j3X.jpg"
+          ]
+        },
+        {
+          "productName": "blood-gpu (usage / game engine work)",
+          "summary": "Graphics/game engine used to build Parabox.",
+          "date": "2026-12-17",
+          "tweetUrl": "https://x.com/Gsimone/status/2133654525068357653",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2133654175653232640/pl/gQy4ikfGTx41oPpF.m3u8?tag=29"
+          ]
+        },
+        {
+          "productName": "blood-motion (character animation with Blender & Baku)",
+          "summary": "Character video combining blood-motion, Blender, and Baku with mocap + experimental IK.",
+          "date": "2026-12-17",
+          "tweetUrl": "https://x.com/Gsimone/status/2133568353184968810",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2133568058429952000/pl/BEMzTssH_OAwHA02.m3u8?tag=29",
+            "https://pbs.twimg.com/amplify_video_thumb/2133568058429952000/img/pOYKfoiMwtotlL9K.jpg"
+          ]
+        },
+        {
+          "productName": "blood-blood",
+          "summary": "Library extracted from his Blood art/video work.",
+          "date": "2026-12-16",
+          "tweetUrl": "https://x.com/Gsimone/status/2133331361394213189",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Bloodson",
+          "summary": "Teased 'Bloodson' in a quote-tweet of @kmdrfx's 'there is no reason to use JSON anymore'.",
+          "date": "2026-12-17",
+          "tweetUrl": "https://x.com/Gsimone/status/2133500833551827419",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Unnamed Biome Game (#gamedev)",
+          "summary": "Pinned #gamedev showcase featuring water reflections, ripples, refraction, forest shading, and a foreground waterfall.",
+          "date": "2026-10-17",
+          "tweetUrl": "https://x.com/Gsimone/status/2111583053646885139",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2111582788872728577/pl/82IM586bFi_6pTGs.m3u8?tag=29",
+            "https://pbs.twimg.com/amplify_video_thumb/2111582788872728577/img/4f5kBSXawBP8lb3o.jpg"
+          ]
+        }
+      ],
+      "otherAnomalyMentions": [
+        {
+          "type": "employee",
+          "name": "Luke Parker",
+          "handle": "@LukeParkerDev",
+          "context": "Praised @LukeParkerDev for making OpenCode Rune update instantaneously.",
+          "tweetUrl": "https://x.com/Gsimone/status/2133311747792708091"
+        },
+        {
+          "type": "employee",
+          "name": "Ryan Vogel",
+          "handle": "@ryanvogel",
+          "context": "Quoted @ryanvogel's video of Astra 6.3 replicating typing ('crazy tech').",
+          "tweetUrl": "https://x.com/Gsimone/status/2133603431415705986"
+        },
+        {
+          "type": "employee",
+          "name": "kmdr (Sebastian Herrlinger)",
+          "handle": "@kmdrfx",
+          "context": "Quoted @kmdrfx ('Bloodson') and used Baku with Blender + blood-motion.",
+          "tweetUrl": "https://x.com/Gsimone/status/2133500833551827419"
+        },
+        {
+          "type": "project",
+          "name": "OpenCode Rune",
+          "handle": null,
+          "context": "Referenced OpenCode Rune instant updates shipped by @LukeParkerDev.",
+          "tweetUrl": "https://x.com/Gsimone/status/2133311747792708091"
+        }
+      ]
+    }
+  ]
+}

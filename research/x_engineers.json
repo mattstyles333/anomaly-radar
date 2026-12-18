@@ -1,0 +1,1218 @@
+{
+  "metadata": {
+    "collectedAt": "2026-12-18",
+    "source": "X (x.com) via Aside Browser profile",
+    "worker": "Worker 3 - Anomaly Core Engineers & Hidden Team",
+    "accountCount": 6,
+    "handles": [
+      "@rekram11",
+      "@brendonovich",
+      "@LukeParkerDev",
+      "@Neriousy",
+      "@simonklee",
+      "@alan__rice"
+    ]
+  },
+  "accounts": [
+    {
+      "displayName": "Aiden Cline",
+      "handle": "@rekram11",
+      "bio": "fixing whatever Dax broke @opencode @anomalyco",
+      "role": "Core Engineer at Anomaly (@anomalyco) working on OpenCode (@opencode), codemode/psychoscript runtime, and internal agent feedback tooling",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2131458380082319360/0b8St07A_400x400.jpg",
+      "followerCount": 5196,
+      "website": "https://github.com/rekram1-node",
+      "confirmedAtAnomaly": true,
+      "confirmedAtAnomalyEvidence": "Bio explicitly states 'fixing whatever Dax broke @opencode @anomalyco'. Posted 2026-11-19 'Checking a thread in any anomaly channel be like' (https://x.com/rekram11/status/2123260064819560739), built internal harness_feedback Slack agent pipeline praised by @thdxr, and stated he got @LukeParkerDev hired.",
+      "products": [
+        {
+          "productName": "OpenCode (DB & session memory)",
+          "summary": "Highlighted asking OpenCode about basically any engineering decision from the past year because it is all stored in his OpenCode DB.",
+          "date": "2026-12-18",
+          "tweetUrl": "https://x.com/rekram11/status/2133915566544986158",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Baku (RT of @kmdrfx)",
+          "summary": "Retweeted @kmdrfx announcing Baku — a warm, headless Blender for agents with snapshots and exact rollback where agents write Psychoscript.",
+          "date": "2026-12-12",
+          "tweetUrl": "https://x.com/rekram11/status/2131828165844578642",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "blood (RT/Quote of @kitlangton)",
+          "summary": "Shared @kitlangton's 'blood for the blood god ;-)' video demo ('blood can do amazing things') and earlier (2026-11-07) quoted Kit launching blood — a new programming language faster than Rust with effect systems, metaprogramming, and zero-cost worktrees.",
+          "date": "2026-12-11",
+          "tweetUrl": "https://x.com/rekram11/status/2131451975657001192",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2131449410492182528/pl/J61ONDgqiYwibQGd.m3u8?tag=29&v=cfc"
+          ]
+        },
+        {
+          "productName": "blood / autonomous OpenCode agent stress test",
+          "summary": "Posted screenshot showing that after @kitlangton asked internal agents to test blood, 24+ hours later the agents kept building more blood utilities autonomously.",
+          "date": "2026-12-11",
+          "tweetUrl": "https://x.com/rekram11/status/2131209464418013218",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HZOThGGXsAAOSZe.png"
+          ]
+        },
+        {
+          "productName": "OpenCode Codemode / Psychoscript REPL",
+          "summary": "Teased shipping the full internal codemode experience (smoothing edges & running evals for much more token-efficient OpenCode), quoting @thdxr on Psychoscript snapshot+resume and giving OpenCode a REPL under a flag.",
+          "date": "2026-12-11",
+          "tweetUrl": "https://x.com/rekram11/status/2131207329462759518",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "OpenCode TUI (RT of @simonklee)",
+          "summary": "Retweeted @simonklee iterating daily on the OpenCode TUI.",
+          "date": "2026-12-07",
+          "tweetUrl": "https://x.com/rekram11/status/2130012401349341592",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "codmode (meme screenshot)",
+          "summary": "Joke post 'everyone talking about codemode, they are rlly missing out on codmode' with screenshot.",
+          "date": "2026-11-30",
+          "tweetUrl": "https://x.com/rekram11/status/2127468131325239325",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HYZI6_eW8AAI8FR.jpg"
+          ]
+        },
+        {
+          "productName": "Psychoscript (extracted codemode runtime)",
+          "summary": "Credited lineage of the standalone codemode/Psychoscript runtime (no-wasm JS execution with mid-execution pause/resume + Rust implementation in progress): @kitlangton started it, Aiden (@rekram11) expanded it and made it pluggable, and @jlongster rewrote a large portion and made it significantly better.",
+          "date": "2026-11-25",
+          "tweetUrl": "https://x.com/rekram11/status/2125719913759199249",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Parakeet (speech recognition test)",
+          "summary": "Tested Parakeet speech-to-text ('pretty good but still needs some help w/ certain terms') with screenshot.",
+          "date": "2026-11-25",
+          "tweetUrl": "https://x.com/rekram11/status/2125636516684673420",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HX_HAGjXMAAGPa8.png"
+          ]
+        },
+        {
+          "productName": "harness_feedback & Agent Report Classifier",
+          "summary": "Built internal OpenCode harness_feedback pipeline: reports go to a JEV classifier, grouped issues post to Slack, and an agent researches reports, auto-opens straightforward fixes, or raises a proposal for team comments.",
+          "date": "2026-11-25",
+          "tweetUrl": "https://x.com/rekram11/status/2125453258239963137",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HX8gPoMWkAAdvzD.jpg"
+          ]
+        },
+        {
+          "productName": "OpenCode Go — Gimme Kimi Phase 1",
+          "summary": "Praised Anomaly's inference team ('Our inference team is unreal') quoting @opencode's $60 of Kimi K3.1 Pro usage for $10 for OpenCode Go subscribers.",
+          "date": "2026-11-25",
+          "tweetUrl": "https://x.com/rekram11/status/2125434225859887138",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "OpenCode Desktop (shoutout to @LukeParkerDev & @brendonovich)",
+          "summary": "Noted most of the Anomaly team is now daily-driving OpenCode Desktop built by @LukeParkerDev and @brendonovich (and joked he claims 33% credit for getting Luke hired).",
+          "date": "2026-11-12",
+          "tweetUrl": "https://x.com/rekram11/status/2121028506327056821",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "blood (language announcement quote)",
+          "summary": "Quoted @kitlangton introducing blood, a new programming language faster than Rust with effect systems, metaprogramming, and zero-cost worktrees.",
+          "date": "2026-11-07",
+          "tweetUrl": "https://x.com/rekram11/status/2119148517948047602",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Operation Cheepseek Phase 4",
+          "summary": "Retweeted @opencode's Operation Cheepseek Phase 4 ($100 of DeepSeek V4.1 Flash usage).",
+          "date": "2026-10-30",
+          "tweetUrl": "https://x.com/rekram11/status/2116210271048134883",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "OpenCode Image Generation Tool",
+          "summary": "Demoed OpenCode's built-in image generation tool by generating photos of coworker @alan__rice riding bikes in SF.",
+          "date": "2026-10-30",
+          "tweetUrl": "https://x.com/rekram11/status/2116056443837186535",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HV2-Ch5XsAAo-x-.jpg"
+          ]
+        },
+        {
+          "productName": "OpenCode Codemode benchmark",
+          "summary": "Showcased 'Holy codemode': a single call using ~500 input tokens extracted ~1k tokens of data while executing 400+ tool calls in one go.",
+          "date": "2026-10-22",
+          "tweetUrl": "https://x.com/rekram11/status/2113415835452915975",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HVRb_7MWMAA2PFs.jpg"
+          ]
+        }
+      ],
+      "otherAnomalyMentions": [
+        {
+          "handle": "@thdxr",
+          "name": "Dax Raad",
+          "roleOrProject": "OpenCode / Anomaly co-founder; Psychoscript REPL & harness_feedback",
+          "evidence": "Named in bio ('fixing whatever Dax broke'); quoted on Psychoscript snapshot+resume and harness_feedback.",
+          "tweetUrl": "https://x.com/rekram11/status/2131207329462759518"
+        },
+        {
+          "handle": "@kitlangton",
+          "name": "Kit Langton",
+          "roleOrProject": "Started codemode/Psychoscript runtime; creator of 'blood' programming language",
+          "evidence": "Credited for starting codemode runtime and creating blood; asked internal agents to test blood.",
+          "tweetUrl": "https://x.com/rekram11/status/2125719913759199249"
+        },
+        {
+          "handle": "@jlongster",
+          "name": "James Long",
+          "roleOrProject": "Rewrote and improved Psychoscript / codemode runtime",
+          "evidence": "Credited for rewriting codemode runtime; RT'd his Psychoscript examples blog post (2026-11-26).",
+          "tweetUrl": "https://x.com/rekram11/status/2125755885674754522"
+        },
+        {
+          "handle": "@kmdrfx",
+          "name": "kmdrfx",
+          "roleOrProject": "Built Baku (warm headless Blender for agents writing Psychoscript) & OpenTUI/OpenCode",
+          "evidence": "RT'd Baku launch and noted @kmdrfx is building 'rlly cool shit' with the Psychoscript runtime.",
+          "tweetUrl": "https://x.com/rekram11/status/2131828165844578642"
+        },
+        {
+          "handle": "@LukeParkerDev",
+          "name": "Luke Parker",
+          "roleOrProject": "OpenCode Desktop & Rune",
+          "evidence": "Credited with @brendonovich for OpenCode Desktop; Aiden noted he got Luke hired.",
+          "tweetUrl": "https://x.com/rekram11/status/2121028506327056821"
+        },
+        {
+          "handle": "@brendonovich",
+          "name": "Brendan Allan",
+          "roleOrProject": "OpenCode Desktop",
+          "evidence": "Credited alongside @LukeParkerDev for OpenCode Desktop.",
+          "tweetUrl": "https://x.com/rekram11/status/2121028506327056821"
+        },
+        {
+          "handle": "@simonklee",
+          "name": "Simon Klee",
+          "roleOrProject": "OpenCode TUI",
+          "evidence": "RT'd Simon's daily OpenCode TUI iteration update.",
+          "tweetUrl": "https://x.com/rekram11/status/2130012401349341592"
+        },
+        {
+          "handle": "@alan__rice",
+          "name": "Alan Rice",
+          "roleOrProject": "Anomaly coworker",
+          "evidence": "Subject of OpenCode image generation demo.",
+          "tweetUrl": "https://x.com/rekram11/status/2116056443837186535"
+        },
+        {
+          "handle": "@ryanvogel",
+          "name": "Ryan Vogel",
+          "roleOrProject": "Anomaly engineer",
+          "evidence": "Mentioned video call with him (2026-12-04).",
+          "tweetUrl": null
+        },
+        {
+          "handle": "@jayair",
+          "name": "Jay V",
+          "roleOrProject": "CEO of Anomaly",
+          "evidence": "Coworker Slack joke (2026-11-11) and RT of GitHub Octoverse post (2026-10-28).",
+          "tweetUrl": null
+        },
+        {
+          "handle": "@fanjie",
+          "name": "Fan Jie",
+          "roleOrProject": "Inference / B300 nodes",
+          "evidence": "Imagen prompt joke + RT regarding B300 nodes (2026-12-11).",
+          "tweetUrl": null
+        }
+      ]
+    },
+    {
+      "displayName": "brendan",
+      "handle": "@brendonovich",
+      "bio": "@opencode at @anomalyco",
+      "role": "Software Engineer at Anomaly (@anomalyco) working on OpenCode Desktop, OpenCode 2.0, and developer tooling",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/1440445214322159626/FjFoAJqa_400x400.jpg",
+      "followerCount": 3905,
+      "website": "https://github.com/brendonovich",
+      "confirmedAtAnomaly": true,
+      "confirmedAtAnomalyEvidence": "Bio explicitly states '@opencode at @anomalyco'. Credited by @rekram11 alongside @LukeParkerDev for building OpenCode Desktop; ships OpenCode Desktop & OpenCode 2.0 features.",
+      "products": [
+        {
+          "productName": "alchemy_run (Twitch EventSub provider)",
+          "summary": "Built a Cloudflare Workers provider for Twitch EventSub using alchemy_run.",
+          "date": "2026-11-27",
+          "tweetUrl": "https://x.com/brendonovich/status/2126350063253520451",
+          "externalLinks": [
+            "https://t.co/oH0Z9806IX",
+            "https://t.co/r6Obe6jtv1"
+          ],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HYJO6WPaMAAWO_T.jpg"
+          ]
+        },
+        {
+          "productName": "Flashcards app (cross-platform)",
+          "summary": "Built a flashcards app with desktop, web, and native mobile support.",
+          "date": "2026-11-10",
+          "tweetUrl": "https://x.com/brendonovich/status/2120268263636820123",
+          "externalLinks": [
+            "https://t.co/KmVB0dkyxd"
+          ],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HWySeF3bcAAQlnp.jpg"
+          ]
+        },
+        {
+          "productName": "OpenCode",
+          "summary": "Shared OpenCode open-source coding agent update.",
+          "date": "2026-10-31",
+          "tweetUrl": "https://x.com/brendonovich/status/2116558077424242850",
+          "externalLinks": [
+            "https://t.co/TjB7X7PNBF"
+          ],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "OpenCode 2.0 (self-modifying agent)",
+          "summary": "Posted about OpenCode 2.0 — an agent that can modify itself in real time.",
+          "date": "2026-09-22",
+          "tweetUrl": "https://x.com/brendonovich/status/2102356643841528025",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "vite-plugin-opencode",
+          "summary": "Built vite-plugin-opencode, a Vite plugin that lets you prompt OpenCode v2 directly from inside your running web app.",
+          "date": "2026-08-24",
+          "tweetUrl": "https://x.com/brendonovich/status/2091875120528916777",
+          "externalLinks": [
+            "https://t.co/dJtvtkLGI2"
+          ],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HQfUl-AbkAEUyHZ.jpg"
+          ]
+        },
+        {
+          "productName": "OpenCode Desktop (multi-window & multi-server)",
+          "summary": "Shipped OpenCode Desktop with multi-window and multi-server support, accompanied by a video demo.",
+          "date": "2026-07-29",
+          "tweetUrl": "https://x.com/brendonovich/status/2082312195929768364",
+          "externalLinks": [
+            "https://t.co/Mw6wjBvfR4"
+          ],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2082311485267804160/pl/52qz1LOMBwYOoaTt.m3u8?tag=29"
+          ]
+        },
+        {
+          "productName": "OpenStudio",
+          "summary": "Posted about OpenStudio.",
+          "date": "2026-07-27",
+          "tweetUrl": "https://x.com/brendonovich/status/2081804324485967978",
+          "externalLinks": [
+            "https://t.co/OhUm2eQpa5"
+          ],
+          "mediaType": "none",
+          "mediaUrls": []
+        }
+      ],
+      "otherAnomalyMentions": [
+        {
+          "handle": "@ryanvogel",
+          "name": "Ryan Vogel",
+          "roleOrProject": "OpenCode server architecture",
+          "evidence": "Shared/interacted with Ryan Vogel's server-architecture post.",
+          "tweetUrl": null
+        },
+        {
+          "handle": "@LukeParkerDev",
+          "name": "Luke Parker",
+          "roleOrProject": "OpenCode Desktop plugins",
+          "evidence": "Highlighted Luke Parker's OpenCode Desktop plugins.",
+          "tweetUrl": null
+        },
+        {
+          "handle": "@thdxr",
+          "name": "Dax Raad",
+          "roleOrProject": "OpenCode 2.0 blog post & gooey UI screenshots",
+          "evidence": "Shared Dax's OpenCode 2.0 post and UI screenshots.",
+          "tweetUrl": null
+        },
+        {
+          "handle": "@iamdavidhill",
+          "name": "David Hill",
+          "roleOrProject": "Head of Design; OpenCode Discord bot & desktop redesign",
+          "evidence": "Shared David Hill's OpenCode Discord bot and desktop redesign.",
+          "tweetUrl": null
+        },
+        {
+          "handle": "@anomalyco",
+          "name": "Anomaly",
+          "roleOrProject": "Parent company",
+          "evidence": "In bio and official RTs.",
+          "tweetUrl": null
+        }
+      ]
+    },
+    {
+      "displayName": "Luke Parker",
+      "handle": "@LukeParkerDev",
+      "bio": "OpenCode by Anomaly",
+      "role": "Core Engineer at Anomaly building OpenCode Desktop, OpenCode Desktop Plugins, and creator of Rune (OpenCode Rune / opencode-rune native GPU/CPU renderer & rune-updater)",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/1988794247504646144/ln87l_sT_400x400.jpg",
+      "followerCount": 10455,
+      "website": null,
+      "confirmedAtAnomaly": true,
+      "confirmedAtAnomalyEvidence": "Bio explicitly states 'OpenCode by Anomaly'. Ships official OpenCode Desktop updates ('OpenCode 2.6.4 is out', 'Update OpenCode Desktop'), created OpenCode Rune (the non-Electron native desktop/web renderer), and @rekram11 confirmed getting him hired at Anomaly.",
+      "products": [
+        {
+          "productName": "OpenCode 2.6.4",
+          "summary": "Shipped OpenCode 2.6.4 release bringing back an upgraded sidebar.",
+          "date": "2026-12-18",
+          "tweetUrl": "https://x.com/LukeParkerDev/status/2133894708606947700",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HZ0d6UfbkAEzOF5.jpg"
+          ]
+        },
+        {
+          "productName": "OpenCode Desktop (native rewrite update)",
+          "summary": "Posted 'Update OpenCode Desktop' (1,280+ likes) coinciding with @opencode's native desktop rewrite launch (no more Electron across macOS, Windows, Linux).",
+          "date": "2026-12-17",
+          "tweetUrl": "https://x.com/LukeParkerDev/status/2133489058991247667",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HZus_J0awAAM4Wh.jpg"
+          ]
+        },
+        {
+          "productName": "OpenCode Rune",
+          "summary": "Asked 'Should we release opencode rune' with animated GIF demo of his native renderer/app engine powering OpenCode.",
+          "date": "2026-12-17",
+          "tweetUrl": "https://x.com/LukeParkerDev/status/2133361960771314073",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/tweet_video/HZs5Y6SaMAAbPAV.mp4"
+          ]
+        },
+        {
+          "productName": "opencode-rune / rune-updater",
+          "summary": "Built instant app updates on opencode-rune and is extracting it into a reusable open-source 'rune-updater' package ('so the world can steal my magic'), with a 'blink and you miss it' video demo.",
+          "date": "2026-12-13",
+          "tweetUrl": "https://x.com/LukeParkerDev/status/2132019577907552662",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2132019518658768896/pl/JG773m0Te0EqA6Pd.m3u8?tag=29"
+          ]
+        },
+        {
+          "productName": "OpenCode Rune (Web target)",
+          "summary": "Demonstrated Rune running on the web with the same smooth native animations as desktop.",
+          "date": "2026-12-12",
+          "tweetUrl": "https://x.com/LukeParkerDev/status/2131635184835670276",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HZUW0N1bMAIqku6.jpg"
+          ]
+        },
+        {
+          "productName": "OpenCode Rune GPU Renderer (<100MB)",
+          "summary": "Shared progress getting GPU rendering memory usage under 100MB on OpenCode Rune.",
+          "date": "2026-12-11",
+          "tweetUrl": "https://x.com/LukeParkerDev/status/2131351692327395531",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HZQVDpgaQAAY9-6.png"
+          ]
+        },
+        {
+          "productName": "OpenCode Rune CPU-only Renderer",
+          "summary": "Added a CPU-only renderer mode on OpenCode (Rune) achieving ~70MB RAM vs ~120MB on GPU.",
+          "date": "2026-12-11",
+          "tweetUrl": "https://x.com/LukeParkerDev/status/2131253170806702135",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HZO7RCua4AA6mDZ.png",
+            "https://pbs.twimg.com/media/HZO7TGSb0AATJyh.png"
+          ]
+        },
+        {
+          "productName": "OpenCode Native Launch Demo",
+          "summary": "Video demo launching native OpenCode directly from the Start menu.",
+          "date": "2026-12-10",
+          "tweetUrl": "https://x.com/LukeParkerDev/status/2130931331886702908",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2130931289331322880/pl/6q6eZqd2WIATbLI6.m3u8?tag=29"
+          ]
+        },
+        {
+          "productName": "OpenCode Rune Performance Monitor",
+          "summary": "Showed OpenCode (Rune) achieving p99.5 <5ms frame times, 100-200MB RAM, with a built-in perf monitor via command palette ('toggle performance') and subsystem metrics export.",
+          "date": "2026-12-08",
+          "tweetUrl": "https://x.com/LukeParkerDev/status/2130427437783863776",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HZDMEjDbUAAh394.jpg"
+          ]
+        },
+        {
+          "productName": "OpenCode Context Pane Overhaul",
+          "summary": "Prototyped overhauling the OpenCode context pane.",
+          "date": "2026-12-05",
+          "tweetUrl": "https://x.com/LukeParkerDev/status/2129058076741484846",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HYvvAH8bIAAcoX-.jpg"
+          ]
+        },
+        {
+          "productName": "OpenCode Raw View",
+          "summary": "Prototyped raw session text view in OpenCode.",
+          "date": "2026-12-05",
+          "tweetUrl": "https://x.com/LukeParkerDev/status/2129174300750168463",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HYxYt21b0AAxqUr.jpg"
+          ]
+        },
+        {
+          "productName": "OpenCode Desktop Plugins (GUI Extensions)",
+          "summary": "Announced plugins for OpenCode Desktop ('Make your own') and showcased community GUI plugins (seen via @Neriousy RTs on 2026-10-27 and 2026-10-30).",
+          "date": "2026-10-27",
+          "tweetUrl": "https://x.com/Neriousy/status/2115013260202422650",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2114996722040725504/pl/MeWXVDK5sUXQ5Fhn.m3u8?tag=29&v=cfc"
+          ]
+        }
+      ],
+      "otherAnomalyMentions": [
+        {
+          "handle": "@iamdavidhill",
+          "name": "David Hill",
+          "roleOrProject": "Head of Design @opencode & @anomalyco",
+          "evidence": "Luke quote-tweeted @iamdavidhill saying 'David is a great engineer' (2026-12-18).",
+          "tweetUrl": "https://x.com/LukeParkerDev/status/2133705312347795726"
+        },
+        {
+          "handle": "@anomalyco",
+          "name": "Anomaly",
+          "roleOrProject": "Employer / OpenCode & Rune",
+          "evidence": "Stated in bio: 'OpenCode by Anomaly'.",
+          "tweetUrl": null
+        }
+      ]
+    },
+    {
+      "displayName": "Filip Hejmowski",
+      "handle": "@Neriousy",
+      "bio": "software developer @opencode @anomalyco\ncounster-strike player",
+      "role": "Software Developer at Anomaly (@anomalyco) working on OpenCode (/goal, background compaction, GUI & TUI GitHub plugins, desktop voice mode) and Hex Windows support",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2053168723775602688/3gVy4y_E_400x400.jpg",
+      "followerCount": 1991,
+      "website": null,
+      "confirmedAtAnomaly": true,
+      "confirmedAtAnomalyEvidence": "Bio explicitly states 'software developer @opencode @anomalyco'. Shipped /goal, background compaction, and Hex day-1 Windows support ('if something breaks ping me') for OpenCode, and quotes @anomalyco product launches as 'another FREE product for ya' and 'our mobile app'.",
+      "products": [
+        {
+          "productName": "Darkline (QT of @anomalyco launch)",
+          "summary": "Quoted @anomalyco's open-source launch of Darkline — a 100% free PDF viewer and editor working across macOS, Linux, Windows, web, and MCP ('another FREE product for ya').",
+          "date": "2026-12-18",
+          "tweetUrl": "https://x.com/Neriousy/status/2133919734760649036",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "OpenCode Console STT/TTS (RT of @vimtor)",
+          "summary": "Retweeted @vimtor announcing OpenCode Console now serves 13 popular speech-to-text and text-to-speech models via OpenAI-compatible API.",
+          "date": "2026-12-16",
+          "tweetUrl": "https://x.com/Neriousy/status/2133223448541585684",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Tear (QT of @anomalyco launch)",
+          "summary": "Quoted @anomalyco's open-source launch of Tear — a simulation testing tool that runs programs in simulated environments under wide conditions so agents can automatically find bugs.",
+          "date": "2026-12-10",
+          "tweetUrl": "https://x.com/Neriousy/status/2131116269692723694",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "OpenCode Automation (QT of @opencode)",
+          "summary": "Quoted @opencode's 'A U T O M A T I O N' launch with screenshot.",
+          "date": "2026-11-29",
+          "tweetUrl": "https://x.com/Neriousy/status/2127116034805280958",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HYUIv9ZWMAA78pL.png"
+          ]
+        },
+        {
+          "productName": "Psychoscript (QT of @opencode)",
+          "summary": "Quoted @opencode extracting the codemode runtime into standalone Psychoscript (no-wasm JS pause/resume + Rust impl): 'if you are not using psychoscript you are ngmi'.",
+          "date": "2026-11-25",
+          "tweetUrl": "https://x.com/Neriousy/status/2125702424786841982",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "OpenCode Console Embeddings (RT of @vimtor)",
+          "summary": "Retweeted @vimtor announcing OpenCode Console serves 12 popular embedding models via a single endpoint and works with any harness.",
+          "date": "2026-11-21",
+          "tweetUrl": "https://x.com/Neriousy/status/2124194334115254351",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "Hex (Windows Day-1 Support)",
+          "summary": "Built/maintained day-1 Windows support for Hex, Anomaly/OpenCode's fast local voice-input app for coding agents across Mac, Windows, and Linux ('windows support day 1 if something breaks ping me').",
+          "date": "2026-10-31",
+          "tweetUrl": "https://x.com/Neriousy/status/2116564695004123553",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "OpenCode /goal",
+          "summary": "Shipped the '/goal' command in OpenCode (viral post with 6,084 likes) with video demo.",
+          "date": "2026-10-29",
+          "tweetUrl": "https://x.com/Neriousy/status/2115790892678434965",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2115790248768643072/pl/ePzUq5iTkdrq9syh.m3u8?tag=29&v=cfc"
+          ]
+        },
+        {
+          "productName": "GitHub inside OpenCode Desktop (GUI Extension)",
+          "summary": "Built a GitHub GUI extension running directly inside OpenCode Desktop, powered by Luke Parker's GUI extension system.",
+          "date": "2026-10-28",
+          "tweetUrl": "https://x.com/Neriousy/status/2115497623066992745",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2115497500924588032/pl/ZpiuEOiyktitFyFF.m3u8?tag=29&v=85b"
+          ]
+        },
+        {
+          "productName": "OpenCode Background Compaction",
+          "summary": "Shipped background context compaction as an experimental setting in OpenCode (1,267 likes) with video demo.",
+          "date": "2026-10-25",
+          "tweetUrl": "https://x.com/Neriousy/status/2114396202062242087",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2114395797949206528/pl/7UPfUsir6C9_NMjw.m3u8?tag=29&v=3e4"
+          ]
+        },
+        {
+          "productName": "OpenCode Desktop Voice Mode (prototype)",
+          "summary": "Forked OpenCode Desktop to add voice mode after getting hooked on voice mode in OpenCode Mobile.",
+          "date": "2026-10-21",
+          "tweetUrl": "https://x.com/Neriousy/status/2112822070866284596",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2112821798764953600/pl/xjad4FA2Env1nUzE.m3u8?tag=29&v=6e5"
+          ]
+        },
+        {
+          "productName": "OpenCode v2 TUI GitHub Issues/PRs Plugin",
+          "summary": "Built an OpenCode v2 TUI plugin to view GitHub issues and PRs directly inside the terminal UI (captured via @simonklee RT on 2026-09-06).",
+          "date": "2026-09-06",
+          "tweetUrl": "https://x.com/simonklee/status/2096708650207264946",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        }
+      ],
+      "otherAnomalyMentions": [
+        {
+          "handle": "@vimtor",
+          "name": "vimtor",
+          "roleOrProject": "OpenCode Console (STT/TTS models, embeddings, multi-harness API)",
+          "evidence": "Multiple RTs of @vimtor shipping OpenCode Console features (Nov-Dec 2026).",
+          "tweetUrl": "https://x.com/Neriousy/status/2133223448541585684"
+        },
+        {
+          "handle": "@anomalyco",
+          "name": "Anomaly",
+          "roleOrProject": "Darkline (open-source PDF viewer/editor + MCP), Tear (simulation bug-finding tool)",
+          "evidence": "Quoted both Darkline (2026-12-18) and Tear (2026-12-10) launches.",
+          "tweetUrl": "https://x.com/Neriousy/status/2133919734760649036"
+        },
+        {
+          "handle": "@jlongster",
+          "name": "James Long",
+          "roleOrProject": "OpenCode codemode (putting shell/file tools inside codemode)",
+          "evidence": "Quoted @jlongster's codemode demo and RT'd @joelhooks podcast mention of @jlongster.",
+          "tweetUrl": "https://x.com/Neriousy/status/2123806441265836395"
+        },
+        {
+          "handle": "@LukeParkerDev",
+          "name": "Luke Parker",
+          "roleOrProject": "OpenCode Desktop Plugins",
+          "evidence": "RT'd Luke's desktop plugins launch & community plugin roundup.",
+          "tweetUrl": "https://x.com/Neriousy/status/2115013260202422650"
+        },
+        {
+          "handle": "@alan__rice",
+          "name": "Alan Rice",
+          "roleOrProject": "OpenCode Go / Go Plus multi-month discounts",
+          "evidence": "RT'd Alan's Go/Go Plus subscription discount announcement (2026-12-08).",
+          "tweetUrl": "https://x.com/Neriousy/status/2130287503802306574"
+        },
+        {
+          "handle": "@jayair",
+          "name": "Jay V",
+          "roleOrProject": "CEO @anomalyco @opencode (2M DAU milestone)",
+          "evidence": "Quoted @jayair announcing 2M daily active users on OpenCode (2026-10-20).",
+          "tweetUrl": "https://x.com/Neriousy/status/2112342657972494582"
+        },
+        {
+          "handle": "@iamdavidhill",
+          "name": "David Hill",
+          "roleOrProject": "Head of Design @opencode & @anomalyco; Ian Andersen South Pole sponsorship",
+          "evidence": "RT'd @iamdavidhill on sponsoring Ian Andersen's solo South Pole bike expedition (2026-10-28).",
+          "tweetUrl": "https://x.com/Neriousy/status/2115490480213336376"
+        },
+        {
+          "handle": "@juliana_ardila3",
+          "name": "Juliana Ardila",
+          "roleOrProject": "Anomaly team photo ('dream team ❤️')",
+          "evidence": "RT'd team photo posted by @juliana_ardila3 (2026-11-06).",
+          "tweetUrl": "https://x.com/Neriousy/status/2118797254941163566"
+        },
+        {
+          "handle": "@kitlangton",
+          "name": "Kit Langton",
+          "roleOrProject": "OpenCode & blood",
+          "evidence": "Quoted @kitlangton (2026-12-14).",
+          "tweetUrl": "https://x.com/Neriousy/status/2132410093631058119"
+        },
+        {
+          "handle": "@kmdrfx",
+          "name": "kmdrfx",
+          "roleOrProject": "OpenTUI / OpenCode",
+          "evidence": "RT'd @kmdrfx video (2026-11-29).",
+          "tweetUrl": "https://x.com/Neriousy/status/2126891897608106236"
+        },
+        {
+          "handle": "@thdxr",
+          "name": "Dax Raad",
+          "roleOrProject": "OpenCode Mobile & Anomaly co-founder",
+          "evidence": "Quoted Dax's OpenCode mobile screentime post (2026-11-07).",
+          "tweetUrl": "https://x.com/Neriousy/status/2119093119610417396"
+        }
+      ]
+    },
+    {
+      "displayName": "Simon Klee",
+      "handle": "@simonklee",
+      "bio": "Recovering web dev. @opencode at @anomalyco",
+      "role": "Core TUI & Native Systems Engineer at Anomaly (@anomalyco) building OpenCode Native Terminal (Rust/OpenTUI C-ABI), native C-ABI plugin system, and OpenCode TUI UX",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/321417154/n713200012_940392_9912_400x400.jpg",
+      "followerCount": 2399,
+      "website": null,
+      "confirmedAtAnomaly": true,
+      "confirmedAtAnomalyEvidence": "Bio explicitly states 'Recovering web dev. @opencode at @anomalyco'. Posted 'i'm the only one at anomaly that doesn't use blood' (2026-12-11), joins Anomaly's inference team calls, and leads OpenCode's native Rust TUI & OpenTUI C-ABI work.",
+      "products": [
+        {
+          "productName": "OpenCode TUI — Low Verbosity Mode & Sticky Headers",
+          "summary": "Cleaned up low verbosity output setting and added sticky headers when expanding sections in low verbosity mode so they can be collapsed easily.",
+          "date": "2026-12-16",
+          "tweetUrl": "https://x.com/simonklee/status/2133334201567191185",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2133333801862336512/pl/8dMCpsPz5lvGq8W4.m3u8?tag=29&v=fbd"
+          ]
+        },
+        {
+          "productName": "OpenCode Rust Milestone",
+          "summary": "Posted 'OpenCode is officially a 🦀 project / 0% 🩸 @kitlangton' with GitHub language stats screenshot (929 likes).",
+          "date": "2026-12-13",
+          "tweetUrl": "https://x.com/simonklee/status/2132190269537997251",
+          "externalLinks": [],
+          "mediaType": "image",
+          "mediaUrls": [
+            "https://pbs.twimg.com/media/HZcPYjwXYAAnJ27.png"
+          ]
+        },
+        {
+          "productName": "OpenCode Native Terminal (opencode-native)",
+          "summary": "Built and published preview builds of the native Rust 1:1 port of the OpenCode CLI/TUI built on new OpenTUI C-ABI bindings (talking to the same TypeScript server), featuring self-updating `opencode-native update`.",
+          "date": "2026-12-13",
+          "tweetUrl": "https://x.com/simonklee/status/2132062103934804366",
+          "externalLinks": [
+            "https://t.co/gKnrIuKAA4"
+          ],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2132060985917632513/pl/c7ZOd2wmazBC6mLN.m3u8?tag=29&v=cfc"
+          ]
+        },
+        {
+          "productName": "OpenCode TUI Subagents UX",
+          "summary": "Shipped UX improvements for viewing and managing subagents inside the OpenCode TUI.",
+          "date": "2026-12-11",
+          "tweetUrl": "https://x.com/simonklee/status/2131301429033976128",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2131300849624240129/pl/2KZYYwatHKZkLQBS.m3u8?tag=29&v=cfc"
+          ]
+        },
+        {
+          "productName": "OpenCode TUI /automations Viewer",
+          "summary": "Added a `/automations` viewer directly inside the OpenCode TUI.",
+          "date": "2026-12-08",
+          "tweetUrl": "https://x.com/simonklee/status/2130321202728014312",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2130320899769241600/pl/fEdAeh-c4qa09sAA.m3u8?tag=29&v=cfc"
+          ]
+        },
+        {
+          "productName": "OpenCode TUI Inline Video & Picture-in-Picture Player",
+          "summary": "Shipped experimental opt-in inline video and picture-in-picture video playback directly inside the OpenCode terminal UI (decoding frames via ffmpeg and rendering via OpenTUI Kitty graphics synced to audio).",
+          "date": "2026-12-07",
+          "tweetUrl": "https://x.com/simonklee/status/2129969035055903000",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2129968925639061504/pl/fTLAKRGtmrP14uFn.m3u8?tag=29&v=cfc"
+          ]
+        },
+        {
+          "productName": "Isometric Pixel-Art Lamplighter Game (prototype)",
+          "summary": "Prototyped an isometric pixel-art port-town game where you play a lamplighter deciding what the town sees and what the regime gets away with.",
+          "date": "2026-11-26",
+          "tweetUrl": "https://x.com/simonklee/status/2125882423615353164",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2125882285303951360/pl/aCsI13SBD9JSaSYg.m3u8?tag=29&v=cfc",
+            "https://video.twimg.com/amplify_video/2125882285278785536/pl/nEQGXP0OdWdt9q-5.m3u8?tag=29",
+            "https://video.twimg.com/amplify_video/2125882318661259265/pl/rAyozBE9OpjmYU1k.m3u8?tag=29"
+          ]
+        },
+        {
+          "productName": "OpenCode Native C-ABI Plugin System & OpenTUI C-ABI",
+          "summary": "Designed a stable C-ABI for OpenTUI (3-4 months of work) and a native C-ABI plugin system for opencode-native so plugins can be written in any language producing a C-ABI shared library (built-ins compiled in Rust).",
+          "date": "2026-11-17",
+          "tweetUrl": "https://x.com/simonklee/status/2122629062661218540",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "OpenCode Native TUI Debut",
+          "summary": "Unveiled his 1:1 native port of the OpenCode CLI built on new OpenTUI bindings (598 likes) and published initial preview builds.",
+          "date": "2026-11-12",
+          "tweetUrl": "https://x.com/simonklee/status/2120877420089590028",
+          "externalLinks": [
+            "https://t.co/w5H3D5OjFa"
+          ],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2120874959383691264/pl/pIZgt7vKeh1gibrw.m3u8?tag=29"
+          ]
+        },
+        {
+          "productName": "Limbo-inspired Scary Terminal Game (OpenTUI)",
+          "summary": "Built an atmospheric Limbo-inspired side-scrolling horror game rendered in the terminal with OpenTUI.",
+          "date": "2026-10-08",
+          "tweetUrl": "https://x.com/simonklee/status/2108298494234476962",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2108298345978445824/pl/PhcMqPMFhAnFDnNX.m3u8?tag=29"
+          ]
+        },
+        {
+          "productName": "Web Video Synthesizer",
+          "summary": "Showcased a browser-based video synthesizer he built for his personal website.",
+          "date": "2026-09-17",
+          "tweetUrl": "https://x.com/simonklee/status/2100499516000469499",
+          "externalLinks": [
+            "https://t.co/BLhVdzIPsN"
+          ],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2100499460891529216/pl/rPMAZlAA0PZZlPtr.m3u8?tag=29"
+          ]
+        },
+        {
+          "productName": "500-Year-Old Renaissance Cipher Cracker (OpenCode + 5-gram Italian LM)",
+          "summary": "Used OpenCode, frontier models, and a custom 5-gram language model trained on Machiavelli/Castiglione/Vasari/1541 papal letters to crack an unbroken ~500-year-old Renaissance cipher (864 likes).",
+          "date": "2026-09-16",
+          "tweetUrl": "https://x.com/simonklee/status/2100240844661862631",
+          "externalLinks": [
+            "https://t.co/DxFhdUwUeJ"
+          ],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "boO (OpenTUI Terminal Game)",
+          "summary": "Playtested and released a small terminal game ('help boO find his way home') running in the terminal.",
+          "date": "2026-08-28",
+          "tweetUrl": "https://x.com/simonklee/status/2093411631971602574",
+          "externalLinks": [
+            "https://t.co/4tD3wdBeXO"
+          ],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2093411230845177856/pl/8NPS0-AClwRMHL0o.m3u8?tag=29&v=cfc"
+          ]
+        }
+      ],
+      "otherAnomalyMentions": [
+        {
+          "handle": "@arvsrn",
+          "name": "arvsrn",
+          "roleOrProject": "Built a TUI design tool for his work at @opencode ('Design directly on the terminal')",
+          "evidence": "RT'd @arvsrn on 2026-08-25: 'I built a TUI design tool for my work at @opencode'.",
+          "tweetUrl": "https://x.com/simonklee/status/2092182069291962380"
+        },
+        {
+          "handle": "@jlongster",
+          "name": "James Long",
+          "roleOrProject": "OpenCode TUI design tool & inline interactive TUI components",
+          "evidence": "Quoted @jlongster building a TUI design tool (2026-10-14) and RT'd inline interactive UIs in OpenCode TUI (2026-10-12).",
+          "tweetUrl": "https://x.com/simonklee/status/2109694209238114565"
+        },
+        {
+          "handle": "@kmdrfx",
+          "name": "kmdrfx",
+          "roleOrProject": "OpenTUI keymap plugins & Baku (headless Blender for agents writing Psychoscript)",
+          "evidence": "RT'd Baku launch (2026-12-12) and opentui/keymap plugin post (2026-09-27).",
+          "tweetUrl": "https://x.com/simonklee/status/2131837474834112619"
+        },
+        {
+          "handle": "@kitlangton",
+          "name": "Kit Langton",
+          "roleOrProject": "OpenCode & blood programming language",
+          "evidence": "Quoted Kit ('i'm the only one at anomaly that doesn't use blood', 2026-12-11).",
+          "tweetUrl": "https://x.com/simonklee/status/2131457565339136439"
+        },
+        {
+          "handle": "@iamdavidhill",
+          "name": "David Hill",
+          "roleOrProject": "Head of Design @opencode & @anomalyco; OpenCode mini ('oc mini') design",
+          "evidence": "RT'd @iamdavidhill designing 'oc mini' compact start screen (2026-08-26) and quoted him (2026-12-12).",
+          "tweetUrl": "https://x.com/simonklee/status/2092672412579983728"
+        },
+        {
+          "handle": "@Neriousy",
+          "name": "Filip Hejmowski",
+          "roleOrProject": "OpenCode v2 TUI GitHub issues/PRs plugin",
+          "evidence": "RT'd Filip's OpenCode v2 plugin to view issues/PRs inside the TUI (2026-09-06).",
+          "tweetUrl": "https://x.com/simonklee/status/2096708650207264946"
+        },
+        {
+          "handle": "@thdxr",
+          "name": "Dax Raad",
+          "roleOrProject": "Anomaly / OpenCode (ox alpha tease, inference pricing)",
+          "evidence": "Quoted Dax on 'ox alpha' (2026-08-21) and RT'd inference pricing post (2026-11-21).",
+          "tweetUrl": "https://x.com/simonklee/status/2090794175746777407"
+        }
+      ]
+    },
+    {
+      "displayName": "Alan Rice",
+      "handle": "@alan__rice",
+      "bio": "software and counter-intelligence @opencode @anomalyco",
+      "role": "Software Engineer & Product/GTM/Subscriptions ('software and counter-intelligence') at Anomaly (@anomalyco) working on OpenCode Go / Go Plus subscriptions & billing",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2131288140170354688/LMrf3WOC_400x400.jpg",
+      "followerCount": 1456,
+      "website": null,
+      "confirmedAtAnomaly": true,
+      "confirmedAtAnomalyEvidence": "Bio explicitly states 'software and counter-intelligence @opencode @anomalyco'. Announced OpenCode Go / Go Plus multi-month subscription discounts, jokes about 'the anomaly offsite' and 'company calls' with CEO @jayair, and featured in @rekram11's OpenCode demo.",
+      "products": [
+        {
+          "productName": "OpenCode Desktop (native rewrite RT)",
+          "summary": "Retweeted @opencode announcing OpenCode Desktop rewritten from scratch to be fully native across macOS, Windows, and Linux (no more Electron).",
+          "date": "2026-12-17",
+          "tweetUrl": "https://x.com/alan__rice/status/2133577362923266414",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "blood-motion & Baku (QT of @Gsimone & @ryanvogel)",
+          "summary": "Quoted @Gsimone ('how I used blender + baku + blood-motion to make this video') and @ryanvogel ('blood motion man') showcasing Anomaly's motion-graphics pipeline built on blood + Baku.",
+          "date": "2026-12-17",
+          "tweetUrl": "https://x.com/alan__rice/status/2133611226366406879",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "OpenCode Console STT/TTS (RT of @vimtor)",
+          "summary": "Retweeted @vimtor announcing 13 speech-to-text and text-to-speech models in OpenCode Console.",
+          "date": "2026-12-16",
+          "tweetUrl": "https://x.com/alan__rice/status/2133219836776104086",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "OpenCode Go Gifting (RT of @opencode)",
+          "summary": "Retweeted @opencode launching gifting for OpenCode Go subscriptions with promo video.",
+          "date": "2026-12-11",
+          "tweetUrl": "https://x.com/alan__rice/status/2131443341183324362",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2131441885767954433/pl/3aBErq6x0f5RyhTx.m3u8?tag=29&v=f3a"
+          ]
+        },
+        {
+          "productName": "Tear (RT of @anomalyco)",
+          "summary": "Retweeted @anomalyco open-sourcing Tear (simulation-based bug finding framework).",
+          "date": "2026-12-10",
+          "tweetUrl": "https://x.com/alan__rice/status/2131081772217864699",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "DeepSeek Flash Ultra Fast in OpenCode API",
+          "summary": "Quoted @opencode launching DeepSeek Flash Ultra Fast in OpenCode API, calling it 'crossing the threshold of feeling instant'.",
+          "date": "2026-12-09",
+          "tweetUrl": "https://x.com/alan__rice/status/2130734152597336158",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        },
+        {
+          "productName": "OpenCode Go & Go Plus Multi-Month Discounts",
+          "summary": "Announced multi-month subscription discounts for OpenCode Go and Go Plus (3 months 5% off, 6 months 7.5% off, 12 months 10% off) with promo video (469 likes).",
+          "date": "2026-12-08",
+          "tweetUrl": "https://x.com/alan__rice/status/2130157379740377522",
+          "externalLinks": [],
+          "mediaType": "video",
+          "mediaUrls": [
+            "https://video.twimg.com/amplify_video/2130157192896757760/pl/VxqbPwaQPX06vtIF.m3u8?tag=29&v=f74"
+          ]
+        },
+        {
+          "productName": "OpenMono (QT of @anomalyco)",
+          "summary": "Quoted @anomalyco's O P E N M O N O launch video, revealing @kitlangton voiced the commercial ('i swear kits voice is gonna be in a mcdonald's commercial by eoy').",
+          "date": "2026-12-02",
+          "tweetUrl": "https://x.com/alan__rice/status/2128053680939442543",
+          "externalLinks": [],
+          "mediaType": "none",
+          "mediaUrls": []
+        }
+      ],
+      "otherAnomalyMentions": [
+        {
+          "handle": "@ryanvogel",
+          "name": "Ryan Vogel",
+          "roleOrProject": "Engineer @anomalyco; blood-motion",
+          "evidence": "Bio '@anomalyco'; Alan quoted Ryan's 'blood motion man' post (2026-12-17).",
+          "tweetUrl": "https://x.com/alan__rice/status/2133624987768762702"
+        },
+        {
+          "handle": "@Gsimone",
+          "name": "Gsimone",
+          "roleOrProject": "Product Eng using blender + baku + blood-motion for Anomaly videos",
+          "evidence": "Quoted @Gsimone's breakdown of using blender + baku + blood-motion (2026-12-17).",
+          "tweetUrl": "https://x.com/alan__rice/status/2133611226366406879"
+        },
+        {
+          "handle": "@kmdrfx",
+          "name": "kmdrfx",
+          "roleOrProject": "opentui/opencode @anomalyco; creator of Baku (headless Blender + Psychoscript)",
+          "evidence": "Quoted @kmdrfx's Baku announcement ('About to fully remove all python from blender with great performance gains', 2026-12-14).",
+          "tweetUrl": "https://x.com/alan__rice/status/2132580631192465434"
+        },
+        {
+          "handle": "@vimtor",
+          "name": "vimtor",
+          "roleOrProject": "OpenCode Console STT/TTS models",
+          "evidence": "RT'd @vimtor's OpenCode Console STT/TTS launch (2026-12-16).",
+          "tweetUrl": "https://x.com/alan__rice/status/2133219836776104086"
+        },
+        {
+          "handle": "@kitlangton",
+          "name": "Kit Langton",
+          "roleOrProject": "OpenCode, blood language, voice of OpenMono launch",
+          "evidence": "RT'd 'first blood' (2026-12-11), 'infinite intelligence in your pocket' (2026-12-02), and noted Kit voiced OpenMono.",
+          "tweetUrl": "https://x.com/alan__rice/status/2131187433438117935"
+        },
+        {
+          "handle": "@jayair",
+          "name": "Jay V",
+          "roleOrProject": "CEO @anomalyco @opencode",
+          "evidence": "Quoted @jayair on company calls and updating team photos (2026-12-17).",
+          "tweetUrl": "https://x.com/alan__rice/status/2133371567463944504"
+        },
+        {
+          "handle": "@thdxr",
+          "name": "Dax Raad",
+          "roleOrProject": "Co-founder @anomalyco @opencode",
+          "evidence": "Multiple RTs and quotes (2026-12-03 through 2026-12-17).",
+          "tweetUrl": "https://x.com/alan__rice/status/2133650869791195272"
+        }
+      ]
+    }
+  ],
+  "crossAccountProjectAttribution": {
+    "Rune (OpenCode Rune / opencode-rune / rune-updater)": {
+      "builders": ["@LukeParkerDev"],
+      "description": "Custom native GPU/CPU renderer (<100MB GPU, ~70MB CPU, p99.5 <5ms, web target) and instant updater powering the non-Electron OpenCode Desktop rewrite."
+    },
+    "OpenCode Native Terminal (opencode-native) & OpenTUI C-ABI": {
+      "builders": ["@simonklee"],
+      "description": "1:1 Rust native port of the OpenCode CLI/TUI built on a stable OpenTUI C-ABI, with native C-ABI plugins, inline video/PiP player, /automations viewer, and low verbosity sticky headers."
+    },
+    "OpenCode Desktop & GUI Plugins": {
+      "builders": ["@LukeParkerDev", "@brendonovich", "@Neriousy (GitHub GUI extension & desktop voice prototype)"],
+      "description": "Cross-platform native desktop app (multi-window, multi-server, GUI plugin system, rewritten off Electron in Dec 2026)."
+    },
+    "Psychoscript (Codemode Runtime)": {
+      "builders": ["@kitlangton (started)", "@rekram11 (expanded & made pluggable)", "@jlongster (rewrote & improved)"],
+      "description": "Standalone no-wasm JavaScript execution runtime with mid-execution pause/resume snapshots (+ Rust implementation), powering OpenCode codemode and Baku."
+    },
+    "Baku": {
+      "builders": ["@kmdrfx"],
+      "description": "Warm, headless Blender for agents with snapshots and exact rollback where agents write Psychoscript (removing Python from Blender)."
+    },
+    "blood & blood-motion": {
+      "builders": ["@kitlangton (blood language)", "@ryanvogel", "@Gsimone"],
+      "description": "New programming language ('faster than Rust', effect systems, metaprogramming, zero-cost worktrees) plus blood-motion used with Blender + Baku for Anomaly launch videos."
+    },
+    "Darkline": {
+      "builders": ["@anomalyco (unattributed individual in these 6 timelines)"],
+      "description": "100% free open-source PDF viewer and editor working across macOS, Linux, Windows, web, and MCP (launched 2026-12-18)."
+    },
+    "Tear": {
+      "builders": ["@anomalyco (unattributed individual in these 6 timelines)"],
+      "description": "Open-source simulation testing tool that runs programs in simulated environments under diverse conditions so coding agents can find bugs (launched 2026-12-10)."
+    },
+    "OpenMono": {
+      "builders": ["@anomalyco", "@kitlangton (voiceover)"],
+      "description": "Anomaly monospace font/product launched 2026-12-02."
+    },
+    "Hex": {
+      "builders": ["@opencode", "@Neriousy (day-1 Windows support)"],
+      "description": "Fast local voice-input app for coding agents across macOS, Windows, and Linux (stable release 2026-10-31)."
+    },
+    "OpenCode Console (STT/TTS & Embeddings)": {
+      "builders": ["@vimtor"],
+      "description": "Unified OpenAI-compatible API serving 13 STT/TTS models and 12 embedding models usable from any harness."
+    },
+    "OpenCode /goal, Background Compaction, & GitHub Extensions": {
+      "builders": ["@Neriousy"],
+      "description": "Built /goal mode, background compaction, GitHub GUI extension for Desktop, and GitHub issues/PRs TUI plugin for OpenCode v2."
+    },
+    "OpenCode Go / Go Plus Subscriptions": {
+      "builders": ["@alan__rice"],
+      "description": "Multi-month subscription discounts (3/6/12 months) and subscription promos."
+    },
+    "harness_feedback / Agent Report Classifier": {
+      "builders": ["@rekram11"],
+      "description": "Internal OpenCode feedback classifier routing grouped bugs to Slack where agents auto-open fixes or raise proposals."
+    },
+    "OpenCode TUI Design Tools": {
+      "builders": ["@arvsrn", "@jlongster", "@iamdavidhill (Head of Design)"],
+      "description": "Terminal-native TUI design tools and 'oc mini' compact start screen."
+    }
+  },
+  "otherAnomalyTeamDiscovered": [
+    {"handle": "@thdxr", "name": "Dax Raad", "bioOrRole": "Co-founder building @opencode at @anomalyco ('not the ceo')"},
+    {"handle": "@jayair", "name": "Jay V", "bioOrRole": "CEO @anomalyco @opencode"},
+    {"handle": "@iamdavidhill", "name": "David Hill", "bioOrRole": "Head of Design @opencode and @anomalyco (prev @terminaldotshop, @laravel)"},
+    {"handle": "@kitlangton", "name": "Kit Langton", "bioOrRole": "Engineer @opencode / creator of blood & started Psychoscript"},
+    {"handle": "@jlongster", "name": "James Long", "bioOrRole": "Engineer @opencode (prev @stripe, @actualbudget, @mozilla, started Prettier); Psychoscript & codemode"},
+    {"handle": "@kmdrfx", "name": "kmdrfx", "bioOrRole": "opentui/opencode @anomalyco; creator of Baku"},
+    {"handle": "@ryanvogel", "name": "Ryan Vogel", "bioOrRole": "Engineer @anomalyco (server architecture, blood-motion)"},
+    {"handle": "@vimtor", "name": "vimtor", "bioOrRole": "Engineer building OpenCode Console (STT/TTS, embeddings, multi-harness API)"},
+    {"handle": "@arvsrn", "name": "arvsrn", "bioOrRole": "Built TUI design tool for his work at @opencode"},
+    {"handle": "@Gsimone", "name": "Gsimone", "bioOrRole": "Product Eng building Anomaly videos with Blender + Baku + blood-motion"},
+    {"handle": "@fanjie", "name": "Fan Jie", "bioOrRole": "Mentioned by @rekram11 alongside B300 inference nodes"},
+    {"handle": "@juliana_ardila3", "name": "Juliana Ardila", "bioOrRole": "Posted Anomaly team photo ('dream team ❤️') RT'd by @Neriousy"}
+  ],
+  "projectsNotAttributedInTheseTimelines": [
+    "IsoCast",
+    "Hokum",
+    "Spaceman",
+    "Clip",
+    "Graft",
+    "Flicks",
+    "Rift",
+    "Deadbolt",
+    "Bellhop",
+    "Phonecall",
+    "Blackout"
+  ]
+}

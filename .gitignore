@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build & deploy outputs
+dist/
+.cloudflare/
+*.tsbuildinfo
+
+# Design/QA scratch
+.gestalt/
+
+# OS & editor
+.DS_Store
+.env
+.env.*

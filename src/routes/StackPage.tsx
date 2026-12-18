@@ -1,0 +1,95 @@
+import { useMemo } from "react";
+import { useQueryState } from "nuqs";
+import { ProductBrandTitle } from "../components/ProductBrandTitle";
+import type { AnomalyDataset, ProductItem } from "../data/types";
+import { formatNumber } from "../lib/format";
+import { itemParser } from "../lib/urlState";
+
+interface StackPageProps {
+  dataset: AnomalyDataset;
+}
+
+export function StackPage({ dataset }: StackPageProps) {
+  const [, setItem] = useQueryState("item", itemParser);
+
+  const productMap = useMemo(() => {
+    const m = new Map<string, ProductItem>();
+    for (const p of dataset.products) m.set(p.slug, p);
+    return m;
+  }, [dataset.products]);
+
+  return (
+    <div className="animate-view-enter mx-auto max-w-[1380px] px-5 sm:px-8">
+      <section className="border-b border-white/[0.12] pt-12 pb-10">
+        <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
+          <h1 className="anomaly-display text-4xl sm:text-6xl text-white">
+            The Anomaly stack.
+          </h1>
+          <div className="max-w-md space-y-2 lg:text-right">
+            <p className="font-mono-tech text-xs text-white/75">
+              &ldquo;OpenTUI · Rune · Psychoscript · Blood&rdquo; — @jayair
+            </p>
+            <p className="text-[13px] leading-relaxed text-white/48">
+              Everything Anomaly ships connects into one vertical stack: from a
+              zero-unsafe systems language and native renderer up to OpenCode
+              and dozens of Electron-free desktop apps.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <div className="divide-y divide-white/[0.12] pb-16">
+        {dataset.stackLayers.map((layer) => {
+          const items = layer.productSlugs
+            .map((s) => productMap.get(s))
+            .filter((p): p is ProductItem => Boolean(p));
+
+          return (
+            <section
+              key={layer.id}
+              className="grid grid-cols-1 gap-8 py-12 lg:grid-cols-[340px_1fr] lg:gap-14"
+            >
+              <div className="space-y-3 lg:sticky lg:top-[84px] lg:self-start">
+                <div className="anomaly-eyebrow text-white/40">
+                  Layer {layer.index}
+                </div>
+                <h2 className="anomaly-heading text-2xl sm:text-3xl text-white">
+                  {layer.name}
+                </h2>
+                <p className="text-sm leading-relaxed text-white/52">
+                  {layer.description}
+                </p>
+              </div>
+
+              <div className="divide-y divide-white/[0.08]">
+                {items.map((p) => (
+                  <button
+                    key={p.slug}
+                    type="button"
+                    onClick={() => setItem(p.slug)}
+                    className="ledger-row group flex w-full cursor-pointer items-start justify-between gap-4 py-4 pr-3 pl-3 text-left"
+                  >
+                    <div className="min-w-0">
+                      <div className="flex items-center gap-3">
+                        <ProductBrandTitle product={p} size="sm" active={false} eager />
+                        <span className="font-mono-tech text-[10px] tracking-[0.06em] text-white/34">
+                          {p.language}
+                        </span>
+                      </div>
+                      <p className="mt-1.5 line-clamp-1 text-xs text-white/48">
+                        {p.tagline}
+                      </p>
+                    </div>
+                    <div className="shrink-0 pt-[3px] font-mono-tech text-xs text-white/40">
+                      {p.stars > 0 ? formatNumber(p.stars) : "—"}
+                    </div>
+                  </button>
+                ))}
+              </div>
+            </section>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
