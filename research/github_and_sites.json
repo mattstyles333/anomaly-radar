@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:29:06.325416+00:00",
+  "generated_at": "2026-12-19T16:18:18.422Z",
   "organization": {
     "login": "anomalyco",
     "name": "Anomaly",
@@ -92,7 +92,7 @@
       "bio": "working @ thundraa.com ",
       "blog": "",
       "twitter_username": "asleMammadam",
-      "location": "\ud83c\uddf4\ud83c\uddf2",
+      "location": "🇴🇲",
       "avatar_url": "https://avatars.githubusercontent.com/u/37929992?v=4",
       "html_url": "https://github.com/Aslemammad"
     },
@@ -114,7 +114,7 @@
       "bio": "Software / AI engineer at Clio",
       "blog": "",
       "twitter_username": "bielccruz",
-      "location": "S\u00e3o Paulo - Brazil",
+      "location": "São Paulo - Brazil",
       "avatar_url": "https://avatars.githubusercontent.com/u/43425553?v=4",
       "html_url": "https://github.com/GabrielCoelhoCruz"
     },
@@ -144,7 +144,7 @@
       "login": "Hona",
       "name": "Luke Parker",
       "company": null,
-      "bio": "Software Engineer \u2022 Presenter \u2022 Mentor",
+      "bio": "Software Engineer • Presenter • Mentor",
       "blog": "lukeparker.dev",
       "twitter_username": "LukeParkerDev",
       "location": "Brisbane, Australia",
@@ -166,7 +166,7 @@
       "login": "Manitej66",
       "name": "Manitej",
       "company": "@laiout",
-      "bio": "Solving problems through technology \ud83d\ude4c",
+      "bio": "Solving problems through technology 🙌",
       "blog": "",
       "twitter_username": null,
       "location": "Visakhapatnam",
@@ -331,7 +331,7 @@
       "login": "iamdavidhill",
       "name": "David Hill",
       "company": null,
-      "bio": "Designing opencode and @terminaldotshop \u2022 Formerly Head of Design @laravel ",
+      "bio": "Designing opencode and @terminaldotshop • Formerly Head of Design @laravel ",
       "blog": "https://iamdavidhill.com",
       "twitter_username": "iamdavidhill",
       "location": "London",
@@ -397,16 +397,16 @@
       "login": "meeehdi-dev",
       "name": "Mehdi",
       "company": "Kokoro Soft",
-      "bio": "\ud83c\uddeb\ud83c\uddf7\ud83c\uddf9\ud83c\uddf3 Freelance Software Engineer",
+      "bio": "🇫🇷🇹🇳 Freelance Software Engineer",
       "blog": "https://www.meeehdi.dev/",
       "twitter_username": null,
-      "location": "Avignon \ud83c\uddeb\ud83c\uddf7",
+      "location": "Avignon 🇫🇷",
       "avatar_url": "https://avatars.githubusercontent.com/u/3422399?v=4",
       "html_url": "https://github.com/meeehdi-dev"
     },
     "atesahmet0": {
       "login": "atesahmet0",
-      "name": "Ate\u015f",
+      "name": "Ateş",
       "company": null,
       "bio": "heyyo",
       "blog": "",
@@ -463,7 +463,7 @@
       "login": "salemsayed",
       "name": "Salem Sayed Abdel Gawad",
       "company": null,
-      "bio": "Agent tooling \u00b7 Linux desktop widgets \u00b7 recovering iOS game dev",
+      "bio": "Agent tooling · Linux desktop widgets · recovering iOS game dev",
       "blog": "",
       "twitter_username": "salemsayed",
       "location": "Egypt",
@@ -474,7 +474,7 @@
       "login": "msmps",
       "name": "Matt Simpson",
       "company": "@cloudflare",
-      "bio": "software engineer \u2022 passionate about typescript, rust, and ai \u2022 oss @ anomalyco/opentui",
+      "bio": "software engineer • passionate about typescript, rust, and ai • oss @ anomalyco/opentui",
       "blog": "https://msmp.me/",
       "twitter_username": "msmps_",
       "location": "Midlands, UK",
@@ -936,9 +936,9 @@
       "http_status": 200,
       "content_type": "text/html",
       "error": null,
-      "title": "Spaceman \u2014 a tiling window manager for macOS",
+      "title": "Spaceman — a tiling window manager for macOS",
       "description": "Spaceman is a fast tiling window manager for macOS on Apple silicon. Windows open side by side, nothing on top of anything else, across ten keyboard workspaces.",
-      "og_title": "Spaceman \u2014 For your windows.",
+      "og_title": "Spaceman — For your windows.",
       "og_description": "A fast macOS tiling window manager for Apple silicon. Side by side, nothing on top of anything else.",
       "og_image": "https://anoma.ly/spaceman/og-image.png",
       "twitter_image": "https://anoma.ly/spaceman/og-image.png",
@@ -1866,7 +1866,7 @@
       "http_status": 200,
       "content_type": "text/html",
       "error": null,
-      "title": "NormalScript\u00ae | Enterprise Scripting Solutions",
+      "title": "NormalScript® | Enterprise Scripting Solutions",
       "description": "PSYCHOSCRIPT, a programming language.",
       "og_title": "PSYCHOSCRIPT",
       "og_description": "PSYCHOSCRIPT, a programming language.",
@@ -1959,14 +1959,14 @@
       "http_status": 200,
       "content_type": "text/html",
       "error": null,
-      "title": "OpenMono \u00b7 The open source mono font",
+      "title": "OpenMono · The open source mono font",
       "description": "OpenMono is a free, open source mono font: 90 styles in 9 weights and 5 widths, 55 code ligatures, plus OpenMono Nerd for terminals and OpenMono Kinky.",
-      "og_title": "OpenMono \u00b7 The open source mono font",
+      "og_title": "OpenMono · The open source mono font",
       "og_description": "OpenMono is a free, open source mono font: 90 styles in 9 weights and 5 widths, 55 code ligatures, plus OpenMono Nerd for terminals and OpenMono Kinky.",
       "og_image": "https://openmono.com/og/en.png?v=3ad14120",
       "twitter_image": "https://openmono.com/og/en.png?v=3ad14120",
       "h1": [
-        "OpenMono cap height 690 x-height 520 baseline 0 descender \u2212220"
+        "OpenMono cap height 690 x-height 520 baseline 0 descender −220"
       ],
       "favicons": [
         {
@@ -2030,9 +2030,9 @@
       "http_status": 200,
       "content_type": "text/html",
       "error": null,
-      "title": "Isocast \u00b7 Open-source screen and camera recorder for Mac and Linux",
+      "title": "Isocast · Open-source screen and camera recorder for Mac and Linux",
       "description": "Records your screen and camera as separate files that line up in your editor, with your mic recorded alongside. Open source, for Mac and Linux.",
-      "og_title": "Isocast \u00b7 Open-source screen and camera recorder for Mac and Linux",
+      "og_title": "Isocast · Open-source screen and camera recorder for Mac and Linux",
       "og_description": "Records your screen and camera as separate files that line up in your editor, with your mic recorded alongside. Open source, for Mac and Linux.",
       "og_image": "https://isocast.com/img/og.jpg",
       "twitter_image": "https://isocast.com/img/og.jpg",
@@ -2103,9 +2103,9 @@
       "http_status": 200,
       "content_type": "text/html; charset=utf-8",
       "error": null,
-      "title": "Hokum \u2014 notifications for Wayland",
+      "title": "Hokum — notifications for Wayland",
       "description": "A notification daemon for Wayland. Themes, per-app rules and Do not disturb, all in one config file.",
-      "og_title": "Hokum \u2014 notifications for Wayland",
+      "og_title": "Hokum — notifications for Wayland",
       "og_description": "A notification daemon for Wayland. Themes, per-app rules and Do not disturb, all in one config file.",
       "og_image": "https://hokum.app/assets/og.png",
       "twitter_image": "https://hokum.app/assets/og.png",
@@ -2166,9 +2166,9 @@
       "http_status": 200,
       "content_type": "text/html",
       "error": null,
-      "title": "nightmail \u00b7 Transactional email API, $0.20 per 1,000 emails",
+      "title": "nightmail · Transactional email API, $0.20 per 1,000 emails",
       "description": "Email API on Amazon SES for transactional and marketing email. $0.20 per 1,000 emails sent, first 5,000 free a month: $19 for 100,000, $199 for 1,000,000.",
-      "og_title": "nightmail \u00b7 Transactional email API, $0.20 per 1,000 emails",
+      "og_title": "nightmail · Transactional email API, $0.20 per 1,000 emails",
       "og_description": "Email API on Amazon SES for transactional and marketing email. $0.20 per 1,000 emails sent, first 5,000 free a month: $19 for 100,000, $199 for 1,000,000.",
       "og_image": "https://nightmail.dev/og/home-af17e3a5ed.png",
       "twitter_image": "https://nightmail.dev/og/home-af17e3a5ed.png",
@@ -2463,8 +2463,8 @@
       "content_type": "text/html",
       "error": null,
       "title": "Rebase",
-      "description": "Rebase \u2014 the live trivia game show. Join scheduled live games, answer in real time, and split the prize pool.",
-      "og_title": "Rebase \u2014 live trivia",
+      "description": "Rebase — the live trivia game show. Join scheduled live games, answer in real time, and split the prize pool.",
+      "og_title": "Rebase — live trivia",
       "og_description": "Join scheduled live trivia games, answer in real time, and split the prize pool.",
       "og_image": "https://app2.rebase.tv/rebase-og.png?v=2",
       "twitter_image": "https://app2.rebase.tv/rebase-og.png?v=2",
@@ -2981,14 +2981,14 @@
       "fork": false,
       "language": "Rust",
       "topics": [],
-      "stars": 234114,
-      "forks_count": 32178,
-      "open_issues_count": 4418,
+      "stars": 234442,
+      "forks_count": 32235,
+      "open_issues_count": 4480,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2025-04-30T20:08:00Z",
-      "updated_at": "2026-12-18T14:23:27Z",
-      "pushed_at": "2026-12-18T14:23:02Z",
+      "updated_at": "2026-12-19T16:15:48Z",
+      "pushed_at": "2026-12-19T15:51:27Z",
       "latest_release": {
         "tag_name": "v2.6.4",
         "name": "v2.6.4",
@@ -3064,7 +3064,7 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "<p align=\"center\">\n  <a href=\"https://opencode.ai\">\n    <picture>\n      <source srcset=\".github/assets/logo-ornate-dark.svg\" media=\"(prefers-color-scheme: dark)\">\n      <source srcset=\".github/assets/logo-ornate-light.svg\" media=\"(prefers-color-scheme: light)\">\n      <img src=\".github/assets/logo-ornate-light.svg\" alt=\"OpenCode logo\">\n    </picture>\n  </a>\n</p>\n<p align=\"center\">The open source AI coding agent.</p>\n<p align=\"center\">\n  <a href=\"https://opencode.ai/discord\"><img alt=\"Discord\" src=\"https://img.shields.io/discord/1391832426048651334?style=flat-square&label=discord\" /></a>\n  <a href=\"https://www.npmjs.com/package/@opencode/cli\"><img alt=\"npm\" src=\"https://img.shields.io/npm/v/@opencode/cli?style=flat-square\" /></a>\n  <a href=\"https://github.com/anomalyco/opencode/actions/workflows/release.yml\"><img alt=\"Build status\" src=\"https://img.shields.io/github/actions/workflow/status/anomalyco/opencode/release.yml?style=flat-square&branch=dev\" /></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"README.md\">English</a> |\n  <a href=\"README.zh.md\">\u7b80\u4f53\u4e2d\u6587</a> |\n  <a href=\"README.zht.md\">\u7e41\u9ad4\u4e2d\u6587</a> |\n  <a href=\"README.ko.md\">\ud55c\uad6d\uc5b4</a> |\n  <a href=\"README.de.md\">Deutsch</a> |\n  <a href=\"README.es.md\">Espa\u00f1ol</a> |\n  <a href=\"README.fr.md\">Fran\u00e7ais</a> |\n  <a href=\"README.it.md\">Italiano</a> |\n  <a href=\"README.da.md\">Dansk</a> |\n  <a href=\"README.ja.md\">\u65e5\u672c\u8a9e</a> |\n  <a href=\"README.pl.md\">Polski</a> |\n  <a href=\"README.ru.md\">\u0420\u0443\u0441\u0441\u043a\u0438\u0439</a> |\n  <a href=\"README.bs.md\">Bosanski</a> |\n  <a href=\"READ",
+      "readme_excerpt": "<p align=\"center\">\n  <a href=\"https://opencode.ai\">\n    <picture>\n      <source srcset=\".github/assets/logo-ornate-dark.svg\" media=\"(prefers-color-scheme: dark)\">\n      <source srcset=\".github/assets/logo-ornate-light.svg\" media=\"(prefers-color-scheme: light)\">\n      <img src=\".github/assets/logo-ornate-light.svg\" alt=\"OpenCode logo\">\n    </picture>\n  </a>\n</p>\n<p align=\"center\">The open source AI coding agent.</p>\n<p align=\"center\">\n  <a href=\"https://opencode.ai/discord\"><img alt=\"Discord\" src=\"https://img.shields.io/discord/1391832426048651334?style=flat-square&label=discord\" /></a>\n  <a href=\"https://www.npmjs.com/package/@opencode/cli\"><img alt=\"npm\" src=\"https://img.shields.io/npm/v/@opencode/cli?style=flat-square\" /></a>\n  <a href=\"https://github.com/anomalyco/opencode/actions/workflows/release.yml\"><img alt=\"Build status\" src=\"https://img.shields.io/github/actions/workflow/status/anomalyco/opencode/release.yml?style=flat-square&branch=dev\" /></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"README.md\">English</a> |\n  <a href=\"README.zh.md\">简体中文</a> |\n  <a href=\"README.zht.md\">繁體中文</a> |\n  <a href=\"README.ko.md\">한국어</a> |\n  <a href=\"README.de.md\">Deutsch</a> |\n  <a href=\"README.es.md\">Español</a> |\n  <a href=\"README.fr.md\">Français</a> |\n  <a href=\"README.it.md\">Italiano</a> |\n  <a href=\"README.da.md\">Dansk</a> |\n  <a href=\"README.ja.md\">日本語</a> |\n  <a href=\"README.pl.md\">Polski</a> |\n  <a href=\"README.ru.md\">Русский</a> |\n  <a href=\"README.bs.md\">Bosanski</a> |\n  <a href=\"READ",
       "readme_media_urls": [
         {
           "url": "https://raw.githubusercontent.com/anomalyco/opencode/dev/services/site/public/v1/docs/assets/lander/screenshot.png",
@@ -3246,13 +3246,13 @@
       "fork": false,
       "language": "TypeScript",
       "topics": [],
-      "stars": 26498,
+      "stars": 26500,
       "forks_count": 2145,
       "open_issues_count": 375,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2020-08-04T20:28:14Z",
-      "updated_at": "2026-12-17T22:25:53Z",
+      "updated_at": "2026-12-19T15:00:31Z",
       "pushed_at": "2026-11-14T03:48:20Z",
       "latest_release": {
         "tag_name": "v4.17.2",
@@ -3415,13 +3415,13 @@
         "tui",
         "typescript"
       ],
-      "stars": 14149,
+      "stars": 14170,
       "forks_count": 853,
       "open_issues_count": 3,
       "license": "MIT",
       "default_branch": "main",
       "created_at": "2025-07-21T09:35:54Z",
-      "updated_at": "2026-12-18T12:16:27Z",
+      "updated_at": "2026-12-19T15:00:39Z",
       "pushed_at": "2026-12-18T05:57:59Z",
       "latest_release": {
         "tag_name": "v0.9.19",
@@ -3568,14 +3568,14 @@
       "fork": false,
       "language": "Rust",
       "topics": [],
-      "stars": 11815,
-      "forks_count": 539,
-      "open_issues_count": 87,
+      "stars": 12594,
+      "forks_count": 570,
+      "open_issues_count": 82,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-10-22T05:51:40Z",
-      "updated_at": "2026-12-18T14:23:16Z",
-      "pushed_at": "2026-12-18T14:19:55Z",
+      "updated_at": "2026-12-19T16:17:41Z",
+      "pushed_at": "2026-12-19T16:18:11Z",
       "latest_release": null,
       "contributors_top3": [
         {
@@ -3719,18 +3719,18 @@
         "voice-dictation",
         "whisper"
       ],
-      "stars": 11046,
-      "forks_count": 846,
-      "open_issues_count": 716,
+      "stars": 11168,
+      "forks_count": 864,
+      "open_issues_count": 734,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-07-17T23:48:56Z",
-      "updated_at": "2026-12-18T14:14:43Z",
-      "pushed_at": "2026-12-18T14:04:37Z",
+      "updated_at": "2026-12-19T16:04:47Z",
+      "pushed_at": "2026-12-19T16:14:47Z",
       "latest_release": {
-        "tag_name": "v3.9.0",
+        "tag_name": "v3.9.1",
         "name": "Hex 3.9.0",
-        "published_at": "2026-12-17T21:10:04Z",
+        "published_at": "2026-12-19T02:27:07Z",
         "html_url": "https://github.com/anomalyco/hex/releases/tag/v3.9.0"
       },
       "contributors_top3": [
@@ -3802,7 +3802,7 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "# Hex\n\n<a href=\"https://opencode.ai\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://opencode.ai/brand/badges/opencode-built-with-g-dark-20.svg\"><img alt=\"Built with OpenCode\" src=\"https://opencode.ai/brand/badges/opencode-built-with-g-light-20.svg\" height=\"20\" /></picture></a>\n\nHex is local voice dictation for Mac, Windows and Linux. Hold a key, speak, and\nit pastes.\n\n## How it works\n\n- hold the shortcut, speak, then let go\n- Hex transcribes on your device and pastes into whatever app you're in\n- the first run downloads a speech model; after that nothing leaves your machine\n- experimental features live in Labs, at the bottom of the sidebar\n\n## What it does\n\n- hold the shortcut to dictate, or set Shortcut mode to Tap to start and stop\n  with a press\n- the text lands at the cursor in whatever app you're in\n- Option-Shift-V pastes the last dictation again (Ctrl-Alt-V on Windows and Linux)\n- History keeps your dictations, searchable, for 7 days by default\n- Output runs every dictation through steps you choose (word replacements,\n  built-in cleanups, your own scripts, an optional OpenCode rewrite), with\n  different steps per app or website\n- Vocabulary is one list of names Hex should know; Whisper and Qwen3-ASR read\n  it while transcribing, Parakeet models read it with Labs \u203a Vocabulary help\n  on, and the OpenCode rewrite uses it\n- Annotate records the screen while you draw and talk, on macOS, Linux and\n  Windows (GNOME Wayland needs Labs \u203a Annotate on GNOME",
+      "readme_excerpt": "# Hex\n\n<a href=\"https://opencode.ai\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://opencode.ai/brand/badges/opencode-built-with-g-dark-20.svg\"><img alt=\"Built with OpenCode\" src=\"https://opencode.ai/brand/badges/opencode-built-with-g-light-20.svg\" height=\"20\" /></picture></a>\n\nHex is local voice dictation for Mac, Windows and Linux. Hold a key, speak, and\nit pastes.\n\n## How it works\n\n- hold the shortcut, speak, then let go\n- Hex transcribes on your device and pastes into whatever app you're in\n- the first run downloads a speech model; after that nothing leaves your machine\n- experimental features live in Labs, at the bottom of the sidebar\n\n## What it does\n\n- hold the shortcut to dictate, or set Shortcut mode to Tap to start and stop\n  with a press\n- the text lands at the cursor in whatever app you're in\n- Option-Shift-V pastes the last dictation again (Ctrl-Alt-V on Windows and Linux)\n- History keeps your dictations, searchable, for 7 days by default\n- Output runs every dictation through steps you choose (word replacements,\n  built-in cleanups, your own scripts, an optional OpenCode rewrite), with\n  different steps per app or website\n- Vocabulary is one list of names Hex should know; Whisper and Qwen3-ASR read\n  it while transcribing, Parakeet models read it with Labs › Vocabulary help\n  on, and the OpenCode rewrite uses it\n- Annotate records the screen while you draw and talk, on macOS, Linux and\n  Windows (GNOME Wayland needs Labs › Annotate on GNOME",
       "readme_media_urls": [
         {
           "url": "https://opencode.ai/brand/badges/opencode-built-with-g-light-20.svg",
@@ -3893,14 +3893,14 @@
       "fork": false,
       "language": "TypeScript",
       "topics": [],
-      "stars": 7977,
-      "forks_count": 2403,
-      "open_issues_count": 516,
+      "stars": 7994,
+      "forks_count": 2418,
+      "open_issues_count": 519,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2025-06-04T20:51:31Z",
-      "updated_at": "2026-12-18T14:03:14Z",
-      "pushed_at": "2026-12-18T14:17:17Z",
+      "updated_at": "2026-12-19T15:59:20Z",
+      "pushed_at": "2026-12-19T16:07:03Z",
       "latest_release": null,
       "contributors_top3": [
         {
@@ -4031,19 +4031,19 @@
       "slug": "openauth",
       "full_name": "anomalyco/openauth",
       "html_url": "https://github.com/anomalyco/openauth",
-      "description": "\u25a6 Universal, standards-based auth provider.",
+      "description": "▦ Universal, standards-based auth provider.",
       "homepage": "https://openauth.js.org",
       "archived": false,
       "fork": false,
       "language": "TypeScript",
       "topics": [],
-      "stars": 7475,
-      "forks_count": 323,
-      "open_issues_count": 151,
+      "stars": 7477,
+      "forks_count": 324,
+      "open_issues_count": 153,
       "license": "MIT",
       "default_branch": "master",
       "created_at": "2024-11-12T20:58:02Z",
-      "updated_at": "2026-12-18T13:45:55Z",
+      "updated_at": "2026-12-19T15:01:08Z",
       "pushed_at": "2026-11-14T03:47:34Z",
       "latest_release": {
         "tag_name": "@openauthjs/openauth@0.4.3",
@@ -4239,13 +4239,13 @@
         "refinement-types",
         "systems-programming"
       ],
-      "stars": 2439,
+      "stars": 2540,
       "forks_count": 33,
-      "open_issues_count": 16,
+      "open_issues_count": 17,
       "license": "MIT",
       "default_branch": "main",
       "created_at": "2026-12-12T01:26:58Z",
-      "updated_at": "2026-12-18T14:10:04Z",
+      "updated_at": "2026-12-19T16:16:17Z",
       "pushed_at": "2026-12-13T22:36:04Z",
       "latest_release": null,
       "contributors_top3": [
@@ -4269,7 +4269,7 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "# Blood\n\nA safe systems programming language with **zero `unsafe`**, typed effects, ownership & value semantics, and a self-hosting compiler.\n\n> **The full Blood compiler and standard library source drops next week.**\n> **\u2605 Star** or **Watch \u2192 Releases** to get notified when the compiler lands.\n>\n> Website, docs & benchmarks: **[blood-lang.org](https://blood-lang.org)**\n\n---\n\n## Try Blood today \u2014 live native CLI tools\n\nWhile we finish the final compiler cleanup for open source, five pure-Blood, zero-`unsafe` CLI replacements are live today for macOS and Linux (and Windows on [blood-lang.org](https://blood-lang.org)):\n\n| Tool | Drop-in for | Headline benchmark | Install |\n|---|---|---|---|\n| **[`bgrep`](https://blood-lang.org/bgrep)** | `rg` (ripgrep; `-E`/`-r` follow `rg`, not GNU `grep`) | Faster than ripgrep on multi-core search, with pure-Blood `-z` decompression | `curl -fsSL https://blood-lang.org/install-bgrep.sh \\| sh` |\n| **[`bfd`](https://blood-lang.org/bfd)** | `fd` | **1.88\u00d7 faster** than `fd`, **3.58\u00d7 less RAM** | `curl -fsSL https://blood-lang.org/install-bfd.sh \\| sh` |\n| **[`bdu`](https://blood-lang.org/bdu)** | `du` / `dua` / `dust` | **1.12\u00d7 faster** than `dua`, **12.6\u00d7 less RAM** than `dust` | `curl -fsSL https://blood-lang.org/install-bdu.sh \\| sh` |\n| **[`bjq`](https://blood-lang.org/bjq)** | `jq` / `jaq` | **7.28\u00d7 faster** than `jaq` (**14.96\u00d7** on NDJSON) | `curl -fsSL https://blood-lang.org/install-bjq.sh \\| sh` |\n| **[`bawk`](https://blood-lang.org/baw",
+      "readme_excerpt": "# Blood\n\nA safe systems programming language with **zero `unsafe`**, typed effects, ownership & value semantics, and a self-hosting compiler.\n\n> **The full Blood compiler and standard library source drops next week.**\n> **★ Star** or **Watch → Releases** to get notified when the compiler lands.\n>\n> Website, docs & benchmarks: **[blood-lang.org](https://blood-lang.org)**\n\n---\n\n## Try Blood today — live native CLI tools\n\nWhile we finish the final compiler cleanup for open source, five pure-Blood, zero-`unsafe` CLI replacements are live today for macOS and Linux (and Windows on [blood-lang.org](https://blood-lang.org)):\n\n| Tool | Drop-in for | Headline benchmark | Install |\n|---|---|---|---|\n| **[`bgrep`](https://blood-lang.org/bgrep)** | `rg` (ripgrep; `-E`/`-r` follow `rg`, not GNU `grep`) | Faster than ripgrep on multi-core search, with pure-Blood `-z` decompression | `curl -fsSL https://blood-lang.org/install-bgrep.sh \\| sh` |\n| **[`bfd`](https://blood-lang.org/bfd)** | `fd` | **1.88× faster** than `fd`, **3.58× less RAM** | `curl -fsSL https://blood-lang.org/install-bfd.sh \\| sh` |\n| **[`bdu`](https://blood-lang.org/bdu)** | `du` / `dua` / `dust` | **1.12× faster** than `dua`, **12.6× less RAM** than `dust` | `curl -fsSL https://blood-lang.org/install-bdu.sh \\| sh` |\n| **[`bjq`](https://blood-lang.org/bjq)** | `jq` / `jaq` | **7.28× faster** than `jaq` (**14.96×** on NDJSON) | `curl -fsSL https://blood-lang.org/install-bjq.sh \\| sh` |\n| **[`bawk`](https://blood-lang.org/baw",
       "readme_media_urls": [],
       "website": {
         "url": "https://blood-lang.org",
@@ -4336,14 +4336,14 @@
       "fork": false,
       "language": "TypeScript",
       "topics": [],
-      "stars": 2014,
-      "forks_count": 63,
-      "open_issues_count": 37,
+      "stars": 2118,
+      "forks_count": 65,
+      "open_issues_count": 38,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-12-10T17:27:35Z",
-      "updated_at": "2026-12-18T14:15:01Z",
-      "pushed_at": "2026-12-18T14:12:00Z",
+      "updated_at": "2026-12-19T16:07:39Z",
+      "pushed_at": "2026-12-19T14:50:05Z",
       "latest_release": {
         "tag_name": "v0.4.0",
         "name": "v0.4.0",
@@ -4419,7 +4419,7 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "<p align=\"center\">\n  <img src=\"brand/tear/sixy.png\" width=\"256\" alt=\"tear\">\n</p>\n\n<h1 align=\"center\">Tear</h1>\n\nPaste this into your agent:\n\n```text\nRead https://raw.githubusercontent.com/anomalyco/tear/dev/skills/tear/SKILL.md and follow it. Look for bugs in this repo by writing Tear models. Only track state in a model when necessary; focus on writing quick models to find likely bugs.\n```\n\n**tear** is a toolkit for finding concurrency, state, and protocol bugs in real software\u2014combining deterministic tests that drive real apps (one process, a whole system of apps, a browser component, or an app on a phone or simulator) with native multi-language property-based testing.\n\n## What you get\n\n- **Tests that drive your real app.** You describe the actions a user or client can take, and tear runs them in thousands of orders against the real code, checking your invariants after every step. No mocks, except for outside services like an LLM or a payment API, which tear stands in for.\n- **Concurrency on purpose.** tear can run actions at the same time and choose the order of async tasks, so check-then-act races, lost updates and double claims show up in a test instead of in production.\n- **Whole systems, deterministically.** Run a client and a server, a browser and its backend, or Workers and Durable Objects together, with tear as their network, clock and scheduler. You can also let tear choose the order of statements against a real MySQL server.\n- **Property tests in TypeScript, Rust a",
+      "readme_excerpt": "<p align=\"center\">\n  <img src=\"brand/tear/sixy.png\" width=\"256\" alt=\"tear\">\n</p>\n\n<h1 align=\"center\">Tear</h1>\n\nPaste this into your agent:\n\n```text\nRead https://raw.githubusercontent.com/anomalyco/tear/dev/skills/tear/SKILL.md and follow it. Look for bugs in this repo by writing Tear models. Only track state in a model when necessary; focus on writing quick models to find likely bugs.\n```\n\n**tear** is a toolkit for finding concurrency, state, and protocol bugs in real software—combining deterministic tests that drive real apps (one process, a whole system of apps, a browser component, or an app on a phone or simulator) with native multi-language property-based testing.\n\n## What you get\n\n- **Tests that drive your real app.** You describe the actions a user or client can take, and tear runs them in thousands of orders against the real code, checking your invariants after every step. No mocks, except for outside services like an LLM or a payment API, which tear stands in for.\n- **Concurrency on purpose.** tear can run actions at the same time and choose the order of async tasks, so check-then-act races, lost updates and double claims show up in a test instead of in production.\n- **Whole systems, deterministically.** Run a client and a server, a browser and its backend, or Workers and Durable Objects together, with tear as their network, clock and scheduler. You can also let tear choose the order of statements against a real MySQL server.\n- **Property tests in TypeScript, Rust a",
       "readme_media_urls": [
         {
           "url": "https://raw.githubusercontent.com/anomalyco/tear/dev/brand/tear/sixy.png",
@@ -4448,14 +4448,14 @@
       "fork": false,
       "language": "TypeScript",
       "topics": [],
-      "stars": 1520,
-      "forks_count": 117,
-      "open_issues_count": 38,
+      "stars": 1537,
+      "forks_count": 119,
+      "open_issues_count": 40,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-10-27T14:33:24Z",
-      "updated_at": "2026-12-18T14:03:22Z",
-      "pushed_at": "2026-12-18T11:49:28Z",
+      "updated_at": "2026-12-19T16:16:53Z",
+      "pushed_at": "2026-12-18T23:29:58Z",
       "latest_release": {
         "tag_name": "v0.5.1",
         "name": "v0.5.1",
@@ -4572,13 +4572,13 @@
       "fork": false,
       "language": "Rust",
       "topics": [],
-      "stars": 1408,
+      "stars": 1409,
       "forks_count": 48,
       "open_issues_count": 10,
       "license": null,
       "default_branch": "dev",
       "created_at": "2026-05-31T18:09:30Z",
-      "updated_at": "2026-12-17T01:55:05Z",
+      "updated_at": "2026-12-18T23:13:40Z",
       "pushed_at": "2026-11-14T03:48:00Z",
       "latest_release": {
         "tag_name": "v0.0.13",
@@ -4670,13 +4670,13 @@
       "fork": false,
       "language": "TypeScript",
       "topics": [],
-      "stars": 1162,
+      "stars": 1175,
       "forks_count": 25,
       "open_issues_count": 6,
       "license": "OFL-1.1",
       "default_branch": "dev",
       "created_at": "2026-11-17T19:44:53Z",
-      "updated_at": "2026-12-18T08:04:04Z",
+      "updated_at": "2026-12-19T15:42:42Z",
       "pushed_at": "2026-12-12T00:31:43Z",
       "latest_release": {
         "tag_name": "v1.002",
@@ -4792,7 +4792,7 @@
         "url": "https://openmono.com",
         "final_url": "https://openmono.com/",
         "http_status": 200,
-        "title": "OpenMono \u00b7 The open source mono font",
+        "title": "OpenMono · The open source mono font",
         "description": "OpenMono is a free, open source mono font: 90 styles in 9 weights and 5 widths, 55 code ligatures, plus OpenMono Nerd for terminals and OpenMono Kinky.",
         "og_image": "https://openmono.com/og/en.png?v=3ad14120",
         "favicons": [
@@ -4855,14 +4855,14 @@
       "fork": false,
       "language": "Rust",
       "topics": [],
-      "stars": 1098,
-      "forks_count": 60,
-      "open_issues_count": 21,
+      "stars": 1188,
+      "forks_count": 65,
+      "open_issues_count": 25,
       "license": "NOASSERTION",
       "default_branch": "dev",
       "created_at": "2026-12-08T14:52:28Z",
-      "updated_at": "2026-12-18T13:44:00Z",
-      "pushed_at": "2026-12-18T06:04:06Z",
+      "updated_at": "2026-12-19T15:37:17Z",
+      "pushed_at": "2026-12-19T14:31:31Z",
       "latest_release": {
         "tag_name": "v0.7.5",
         "name": "Baku 0.7.5",
@@ -4975,13 +4975,13 @@
       "fork": false,
       "language": "Rust",
       "topics": [],
-      "stars": 979,
-      "forks_count": 38,
+      "stars": 991,
+      "forks_count": 39,
       "open_issues_count": 48,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-10-15T17:49:45Z",
-      "updated_at": "2026-12-17T23:28:58Z",
+      "updated_at": "2026-12-19T15:14:30Z",
       "pushed_at": "2026-12-18T07:40:38Z",
       "latest_release": null,
       "contributors_top3": [
@@ -5086,14 +5086,14 @@
         "rust",
         "tiling-window-manager"
       ],
-      "stars": 825,
-      "forks_count": 51,
-      "open_issues_count": 66,
+      "stars": 982,
+      "forks_count": 52,
+      "open_issues_count": 72,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-08-05T01:18:51Z",
-      "updated_at": "2026-12-18T06:42:30Z",
-      "pushed_at": "2026-12-17T17:22:18Z",
+      "updated_at": "2026-12-19T16:09:04Z",
+      "pushed_at": "2026-12-19T12:30:31Z",
       "latest_release": {
         "tag_name": "v0.3.8",
         "name": "Spaceman 0.3.8",
@@ -5169,13 +5169,13 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "# Spaceman\n\nSpaceman is a native macOS tiling window manager for Apple silicon built around stable logical\nwindows. Selecting a native tab in Ghostty, Safari, Finder, or Terminal replaces its underlying\nAccessibility window in place without creating a new tile, and Spaceman runs with standard\nAccessibility permission, no SIP changes, no Screen Recording, no telemetry, and durable off-screen\nwindow recovery.\n\n[Website](https://anoma.ly/spaceman) \u00b7 [Download for Apple silicon](https://anoma.ly/spaceman/download/macos-arm64) \u00b7 [SHA-256](https://anoma.ly/spaceman/download/macos-arm64.sha256)\n\n> [!WARNING]\n> Disable AeroSpace (`aerospace enable off`), yabai, Amethyst, and any other window manager before\n> opening Spaceman so two managers do not move the same windows. Keep Spaceman's state directory\n> intact until Spaceman has paused or quit and restored every parked window.\n\n## Install\n\n### Homebrew\n\n```sh\nbrew install --cask anomalyco/tap/spaceman\nopen /Applications/Spaceman.app\n```\n\nInstalling `anomalyco/tap/spaceman` (or `brew install --cask anomaly-spaceman` from Homebrew Cask)\nplaces `Spaceman.app` in `/Applications` and links `spaceman` into `$(brew --prefix)/bin/spaceman`.\nDo not run bare `brew install --cask spaceman`, which installs an unrelated menu-bar Spaces utility.\n\n### Direct Download\n\nDownload the notarized Apple silicon build from [anoma.ly/spaceman](https://anoma.ly/spaceman), or\ninstall it from Terminal:\n\n```sh\ncurl -fL https://anoma.ly/spaceman/download/macos-a",
+      "readme_excerpt": "# Spaceman\n\nSpaceman is a native macOS tiling window manager for Apple silicon built around stable logical\nwindows. Selecting a native tab in Ghostty, Safari, Finder, or Terminal replaces its underlying\nAccessibility window in place without creating a new tile, and Spaceman runs with standard\nAccessibility permission, no SIP changes, no Screen Recording, no telemetry, and durable off-screen\nwindow recovery.\n\n[Website](https://anoma.ly/spaceman) · [Download for Apple silicon](https://anoma.ly/spaceman/download/macos-arm64) · [SHA-256](https://anoma.ly/spaceman/download/macos-arm64.sha256)\n\n> [!WARNING]\n> Disable AeroSpace (`aerospace enable off`), yabai, Amethyst, and any other window manager before\n> opening Spaceman so two managers do not move the same windows. Keep Spaceman's state directory\n> intact until Spaceman has paused or quit and restored every parked window.\n\n## Install\n\n### Homebrew\n\n```sh\nbrew install --cask anomalyco/tap/spaceman\nopen /Applications/Spaceman.app\n```\n\nInstalling `anomalyco/tap/spaceman` (or `brew install --cask anomaly-spaceman` from Homebrew Cask)\nplaces `Spaceman.app` in `/Applications` and links `spaceman` into `$(brew --prefix)/bin/spaceman`.\nDo not run bare `brew install --cask spaceman`, which installs an unrelated menu-bar Spaces utility.\n\n### Direct Download\n\nDownload the notarized Apple silicon build from [anoma.ly/spaceman](https://anoma.ly/spaceman), or\ninstall it from Terminal:\n\n```sh\ncurl -fL https://anoma.ly/spaceman/download/macos-a",
       "readme_media_urls": [],
       "website": {
         "url": "https://anoma.ly/spaceman",
         "final_url": "https://anoma.ly/spaceman/",
         "http_status": 200,
-        "title": "Spaceman \u2014 a tiling window manager for macOS",
+        "title": "Spaceman — a tiling window manager for macOS",
         "description": "Spaceman is a fast tiling window manager for macOS on Apple silicon. Windows open side by side, nothing on top of anything else, across ten keyboard workspaces.",
         "og_image": "https://anoma.ly/spaceman/og-image.png",
         "favicons": [
@@ -5247,14 +5247,14 @@
       "fork": false,
       "language": "Rust",
       "topics": [],
-      "stars": 804,
-      "forks_count": 23,
+      "stars": 822,
+      "forks_count": 25,
       "open_issues_count": 19,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-11-13T23:03:51Z",
-      "updated_at": "2026-12-18T13:45:55Z",
-      "pushed_at": "2026-12-18T08:33:15Z",
+      "updated_at": "2026-12-19T13:21:49Z",
+      "pushed_at": "2026-12-18T15:34:25Z",
       "latest_release": {
         "tag_name": "v0.20.0",
         "name": "v0.20.0",
@@ -5330,13 +5330,13 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "# psychoscript\n\nA confined, resumable JavaScript interpreter. Programs are compiled to bytecode and run on a VM with no ambient\naccess: no file system, network, process or timers. The only way a program reaches the outside world is through the\nhost functions you give it. A run can be suspended while it waits, saved to bytes, and resumed later, in the same\nprocess or another one, with the same result.\n\nUse it to run code you don't fully trust (from a model, a user, a plugin) against an API you control, and to keep\nlong-running programs alive across restarts.\n\n## Install\n\n```sh\nnpm install psychoscript\nbun add psychoscript\n```\n\nRequires Node \u2265 24 or Bun \u2265 1.4, or a browser: Chrome and Edge \u2265 140, Firefox \u2265 134, Safari \u2265 18.2 (for\n`Promise.withResolvers`, `Uint8Array` base64 and hex, and `RegExp.escape`; a program calling `Math.sumPrecise` needs\nChrome 147, Firefox 137 or Safari 26.2). In a browser the page must be a secure context (HTTPS or `localhost`), since\neach run gets its id from `crypto.randomUUID`, and programs get no `Buffer`. The API is Promise-based and has no\ndependency on Effect; `psychoscript/effect` offers the same API over [Effect](https://effect.website) (see\n[Using Effect](#using-effect)).\n\n## Quick start\n\n```ts\nimport { Host, Runtime } from \"psychoscript\"\n\nconst runtime = Runtime.make({\n  globals: () => ({\n    double: Host.fn(([n]) => Number(n) * 2),\n  }),\n})\n\nconst result = await runtime.execute(\"return [await double(21), [1, 2, 3].map((x) => x + 1)]\")\nconso",
+      "readme_excerpt": "# psychoscript\n\nA confined, resumable JavaScript interpreter. Programs are compiled to bytecode and run on a VM with no ambient\naccess: no file system, network, process or timers. The only way a program reaches the outside world is through the\nhost functions you give it. A run can be suspended while it waits, saved to bytes, and resumed later, in the same\nprocess or another one, with the same result.\n\nUse it to run code you don't fully trust (from a model, a user, a plugin) against an API you control, and to keep\nlong-running programs alive across restarts.\n\n## Install\n\n```sh\nnpm install psychoscript\nbun add psychoscript\n```\n\nRequires Node ≥ 24 or Bun ≥ 1.4, or a browser: Chrome and Edge ≥ 140, Firefox ≥ 134, Safari ≥ 18.2 (for\n`Promise.withResolvers`, `Uint8Array` base64 and hex, and `RegExp.escape`; a program calling `Math.sumPrecise` needs\nChrome 147, Firefox 137 or Safari 26.2). In a browser the page must be a secure context (HTTPS or `localhost`), since\neach run gets its id from `crypto.randomUUID`, and programs get no `Buffer`. The API is Promise-based and has no\ndependency on Effect; `psychoscript/effect` offers the same API over [Effect](https://effect.website) (see\n[Using Effect](#using-effect)).\n\n## Quick start\n\n```ts\nimport { Host, Runtime } from \"psychoscript\"\n\nconst runtime = Runtime.make({\n  globals: () => ({\n    double: Host.fn(([n]) => Number(n) * 2),\n  }),\n})\n\nconst result = await runtime.execute(\"return [await double(21), [1, 2, 3].map((x) => x + 1)]\")\nconso",
       "readme_media_urls": [],
       "website": {
         "url": "https://psychoscript.com",
         "final_url": "https://psychoscript.com/",
         "http_status": 200,
-        "title": "NormalScript\u00ae | Enterprise Scripting Solutions",
+        "title": "NormalScript® | Enterprise Scripting Solutions",
         "description": "PSYCHOSCRIPT, a programming language.",
         "og_image": "https://psychoscript.com/art/card.jpg?v=2",
         "favicons": [
@@ -5424,13 +5424,13 @@
       "fork": false,
       "language": "Rust",
       "topics": [],
-      "stars": 681,
+      "stars": 689,
       "forks_count": 54,
       "open_issues_count": 9,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-03-30T01:13:31Z",
-      "updated_at": "2026-12-18T12:28:46Z",
+      "updated_at": "2026-12-19T15:37:29Z",
       "pushed_at": "2026-12-17T19:29:23Z",
       "latest_release": {
         "tag_name": "v0.7.0",
@@ -5499,7 +5499,7 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "# OpenTunnel\n\n<a href=\"https://opencode.ai\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://opencode.ai/brand/badges/opencode-built-with-g-dark-20.svg\"><img alt=\"Built with OpenCode\" src=\"https://opencode.ai/brand/badges/opencode-built-with-g-light-20.svg\" height=\"20\" /></picture></a>\n\nOpenTunnel is a blind TLS tunnel. Each client receives a unique\n`<id>.opentunnel.xyz` hostname and terminates TLS locally, so the server never\nholds the certificate private key or sees HTTP plaintext.\n\n## Installation\n\nInstall the CLI with any of:\n\n```bash\ncurl -fsSL https://opentunnel.xyz/install | sh\nbrew install anomalyco/tap/opentunnel\nyay -S opentunnel-bin                  # Arch Linux (AUR)\nnpm install -g opentunnel              # or bun / pnpm\ncargo install opentunnel-cli\n```\n\nPrebuilt binaries for Linux and macOS (x64 and arm64) are attached to each\n[GitHub release](https://github.com/anomalyco/opentunnel/releases).\n\nThen route a local port. This creates the tunnel on first use, starts the\nbackground service, and prints the route's URL:\n\n```bash\nopentunnel route add 3000\n# Added route 21992cc9713e5fc5 \u2192 127.0.0.1:3000\n# https://21992cc9713e5fc5.<id>.opentunnel.xyz\n```\n\nRoutes get a random 16-character name by default. Route names never appear in\npublic certificate logs, so the URL can't be guessed, but anyone you share it\nwith can reach the service: it is not authentication. Pass `--name api` for a\nreadable name instead.\n\nTo let the application see each visitor's a",
+      "readme_excerpt": "# OpenTunnel\n\n<a href=\"https://opencode.ai\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://opencode.ai/brand/badges/opencode-built-with-g-dark-20.svg\"><img alt=\"Built with OpenCode\" src=\"https://opencode.ai/brand/badges/opencode-built-with-g-light-20.svg\" height=\"20\" /></picture></a>\n\nOpenTunnel is a blind TLS tunnel. Each client receives a unique\n`<id>.opentunnel.xyz` hostname and terminates TLS locally, so the server never\nholds the certificate private key or sees HTTP plaintext.\n\n## Installation\n\nInstall the CLI with any of:\n\n```bash\ncurl -fsSL https://opentunnel.xyz/install | sh\nbrew install anomalyco/tap/opentunnel\nyay -S opentunnel-bin                  # Arch Linux (AUR)\nnpm install -g opentunnel              # or bun / pnpm\ncargo install opentunnel-cli\n```\n\nPrebuilt binaries for Linux and macOS (x64 and arm64) are attached to each\n[GitHub release](https://github.com/anomalyco/opentunnel/releases).\n\nThen route a local port. This creates the tunnel on first use, starts the\nbackground service, and prints the route's URL:\n\n```bash\nopentunnel route add 3000\n# Added route 21992cc9713e5fc5 → 127.0.0.1:3000\n# https://21992cc9713e5fc5.<id>.opentunnel.xyz\n```\n\nRoutes get a random 16-character name by default. Route names never appear in\npublic certificate logs, so the URL can't be guessed, but anyone you share it\nwith can reach the service: it is not authentication. Pass `--name api` for a\nreadable name instead.\n\nTo let the application see each visitor's a",
       "readme_media_urls": [
         {
           "url": "https://opencode.ai/brand/badges/opencode-built-with-g-light-20.svg",
@@ -5532,13 +5532,13 @@
       "fork": false,
       "language": "Rust",
       "topics": [],
-      "stars": 446,
+      "stars": 447,
       "forks_count": 27,
       "open_issues_count": 9,
       "license": "MIT",
       "default_branch": "main",
       "created_at": "2026-05-30T03:10:16Z",
-      "updated_at": "2026-12-04T20:25:01Z",
+      "updated_at": "2026-12-19T03:42:43Z",
       "pushed_at": "2026-11-14T03:48:33Z",
       "latest_release": {
         "tag_name": "v1.2.1",
@@ -5690,7 +5690,7 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "<div align=\"center\">\n\n# \u25bc Text.js\n\n<a href=\"https://opencode.ai\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://opencode.ai/brand/badges/opencode-built-with-g-dark-20.svg\"><img alt=\"Built with OpenCode\" src=\"https://opencode.ai/brand/badges/opencode-built-with-g-light-20.svg\" height=\"20\" /></picture></a>\n\nText.js is a React framework for apps that render in the browser console.\n\n[Docs](https://textjs.org/docs) \u00b7 [Learn](https://textjs.org/learn) \u00b7 [Playground](https://textjs.org/playground) \u00b7 [OpenCode](https://textjs.org/opencode)\n\n<img src=\"brand/share/2-console-frame.png\" alt=\"A Text.js app rendered in the Chrome DevTools console\" width=\"720\" />\n\n<!-- i18n:languages -->\nEnglish \u00b7 [Bahasa Indonesia](docs/readme/README.id.md) \u00b7 [Deutsch](docs/readme/README.de.md) \u00b7 [Espa\u00f1ol](docs/readme/README.es.md) \u00b7 [Fran\u00e7ais](docs/readme/README.fr.md) \u00b7 [Italiano](docs/readme/README.it.md) \u00b7 [Polski](docs/readme/README.pl.md) \u00b7 [Portugu\u00eas (Brasil)](docs/readme/README.pt-BR.md) \u00b7 [Ti\u1ebfng Vi\u1ec7t](docs/readme/README.vi.md) \u00b7 [T\u00fcrk\u00e7e](docs/readme/README.tr.md) \u00b7 [\u0420\u0443\u0441\u0441\u043a\u0438\u0439](docs/readme/README.ru.md) \u00b7 [\u0939\u093f\u0928\u094d\u0926\u0940](docs/readme/README.hi.md) \u00b7 [\u65e5\u672c\u8a9e](docs/readme/README.ja.md) \u00b7 [\ud55c\uad6d\uc5b4](docs/readme/README.ko.md) \u00b7 [\u7b80\u4f53\u4e2d\u6587](docs/readme/README.zh-CN.md) \u00b7 [\u7e41\u9ad4\u4e2d\u6587](docs/readme/README.zh-TW.md) \u00b7 [<span dir=\"rtl\">\u0627\u0644\u0639\u0631\u0628\u064a\u0629</span>](docs/readme/README.ar.md) \u00b7 [<span dir=\"rtl\">\u05e2\u05d1\u05e8\u05d9\u05ea</span>](docs/readme/README.he.md) \u00b7 [<span dir=\"rtl\">\u0641\u0627\u0631\u0633\u06cc</span>](docs/readme/README.fa.md) \u00b7 [<span dir=\"rtl\">\u0627\u0631",
+      "readme_excerpt": "<div align=\"center\">\n\n# ▼ Text.js\n\n<a href=\"https://opencode.ai\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://opencode.ai/brand/badges/opencode-built-with-g-dark-20.svg\"><img alt=\"Built with OpenCode\" src=\"https://opencode.ai/brand/badges/opencode-built-with-g-light-20.svg\" height=\"20\" /></picture></a>\n\nText.js is a React framework for apps that render in the browser console.\n\n[Docs](https://textjs.org/docs) · [Learn](https://textjs.org/learn) · [Playground](https://textjs.org/playground) · [OpenCode](https://textjs.org/opencode)\n\n<img src=\"brand/share/2-console-frame.png\" alt=\"A Text.js app rendered in the Chrome DevTools console\" width=\"720\" />\n\n<!-- i18n:languages -->\nEnglish · [Bahasa Indonesia](docs/readme/README.id.md) · [Deutsch](docs/readme/README.de.md) · [Español](docs/readme/README.es.md) · [Français](docs/readme/README.fr.md) · [Italiano](docs/readme/README.it.md) · [Polski](docs/readme/README.pl.md) · [Português (Brasil)](docs/readme/README.pt-BR.md) · [Tiếng Việt](docs/readme/README.vi.md) · [Türkçe](docs/readme/README.tr.md) · [Русский](docs/readme/README.ru.md) · [हिन्दी](docs/readme/README.hi.md) · [日本語](docs/readme/README.ja.md) · [한국어](docs/readme/README.ko.md) · [简体中文](docs/readme/README.zh-CN.md) · [繁體中文](docs/readme/README.zh-TW.md) · [<span dir=\"rtl\">العربية</span>](docs/readme/README.ar.md) · [<span dir=\"rtl\">עברית</span>](docs/readme/README.he.md) · [<span dir=\"rtl\">فارسی</span>](docs/readme/README.fa.md) · [<span dir=\"rtl\">ار",
       "readme_media_urls": [
         {
           "url": "https://opencode.ai/brand/badges/opencode-built-with-g-light-20.svg",
@@ -5781,14 +5781,14 @@
         "streaming",
         "video-recording"
       ],
-      "stars": 282,
+      "stars": 296,
       "forks_count": 13,
       "open_issues_count": 11,
       "license": "Apache-2.0",
       "default_branch": "main",
       "created_at": "2026-10-13T21:01:59Z",
-      "updated_at": "2026-12-18T11:27:09Z",
-      "pushed_at": "2026-12-16T20:09:21Z",
+      "updated_at": "2026-12-19T13:40:18Z",
+      "pushed_at": "2026-12-19T12:45:46Z",
       "latest_release": {
         "tag_name": "v0.0.10",
         "name": "Isocast 0.0.10 Alpha",
@@ -5832,7 +5832,7 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "# Isocast\n\n**A free, open-source OBS alternative for Mac and Linux that records every source as its own file.**\n\nIsocast is a screen recorder and streaming app for macOS on Apple silicon\nand for Linux (Ubuntu 24.04 and Debian 12). It works like OBS, with\nscenes, sources, transitions and an audio mixer, and it also saves each\nscreen, window and camera as a separate full-quality file (ISO\nrecording), all on one clock. On a Mac it uses\nabout half the CPU of OBS for the same recording, imports your OBS scene\ncollections, and answers the obs-websocket tools you already use. Written\nin Rust, MIT or Apache 2.0.\n[isocast.com](https://isocast.com)\n\n![Isocast recording: the Screen scene shows a terminal with a picture-in-picture photo and a title, above the recording timer, frame rate, dropped frames and CPU; below are the scenes, the sources with their ISO badges, the audio mixer and the Controls dock with Stop, Pause, Marker, Replay Buffer, Virtual Camera and Studio Mode](docs/images/app.png)\n\n[Download for Mac or Linux](https://github.com/anomalyco/isocast/releases) \u00b7\n[Getting started](docs/getting-started.md) \u00b7\n[Isocast vs OBS](#isocast-vs-obs) \u00b7 [FAQ](#faq)\n\n## Why switch from OBS\n\n- **Every source in its own file.** Fix a shot in your editor without\n  re-recording: the program video plus one file per screen, window and\n  camera, lined up by a session file. No plugin, no syncing by hand.\n- **Lighter on your Mac.** In our benchmarks Isocast used 25\u201329% of a core\n  where OBS used 58",
+      "readme_excerpt": "# Isocast\n\n**A free, open-source OBS alternative for Mac and Linux that records every source as its own file.**\n\nIsocast is a screen recorder and streaming app for macOS on Apple silicon\nand for Linux (Ubuntu 24.04 and Debian 12). It works like OBS, with\nscenes, sources, transitions and an audio mixer, and it also saves each\nscreen, window and camera as a separate full-quality file (ISO\nrecording), all on one clock. On a Mac it uses\nabout half the CPU of OBS for the same recording, imports your OBS scene\ncollections, and answers the obs-websocket tools you already use. Written\nin Rust, MIT or Apache 2.0.\n[isocast.com](https://isocast.com)\n\n![Isocast recording: the Screen scene shows a terminal with a picture-in-picture photo and a title, above the recording timer, frame rate, dropped frames and CPU; below are the scenes, the sources with their ISO badges, the audio mixer and the Controls dock with Stop, Pause, Marker, Replay Buffer, Virtual Camera and Studio Mode](docs/images/app.png)\n\n[Download for Mac or Linux](https://github.com/anomalyco/isocast/releases) ·\n[Getting started](docs/getting-started.md) ·\n[Isocast vs OBS](#isocast-vs-obs) · [FAQ](#faq)\n\n## Why switch from OBS\n\n- **Every source in its own file.** Fix a shot in your editor without\n  re-recording: the program video plus one file per screen, window and\n  camera, lined up by a session file. No plugin, no syncing by hand.\n- **Lighter on your Mac.** In our benchmarks Isocast used 25–29% of a core\n  where OBS used 58",
       "readme_media_urls": [
         {
           "url": "https://raw.githubusercontent.com/anomalyco/isocast/main/docs/images/app.png",
@@ -5903,7 +5903,7 @@
         "url": "https://isocast.com",
         "final_url": "https://isocast.com/",
         "http_status": 200,
-        "title": "Isocast \u00b7 Open-source screen and camera recorder for Mac and Linux",
+        "title": "Isocast · Open-source screen and camera recorder for Mac and Linux",
         "description": "Records your screen and camera as separate files that line up in your editor, with your mic recorded alongside. Open source, for Mac and Linux.",
         "og_image": "https://isocast.com/img/og.jpg",
         "favicons": [
@@ -5971,13 +5971,13 @@
       "fork": false,
       "language": "Rust",
       "topics": [],
-      "stars": 268,
+      "stars": 269,
       "forks_count": 13,
       "open_issues_count": 14,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-10-28T01:37:19Z",
-      "updated_at": "2026-12-14T02:04:24Z",
+      "updated_at": "2026-12-19T04:26:10Z",
       "pushed_at": "2026-11-14T03:46:35Z",
       "latest_release": {
         "tag_name": "v0.1.3",
@@ -6060,7 +6060,7 @@
         "url": "https://hokum.app",
         "final_url": "https://hokum.app/",
         "http_status": 200,
-        "title": "Hokum \u2014 notifications for Wayland",
+        "title": "Hokum — notifications for Wayland",
         "description": "A notification daemon for Wayland. Themes, per-app rules and Do not disturb, all in one config file.",
         "og_image": "https://hokum.app/assets/og.png",
         "favicons": [
@@ -6118,14 +6118,14 @@
       "topics": [
         "email"
       ],
-      "stars": 260,
-      "forks_count": 27,
-      "open_issues_count": 106,
+      "stars": 272,
+      "forks_count": 28,
+      "open_issues_count": 93,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-11-09T22:09:40Z",
-      "updated_at": "2026-12-18T13:49:23Z",
-      "pushed_at": "2026-12-18T08:32:27Z",
+      "updated_at": "2026-12-19T16:08:23Z",
+      "pushed_at": "2026-12-19T15:48:38Z",
       "latest_release": {
         "tag_name": "v0.6.1",
         "name": "v0.6.1",
@@ -6232,7 +6232,7 @@
         "url": "https://nightmail.dev",
         "final_url": "https://nightmail.dev/",
         "http_status": 200,
-        "title": "nightmail \u00b7 Transactional email API, $0.20 per 1,000 emails",
+        "title": "nightmail · Transactional email API, $0.20 per 1,000 emails",
         "description": "Email API on Amazon SES for transactional and marketing email. $0.20 per 1,000 emails sent, first 5,000 free a month: $19 for 100,000, $199 for 1,000,000.",
         "og_image": "https://nightmail.dev/og/home-af17e3a5ed.png",
         "favicons": [
@@ -6326,13 +6326,13 @@
       "fork": false,
       "language": "Rust",
       "topics": [],
-      "stars": 205,
+      "stars": 208,
       "forks_count": 11,
       "open_issues_count": 7,
       "license": "MIT",
       "default_branch": "main",
       "created_at": "2026-10-31T02:40:50Z",
-      "updated_at": "2026-12-17T17:17:03Z",
+      "updated_at": "2026-12-19T06:31:10Z",
       "pushed_at": "2026-12-11T22:22:00Z",
       "latest_release": {
         "tag_name": "v0.44.1",
@@ -6377,7 +6377,7 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "# strobe\n\nThe referee for a performance claim in a pull request. \"This makes it faster\" becomes a verdict: strobe\nruns the old and the new side in alternating pairs on CPUs of their own, and says which side won and by\nhow much, with a confidence interval, or that it cannot tell yet. A number it cannot defend, it refuses.\n\nCompare two commands, from any folder, with nothing installed but Bun:\n\n```sh\nbunx @hona/strobe run --base \"<command on main>\" --head \"<command on your branch>\"\n```\n\nEach run starts the command and waits for it to exit; strobe compares their CPU time (`cpu.work`) and\nalso shows wall time, peak memory and I/O. From an empty folder on a 1-core Linux VM, the first run took\nabout 8 s: 0.6 s to fetch strobe, 7 s for 8 pairs. `--check --head \"<command>\"` runs it once to see\nthat it works (add `--base \"<command>\"` to run both once).\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/card-dark.png\">\n  <img alt=\"44% less CPU time, 78.0% less memory, better in 8 of 8 pairs; before 7,052 \u00b5s, this PR 3,904 \u00b5s\" src=\"docs/card-light.png\">\n</picture>\n\nRead the verdict to see which command won, or read `series[].primary.verdict_kind` in `--json`.\nTo check an expected delay, read the shift under the metric. For example, `shift +150,000 [+149,700 \u2026 +150,400] \u00b5s` means head took about 150 ms longer per pair. The brackets give the paired interval, not the spread of individual launches.\n`strobe run` exits 0 even when head is slower or `worse`. An `unclear` or",
+      "readme_excerpt": "# strobe\n\nThe referee for a performance claim in a pull request. \"This makes it faster\" becomes a verdict: strobe\nruns the old and the new side in alternating pairs on CPUs of their own, and says which side won and by\nhow much, with a confidence interval, or that it cannot tell yet. A number it cannot defend, it refuses.\n\nCompare two commands, from any folder, with nothing installed but Bun:\n\n```sh\nbunx @hona/strobe run --base \"<command on main>\" --head \"<command on your branch>\"\n```\n\nEach run starts the command and waits for it to exit; strobe compares their CPU time (`cpu.work`) and\nalso shows wall time, peak memory and I/O. From an empty folder on a 1-core Linux VM, the first run took\nabout 8 s: 0.6 s to fetch strobe, 7 s for 8 pairs. `--check --head \"<command>\"` runs it once to see\nthat it works (add `--base \"<command>\"` to run both once).\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/card-dark.png\">\n  <img alt=\"44% less CPU time, 78.0% less memory, better in 8 of 8 pairs; before 7,052 µs, this PR 3,904 µs\" src=\"docs/card-light.png\">\n</picture>\n\nRead the verdict to see which command won, or read `series[].primary.verdict_kind` in `--json`.\nTo check an expected delay, read the shift under the metric. For example, `shift +150,000 [+149,700 … +150,400] µs` means head took about 150 ms longer per pair. The brackets give the paired interval, not the spread of individual launches.\n`strobe run` exits 0 even when head is slower or `worse`. An `unclear` or",
       "readme_media_urls": [
         {
           "url": "https://raw.githubusercontent.com/anomalyco/strobe/main/docs/card-light.png",
@@ -6406,13 +6406,13 @@
       "fork": false,
       "language": "Rust",
       "topics": [],
-      "stars": 160,
+      "stars": 164,
       "forks_count": 14,
-      "open_issues_count": 21,
+      "open_issues_count": 22,
       "license": null,
       "default_branch": "dev",
       "created_at": "2026-11-29T18:07:38Z",
-      "updated_at": "2026-12-18T04:08:18Z",
+      "updated_at": "2026-12-19T13:36:30Z",
       "pushed_at": "2026-12-15T21:42:16Z",
       "latest_release": {
         "tag_name": "v0.1.0",
@@ -6497,14 +6497,14 @@
       "fork": false,
       "language": "Rust",
       "topics": [],
-      "stars": 155,
+      "stars": 171,
       "forks_count": 5,
-      "open_issues_count": 2,
+      "open_issues_count": 5,
       "license": "Apache-2.0",
       "default_branch": "dev",
       "created_at": "2026-12-01T19:23:43Z",
-      "updated_at": "2026-12-18T12:34:35Z",
-      "pushed_at": "2026-12-18T08:41:12Z",
+      "updated_at": "2026-12-19T15:30:30Z",
+      "pushed_at": "2026-12-19T08:50:06Z",
       "latest_release": null,
       "contributors_top3": [
         {
@@ -6588,13 +6588,13 @@
       "fork": false,
       "language": "TypeScript",
       "topics": [],
-      "stars": 135,
+      "stars": 137,
       "forks_count": 12,
       "open_issues_count": 3,
       "license": null,
       "default_branch": "main",
       "created_at": "2026-10-28T16:18:48Z",
-      "updated_at": "2026-12-15T06:55:22Z",
+      "updated_at": "2026-12-19T07:10:09Z",
       "pushed_at": "2026-12-14T21:01:21Z",
       "latest_release": {
         "tag_name": "mac",
@@ -6640,7 +6640,7 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "# Grim\n\n**A multiplayer Markdown notebook for people and agents.**\n\nGrim is a place to write notes together. Open a note and start typing: everyone who has it open sees your words and your cursor as you write, and AI agents can join in too. Your notes are plain Markdown files, saved in Git, so nothing is locked in and every version is kept.\n\n- **Write together, live.** Share a link and edit the same note at the same time, with everyone's cursor on the page.\n- **Plain Markdown, with full history.** Every note is a Markdown file in a Git repo. Notes save themselves a few seconds after you stop typing, and **History** shows every version.\n- **Bring in an AI agent with a link.** Give your agent a workspace's URL, and it can read and edit your notes alongside you. The same URL people open is a shell over the workspace for the agent, over plain HTTP (curl), so there's nothing to install; for full access (new notes, renames), connect it over MCP.\n- **Images just work.** Drop or paste one into a note.\n- **A Mac app**, for the same notes in a native window.\n\n## Get started\n\n1. Go to **[grimnotes.app](https://grimnotes.app)**.\n2. Try the **demo workspace**: a playground anyone can edit, no account needed.\n3. **Sign in**, then create your own workspace with **New\u2026** in the workspace switcher at the top left. Inside a workspace, organize notes into folders.\n4. Invite people by sending them a note's link.\n5. To bring in an agent, click **Share** on **Share with an agent** at the bottom of",
+      "readme_excerpt": "# Grim\n\n**A multiplayer Markdown notebook for people and agents.**\n\nGrim is a place to write notes together. Open a note and start typing: everyone who has it open sees your words and your cursor as you write, and AI agents can join in too. Your notes are plain Markdown files, saved in Git, so nothing is locked in and every version is kept.\n\n- **Write together, live.** Share a link and edit the same note at the same time, with everyone's cursor on the page.\n- **Plain Markdown, with full history.** Every note is a Markdown file in a Git repo. Notes save themselves a few seconds after you stop typing, and **History** shows every version.\n- **Bring in an AI agent with a link.** Give your agent a workspace's URL, and it can read and edit your notes alongside you. The same URL people open is a shell over the workspace for the agent, over plain HTTP (curl), so there's nothing to install; for full access (new notes, renames), connect it over MCP.\n- **Images just work.** Drop or paste one into a note.\n- **A Mac app**, for the same notes in a native window.\n\n## Get started\n\n1. Go to **[grimnotes.app](https://grimnotes.app)**.\n2. Try the **demo workspace**: a playground anyone can edit, no account needed.\n3. **Sign in**, then create your own workspace with **New…** in the workspace switcher at the top left. Inside a workspace, organize notes into folders.\n4. Invite people by sending them a note's link.\n5. To bring in an agent, click **Share** on **Share with an agent** at the bottom of",
       "readme_media_urls": [],
       "website": null,
       "local_assets": [
@@ -6672,13 +6672,13 @@
       "fork": false,
       "language": "Go",
       "topics": [],
-      "stars": 116,
+      "stars": 117,
       "forks_count": 2,
       "open_issues_count": 4,
       "license": "MIT",
       "default_branch": "main",
       "created_at": "2023-10-13T02:49:28Z",
-      "updated_at": "2026-11-28T16:59:56Z",
+      "updated_at": "2026-12-19T02:56:18Z",
       "pushed_at": "2026-11-14T03:48:47Z",
       "latest_release": {
         "tag_name": "v0.0.13",
@@ -6739,7 +6739,7 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "# torpedo\n\nConnect to databases in private VPCs the easy way - no VPN required\n\n## How it works\n\nOn first run, `torpedo` will create an ECS cluster (this does not cost anything). From there, any time you want to connect to a database `torpedo` will generate random SSH keys, spin up a temporary container that has access to your database, and forward a local port through it. Then you can connect to the database on `localhost` as though it were running locally. The container will be destroyed once you're done with your session.\n\n## Usage\n\nMake sure you have a default AWS profile set or manually set one with `AWS_PROFILE=xxx torpedo`\n\n```shell\n$ torpedo\n\ud83d\ude80 torpedo is ready\n\nconnect to port 5432 on localhost\nit's forwarded to main-1.cz73excokyft.us-east-2.rds.amazonaws.com:5432\n\npress ctrl+c to exit\n```\n\n### Help\n\n```shell\nNAME:\n   torpedo - A tool to access AWS resources behind a VPC\n\nUSAGE:\n   torpedo [global options] command [command options] [arguments...]\n\nCOMMANDS:\n   client, c  Run the client command\n   server, s  Run the server command\n   help, h    Shows a list of commands or help for one command\n\nGLOBAL OPTIONS:\n   --verbose   (default: false)\n   --help, -h  show help\n```\n\n## Acknowledgements\n\nThis wasn't my idea! There is a much more fleshed out product called `7777` here: [https://port7777.com/](https://port7777.com/) by [Matthieu Napoli](https://mnapoli.fr/) and [Marco Aur\u00e9lio Deleu](https://blog.deleu.dev/). `torpedo` works in a similar way but was rewritten in Go for",
+      "readme_excerpt": "# torpedo\n\nConnect to databases in private VPCs the easy way - no VPN required\n\n## How it works\n\nOn first run, `torpedo` will create an ECS cluster (this does not cost anything). From there, any time you want to connect to a database `torpedo` will generate random SSH keys, spin up a temporary container that has access to your database, and forward a local port through it. Then you can connect to the database on `localhost` as though it were running locally. The container will be destroyed once you're done with your session.\n\n## Usage\n\nMake sure you have a default AWS profile set or manually set one with `AWS_PROFILE=xxx torpedo`\n\n```shell\n$ torpedo\n🚀 torpedo is ready\n\nconnect to port 5432 on localhost\nit's forwarded to main-1.cz73excokyft.us-east-2.rds.amazonaws.com:5432\n\npress ctrl+c to exit\n```\n\n### Help\n\n```shell\nNAME:\n   torpedo - A tool to access AWS resources behind a VPC\n\nUSAGE:\n   torpedo [global options] command [command options] [arguments...]\n\nCOMMANDS:\n   client, c  Run the client command\n   server, s  Run the server command\n   help, h    Shows a list of commands or help for one command\n\nGLOBAL OPTIONS:\n   --verbose   (default: false)\n   --help, -h  show help\n```\n\n## Acknowledgements\n\nThis wasn't my idea! There is a much more fleshed out product called `7777` here: [https://port7777.com/](https://port7777.com/) by [Matthieu Napoli](https://mnapoli.fr/) and [Marco Aurélio Deleu](https://blog.deleu.dev/). `torpedo` works in a similar way but was rewritten in Go for",
       "readme_media_urls": [],
       "website": null,
       "local_assets": []
@@ -6754,13 +6754,13 @@
       "fork": false,
       "language": "TypeScript",
       "topics": [],
-      "stars": 106,
+      "stars": 107,
       "forks_count": 5,
       "open_issues_count": 2,
       "license": "MIT",
       "default_branch": "main",
       "created_at": "2026-09-07T15:45:51Z",
-      "updated_at": "2026-12-16T14:11:46Z",
+      "updated_at": "2026-12-18T18:55:28Z",
       "pushed_at": "2026-11-14T03:46:53Z",
       "latest_release": null,
       "contributors_top3": [
@@ -6784,7 +6784,7 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "# justice.\n\nA small, dependency-free paragraph justification engine for the web, published\nas [`@kitlangton/justice`](https://www.npmjs.com/package/@kitlangton/justice).\n\nThe solver is a total-fit line breaker in the tradition of Knuth and Plass's\nalgorithm from TeX: every break in a paragraph is chosen together to minimize a\nparagraph-wide cost, rather than greedily line by line. Justice keeps the ideas\nthat matter for screen typography \u2014 cubic strain, four line-fitness classes with\nan adjacency penalty, hyphen penalties, and an emergency-stretch second pass \u2014\nand drops the parts that only make sense for a batch typesetter. The result is a\ncore of about 4.5 KB gzipped.\n\n```sh\nbun add @kitlangton/justice\n```\n\n## What it does\n\n```ts\nimport { prepare, solve, lineText } from \"@kitlangton/justice\"\n\nconst paragraph = prepare(text, measureTextWidth) // measure once\nconst layout = solve(paragraph, 620)              // solve at any width\n\nfor (const line of layout.lines) {\n  lineText(paragraph, line)\n  line.wordSpacing    // CSS word-spacing delta in px\n  line.tracking       // CSS letter-spacing in px\n  line.hanging        // optical margin allowance in px\n  line.opening        // left quote allowance; render at -line.opening\n  line.residual       // positive: underfilled; negative: overfull\n}\n```\n\n- **Measured input, numerical output.** You supply word widths for the exact\n  font and shaping you render with; the engine returns line boundaries and CSS\n  spacing values. No DOM access",
+      "readme_excerpt": "# justice.\n\nA small, dependency-free paragraph justification engine for the web, published\nas [`@kitlangton/justice`](https://www.npmjs.com/package/@kitlangton/justice).\n\nThe solver is a total-fit line breaker in the tradition of Knuth and Plass's\nalgorithm from TeX: every break in a paragraph is chosen together to minimize a\nparagraph-wide cost, rather than greedily line by line. Justice keeps the ideas\nthat matter for screen typography — cubic strain, four line-fitness classes with\nan adjacency penalty, hyphen penalties, and an emergency-stretch second pass —\nand drops the parts that only make sense for a batch typesetter. The result is a\ncore of about 4.5 KB gzipped.\n\n```sh\nbun add @kitlangton/justice\n```\n\n## What it does\n\n```ts\nimport { prepare, solve, lineText } from \"@kitlangton/justice\"\n\nconst paragraph = prepare(text, measureTextWidth) // measure once\nconst layout = solve(paragraph, 620)              // solve at any width\n\nfor (const line of layout.lines) {\n  lineText(paragraph, line)\n  line.wordSpacing    // CSS word-spacing delta in px\n  line.tracking       // CSS letter-spacing in px\n  line.hanging        // optical margin allowance in px\n  line.opening        // left quote allowance; render at -line.opening\n  line.residual       // positive: underfilled; negative: overfull\n}\n```\n\n- **Measured input, numerical output.** You supply word widths for the exact\n  font and shaping you render with; the engine returns line boundaries and CSS\n  spacing values. No DOM access",
       "readme_media_urls": [],
       "website": null,
       "local_assets": [
@@ -6816,14 +6816,14 @@
       "fork": false,
       "language": "Swift",
       "topics": [],
-      "stars": 91,
-      "forks_count": 38,
-      "open_issues_count": 170,
+      "stars": 103,
+      "forks_count": 48,
+      "open_issues_count": 182,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-12-03T23:41:46Z",
-      "updated_at": "2026-12-18T14:21:45Z",
-      "pushed_at": "2026-12-18T08:06:18Z",
+      "updated_at": "2026-12-19T15:32:51Z",
+      "pushed_at": "2026-12-19T00:08:14Z",
       "latest_release": {
         "tag_name": "android/v0.9.11",
         "name": "Android v0.9.11",
@@ -6920,7 +6920,7 @@
       "license": null,
       "default_branch": "dev",
       "created_at": "2026-12-15T03:20:27Z",
-      "updated_at": "2026-12-18T02:18:21Z",
+      "updated_at": "2026-12-18T19:25:39Z",
       "pushed_at": "2026-12-18T06:57:00Z",
       "latest_release": {
         "tag_name": "v0.3.8",
@@ -6964,14 +6964,14 @@
       "fork": false,
       "language": "TypeScript",
       "topics": [],
-      "stars": 50,
+      "stars": 51,
       "forks_count": 16,
       "open_issues_count": 35,
       "license": "MIT",
       "default_branch": "main",
       "created_at": "2026-07-01T19:31:05Z",
-      "updated_at": "2026-12-17T08:40:46Z",
-      "pushed_at": "2026-12-17T21:54:13Z",
+      "updated_at": "2026-12-18T20:29:57Z",
+      "pushed_at": "2026-12-18T19:08:51Z",
       "latest_release": null,
       "contributors_top3": [
         {
@@ -7057,13 +7057,13 @@
       "fork": false,
       "language": "JavaScript",
       "topics": [],
-      "stars": 38,
-      "forks_count": 1,
+      "stars": 47,
+      "forks_count": 2,
       "open_issues_count": 0,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-12-13T00:15:33Z",
-      "updated_at": "2026-12-18T03:11:38Z",
+      "updated_at": "2026-12-19T12:27:22Z",
       "pushed_at": "2026-12-17T06:49:48Z",
       "latest_release": {
         "tag_name": "v0.0.4",
@@ -7092,7 +7092,7 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "# Thermite\n\nInfrastructure as code for agents. Describe your infrastructure in JavaScript or TypeScript. Thermite shows what will change before it touches anything, and picks up where it left off if a deploy is interrupted.\n\n[Linux x64 dev builds](https://anoma.ly/release/thermite/cli/dev/linux-x64) \u00b7 [Examples](examples/) \u00b7 [Reference](docs/reference.md) \u00b7 [Blood library](blood/LIBRARY.md)\n",
+      "readme_excerpt": "# Thermite\n\nInfrastructure as code for agents. Describe your infrastructure in JavaScript or TypeScript. Thermite shows what will change before it touches anything, and picks up where it left off if a deploy is interrupted.\n\n[Linux x64 dev builds](https://anoma.ly/release/thermite/cli/dev/linux-x64) · [Examples](examples/) · [Reference](docs/reference.md) · [Blood library](blood/LIBRARY.md)\n",
       "readme_media_urls": [],
       "website": null,
       "local_assets": []
@@ -7185,7 +7185,7 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "# ghostty-web\n\n[![NPM Version](https://img.shields.io/npm/v/ghostty-web)](https://npmjs.com/package/ghostty-web) [![NPM Downloads](https://img.shields.io/npm/dw/ghostty-web)](https://npmjs.com/package/ghostty-web) [![npm bundle size](https://img.shields.io/bundlephobia/minzip/ghostty-web)](https://npmjs.com/package/ghostty-web) [![license](https://img.shields.io/github/license/coder/ghostty-web)](./LICENSE)\n\n[Ghostty](https://github.com/ghostty-org/ghostty) for the web with [xterm.js](https://github.com/xtermjs/xterm.js) API compatibility \u2014 giving you a proper VT100 implementation in the browser.\n\n- Migrate from xterm by changing your import: `@xterm/xterm` \u2192 `ghostty-web`\n- WASM-compiled parser from Ghostty\u2014the same code that runs the native app\n- Zero runtime dependencies, ~400KB WASM bundle\n\nOriginally created for [Mux](https://github.com/coder/mux) (a desktop app for isolated, parallel agentic development), but designed to be used anywhere.\n\n## Try It\n\n- [Live Demo](https://ghostty.ondis.co) on an ephemeral VM (thank you to Greg from [disco.cloud](https://disco.cloud) for hosting).\n\n- On your computer:\n\n  ```bash\n  npx @ghostty-web/demo@next\n  ```\n\n  This starts a local HTTP server with a real shell on `http://localhost:8080`. Works best on Linux and macOS.\n\n![ghostty](https://github.com/user-attachments/assets/aceee7eb-d57b-4d89-ac3d-ee1885d0187a)\n\n## Comparison with xterm.js\n\nxterm.js is everywhere\u2014VS Code, Hyper, countless web terminals. But it has fundamental issues:\n",
+      "readme_excerpt": "# ghostty-web\n\n[![NPM Version](https://img.shields.io/npm/v/ghostty-web)](https://npmjs.com/package/ghostty-web) [![NPM Downloads](https://img.shields.io/npm/dw/ghostty-web)](https://npmjs.com/package/ghostty-web) [![npm bundle size](https://img.shields.io/bundlephobia/minzip/ghostty-web)](https://npmjs.com/package/ghostty-web) [![license](https://img.shields.io/github/license/coder/ghostty-web)](./LICENSE)\n\n[Ghostty](https://github.com/ghostty-org/ghostty) for the web with [xterm.js](https://github.com/xtermjs/xterm.js) API compatibility — giving you a proper VT100 implementation in the browser.\n\n- Migrate from xterm by changing your import: `@xterm/xterm` → `ghostty-web`\n- WASM-compiled parser from Ghostty—the same code that runs the native app\n- Zero runtime dependencies, ~400KB WASM bundle\n\nOriginally created for [Mux](https://github.com/coder/mux) (a desktop app for isolated, parallel agentic development), but designed to be used anywhere.\n\n## Try It\n\n- [Live Demo](https://ghostty.ondis.co) on an ephemeral VM (thank you to Greg from [disco.cloud](https://disco.cloud) for hosting).\n\n- On your computer:\n\n  ```bash\n  npx @ghostty-web/demo@next\n  ```\n\n  This starts a local HTTP server with a real shell on `http://localhost:8080`. Works best on Linux and macOS.\n\n![ghostty](https://github.com/user-attachments/assets/aceee7eb-d57b-4d89-ac3d-ee1885d0187a)\n\n## Comparison with xterm.js\n\nxterm.js is everywhere—VS Code, Hyper, countless web terminals. But it has fundamental issues:\n",
       "readme_media_urls": [
         {
           "url": "https://github.com/user-attachments/assets/aceee7eb-d57b-4d89-ac3d-ee1885d0187a",
@@ -7208,19 +7208,19 @@
       "slug": "clip",
       "full_name": "anomalyco/clip",
       "html_url": "https://github.com/anomalyco/clip",
-      "description": "Clip: double-tap \u2303 to record your screen, trim, crop and paste. A Rune app for macOS.",
+      "description": "Clip: double-tap ⌃ to record your screen, trim, crop and paste. A Rune app for macOS.",
       "homepage": null,
       "archived": false,
       "fork": false,
       "language": "Rust",
       "topics": [],
-      "stars": 27,
+      "stars": 28,
       "forks_count": 2,
       "open_issues_count": 1,
       "license": null,
       "default_branch": "dev",
       "created_at": "2026-11-04T17:14:05Z",
-      "updated_at": "2026-12-15T14:41:39Z",
+      "updated_at": "2026-12-18T22:12:46Z",
       "pushed_at": "2026-11-14T03:46:00Z",
       "latest_release": {
         "tag_name": "v0.8.0",
@@ -7265,7 +7265,7 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "# Clip\n\nDouble-tap \u2303 Control to record your screen. Tap it again to stop, then trim,\ncrop, pick a window to follow and paste the clip anywhere. A Rune app for macOS.\n\n![A clip exported by Clip: a Notes window on a gradient background, zoomed in where it was clicked](docs/images/export.png)\n\nEvery recording opens in a review: trim it, crop it to 16:9, 1:1 or 9:16, zoom\nin where you clicked, speed it up, add a background, and press \u23ce to copy it as a\nvideo (or \u21e7\u23ce for a GIF), ready to paste.\n\n![Clip's review: the recording on a gradient above its timeline, Discard, GIF and Copy under it, and a sidebar with background, crop, zoom and speed](docs/images/review.png)\n\n<img src=\"docs/images/home.png\" width=\"500\" alt=\"Clip's home window: recent clips and recording settings\">\n\n## Install\n\n1. Download **[Clip.dmg](https://github.com/anomalyco/clip/releases/latest/download/Clip.dmg)**\n   (macOS 15 or later, Apple silicon).\n2. Open it and drag **Clip** into **Applications**.\n3. Open Clip from Applications and follow its setup: it asks for Screen\n   Recording, then lives in the menu bar.\n\nClip updates itself: when a new version is ready, choose **Restart to Update**\nin its menu bar menu, or just quit. Install it in Applications (not run from\nDownloads or the disk image) so it can replace itself.\n\nDev builds, which update to every new dev build, are the\n[prereleases](https://github.com/anomalyco/clip/releases).\n\n## Build\n\n```sh\ncargo run                  # a debug build\nscripts/bundle.sh    ",
+      "readme_excerpt": "# Clip\n\nDouble-tap ⌃ Control to record your screen. Tap it again to stop, then trim,\ncrop, pick a window to follow and paste the clip anywhere. A Rune app for macOS.\n\n![A clip exported by Clip: a Notes window on a gradient background, zoomed in where it was clicked](docs/images/export.png)\n\nEvery recording opens in a review: trim it, crop it to 16:9, 1:1 or 9:16, zoom\nin where you clicked, speed it up, add a background, and press ⏎ to copy it as a\nvideo (or ⇧⏎ for a GIF), ready to paste.\n\n![Clip's review: the recording on a gradient above its timeline, Discard, GIF and Copy under it, and a sidebar with background, crop, zoom and speed](docs/images/review.png)\n\n<img src=\"docs/images/home.png\" width=\"500\" alt=\"Clip's home window: recent clips and recording settings\">\n\n## Install\n\n1. Download **[Clip.dmg](https://github.com/anomalyco/clip/releases/latest/download/Clip.dmg)**\n   (macOS 15 or later, Apple silicon).\n2. Open it and drag **Clip** into **Applications**.\n3. Open Clip from Applications and follow its setup: it asks for Screen\n   Recording, then lives in the menu bar.\n\nClip updates itself: when a new version is ready, choose **Restart to Update**\nin its menu bar menu, or just quit. Install it in Applications (not run from\nDownloads or the disk image) so it can replace itself.\n\nDev builds, which update to every new dev build, are the\n[prereleases](https://github.com/anomalyco/clip/releases).\n\n## Build\n\n```sh\ncargo run                  # a debug build\nscripts/bundle.sh    ",
       "readme_media_urls": [
         {
           "url": "https://raw.githubusercontent.com/anomalyco/clip/dev/docs/images/export.png",
@@ -7310,13 +7310,13 @@
       "fork": false,
       "language": "Rust",
       "topics": [],
-      "stars": 24,
+      "stars": 26,
       "forks_count": 3,
       "open_issues_count": 2,
       "license": null,
       "default_branch": "main",
       "created_at": "2026-10-30T15:56:35Z",
-      "updated_at": "2026-12-16T15:13:58Z",
+      "updated_at": "2026-12-19T06:27:05Z",
       "pushed_at": "2026-11-30T22:29:15Z",
       "latest_release": null,
       "contributors_top3": [
@@ -7405,13 +7405,13 @@
       "fork": false,
       "language": "Python",
       "topics": [],
-      "stars": 20,
+      "stars": 22,
       "forks_count": 0,
       "open_issues_count": 1,
       "license": "MIT",
       "default_branch": "main",
       "created_at": "2026-12-16T06:45:33Z",
-      "updated_at": "2026-12-18T13:51:35Z",
+      "updated_at": "2026-12-19T05:29:28Z",
       "pushed_at": "2026-12-16T16:14:27Z",
       "latest_release": null,
       "contributors_top3": [
@@ -7554,13 +7554,13 @@
       "fork": false,
       "language": "TypeScript",
       "topics": [],
-      "stars": 18,
+      "stars": 19,
       "forks_count": 4,
       "open_issues_count": 1,
       "license": "MIT",
       "default_branch": "main",
       "created_at": "2026-09-08T14:53:58Z",
-      "updated_at": "2026-12-17T21:42:20Z",
+      "updated_at": "2026-12-19T06:32:31Z",
       "pushed_at": "2026-11-14T03:47:29Z",
       "latest_release": null,
       "contributors_top3": [
@@ -7645,7 +7645,7 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "# jobmail\n\n<img width=\"1552\" height=\"1552\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1d5f536b-d567-45f7-8de5-4efd7ad09faa\" />\n\nTurn any address at your jobs domain into an inbox that files applications into\nthis Git repository. Mail to `engineering@jobs.example.com` becomes:\n\n```text\nrecords/\n\u2514\u2500\u2500 engineering/\n    \u2514\u2500\u2500 Jane Applicant - applicant@example.com/\n        \u251c\u2500\u2500 email.txt\n        \u251c\u2500\u2500 email.html\n        \u2514\u2500\u2500 attachments/\n            \u2514\u2500\u2500 01-resume.pdf\n```\n\nCloudflare Email Routing receives the mail, a Worker parses it, and the GitHub\nAPI writes every file in one commit. There is no mailbox, no IMAP, and no OAuth.\nReview candidates with `git pull` and whatever tools you already use.\n\nSetup is config-driven: list your domains in `deploy/wrangler.jsonc`, run\n`npm run setup`, and Email Routing, the catch-all rules, and the Worker are\nprovisioned for every domain listed. Adding a domain later is the same edit and\nthe same command.\n\n## How it works\n\n```text\nApplicant\n  \u2192 role@jobs.example.com\n  \u2192 Cloudflare Email Routing (catch-all)\n  \u2192 Worker: parse MIME, derive role from the address\n  \u2192 GitHub Git Data API: blobs \u2192 tree \u2192 commit \u2192 main\n  \u2192 records/<role>/<name - email>/\n```\n\nThe part before `@` is the role, so new roles need no configuration. Role names\nmay contain lowercase letters, numbers, and hyphens; anything else is rejected.\n\n## Prerequisites\n\n- A domain whose DNS is hosted on Cloudflare. A subdomain such as\n  `jobs.example.com` works if it is its own ",
+      "readme_excerpt": "# jobmail\n\n<img width=\"1552\" height=\"1552\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1d5f536b-d567-45f7-8de5-4efd7ad09faa\" />\n\nTurn any address at your jobs domain into an inbox that files applications into\nthis Git repository. Mail to `engineering@jobs.example.com` becomes:\n\n```text\nrecords/\n└── engineering/\n    └── Jane Applicant - applicant@example.com/\n        ├── email.txt\n        ├── email.html\n        └── attachments/\n            └── 01-resume.pdf\n```\n\nCloudflare Email Routing receives the mail, a Worker parses it, and the GitHub\nAPI writes every file in one commit. There is no mailbox, no IMAP, and no OAuth.\nReview candidates with `git pull` and whatever tools you already use.\n\nSetup is config-driven: list your domains in `deploy/wrangler.jsonc`, run\n`npm run setup`, and Email Routing, the catch-all rules, and the Worker are\nprovisioned for every domain listed. Adding a domain later is the same edit and\nthe same command.\n\n## How it works\n\n```text\nApplicant\n  → role@jobs.example.com\n  → Cloudflare Email Routing (catch-all)\n  → Worker: parse MIME, derive role from the address\n  → GitHub Git Data API: blobs → tree → commit → main\n  → records/<role>/<name - email>/\n```\n\nThe part before `@` is the role, so new roles need no configuration. Role names\nmay contain lowercase letters, numbers, and hyphens; anything else is rejected.\n\n## Prerequisites\n\n- A domain whose DNS is hosted on Cloudflare. A subdomain such as\n  `jobs.example.com` works if it is its own ",
       "readme_media_urls": [
         {
           "url": "https://github.com/user-attachments/assets/1d5f536b-d567-45f7-8de5-4efd7ad09faa",
@@ -7677,13 +7677,13 @@
         "anki",
         "flashcards"
       ],
-      "stars": 17,
+      "stars": 20,
       "forks_count": 1,
       "open_issues_count": 0,
       "license": null,
       "default_branch": "dev",
       "created_at": "2026-11-07T04:31:05Z",
-      "updated_at": "2026-12-18T00:36:56Z",
+      "updated_at": "2026-12-19T15:05:36Z",
       "pushed_at": "2026-12-16T02:14:12Z",
       "latest_release": {
         "tag_name": "v0.1.1",
@@ -7744,7 +7744,7 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "<p align=\"center\">\n  <img src=\"apps/web/public/icon.svg\" width=\"128\" alt=\"Furiten\">\n</p>\n\n<h1 align=\"center\">Furiten</h1>\n\n<p align=\"center\">\n  <strong><a href=\"https://anoma.ly/release/furiten/desktop/stable/macos-arm64-dmg\">Download for Mac</a></strong>\n  \u00b7\n  <a href=\"https://anoma.ly/release/furiten/desktop/dev/macos-arm64-dmg\">or the dev build</a>\n</p>\n\nFlashcards you write in Markdown and review with spaced repetition. Works offline, syncs across devices, and agents\ncan use it through a CLI, an HTTP API and an MCP server.\n\n```\nWhat is the capital of France?\n---\nParis\n```\n\n```sh\ncargo run -p furiten -- add --deck Geography \"What is the capital of France?\n---\nParis\"\ncargo run -p furiten -- review\ncargo run -p furiten -- cram --deck Geography   # practice every card, due or not; nothing is scheduled\ncargo run -p furiten-desktop\n```\n\nSee [PLAN.md](PLAN.md) for how it fits together and [docs/contract.md](docs/contract.md) for the API.\n",
+      "readme_excerpt": "<p align=\"center\">\n  <img src=\"apps/web/public/icon.svg\" width=\"128\" alt=\"Furiten\">\n</p>\n\n<h1 align=\"center\">Furiten</h1>\n\n<p align=\"center\">\n  <strong><a href=\"https://anoma.ly/release/furiten/desktop/stable/macos-arm64-dmg\">Download for Mac</a></strong>\n  ·\n  <a href=\"https://anoma.ly/release/furiten/desktop/dev/macos-arm64-dmg\">or the dev build</a>\n</p>\n\nFlashcards you write in Markdown and review with spaced repetition. Works offline, syncs across devices, and agents\ncan use it through a CLI, an HTTP API and an MCP server.\n\n```\nWhat is the capital of France?\n---\nParis\n```\n\n```sh\ncargo run -p furiten -- add --deck Geography \"What is the capital of France?\n---\nParis\"\ncargo run -p furiten -- review\ncargo run -p furiten -- cram --deck Geography   # practice every card, due or not; nothing is scheduled\ncargo run -p furiten-desktop\n```\n\nSee [PLAN.md](PLAN.md) for how it fits together and [docs/contract.md](docs/contract.md) for the API.\n",
       "readme_media_urls": [
         {
           "url": "https://raw.githubusercontent.com/anomalyco/furiten/dev/apps/web/public/icon.svg",
@@ -7773,14 +7773,14 @@
       "fork": false,
       "language": "Rust",
       "topics": [],
-      "stars": 17,
+      "stars": 21,
       "forks_count": 1,
       "open_issues_count": 0,
       "license": null,
       "default_branch": "main",
       "created_at": "2026-12-08T22:05:11Z",
-      "updated_at": "2026-12-17T21:42:43Z",
-      "pushed_at": "2026-12-18T05:05:56Z",
+      "updated_at": "2026-12-19T01:50:04Z",
+      "pushed_at": "2026-12-19T05:06:18Z",
       "latest_release": null,
       "contributors_top3": [
         {
@@ -7803,7 +7803,7 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "# anomaly-rune-ui\n\n> **Alpha, internal.** Git-pinned only and never published to crates.io. APIs break freely\n> between revs while the kit settles. Pin a rev; don't depend on a branch.\n\nAnomaly's shared UI layer on [Rune](https://github.com/anomalyco/rune). It takes the pieces\nHex, Spaceman and Deadbolt each built for themselves (settings rows, 3D keycaps, the shortcut\nrecorder, modals, the \u2318K palette, permission rows, the About pane), unifies them, and gives\nthem one theme. The result is that every Anomaly app draws borders, radii, spacing and type\nthe same way.\n\nIt's plain Rust on `rune`, `rune-headless` and `rune-kit`, with `rune-theme-opencode` as the\nbase palette. There are no token files, exporters or code generation.\n\n## Run the showcase\n\n```sh\ncargo run -p anomaly-showcase\n```\n\n**Anomaly Studio** is a fake desktop utility that puts every component where a real app would:\n\n| Pane | What it shows |\n| --- | --- |\n| General | Settings cards with icons, switches, liquid Segmented controls, a language Picker, description, status and problem lines, and a header `\u22ef` ActionMenu (Export, Copy diagnostics, Reset with Undo) |\n| Shortcuts | A clickable strip of 3D keycaps that sink on a spring (modifiers latch), and inline and field recorders with real key capture and reserved-chord conflicts |\n| Appearance | Surfaces and elevation, radii and borders, the type ramp, status pills and dots, buttons (Delete is a ConfirmButton) and live controls, toasts, callouts, and an EmptyState |\n",
+      "readme_excerpt": "# anomaly-rune-ui\n\n> **Alpha, internal.** Git-pinned only and never published to crates.io. APIs break freely\n> between revs while the kit settles. Pin a rev; don't depend on a branch.\n\nAnomaly's shared UI layer on [Rune](https://github.com/anomalyco/rune). It takes the pieces\nHex, Spaceman and Deadbolt each built for themselves (settings rows, 3D keycaps, the shortcut\nrecorder, modals, the ⌘K palette, permission rows, the About pane), unifies them, and gives\nthem one theme. The result is that every Anomaly app draws borders, radii, spacing and type\nthe same way.\n\nIt's plain Rust on `rune`, `rune-headless` and `rune-kit`, with `rune-theme-opencode` as the\nbase palette. There are no token files, exporters or code generation.\n\n## Run the showcase\n\n```sh\ncargo run -p anomaly-showcase\n```\n\n**Anomaly Studio** is a fake desktop utility that puts every component where a real app would:\n\n| Pane | What it shows |\n| --- | --- |\n| General | Settings cards with icons, switches, liquid Segmented controls, a language Picker, description, status and problem lines, and a header `⋯` ActionMenu (Export, Copy diagnostics, Reset with Undo) |\n| Shortcuts | A clickable strip of 3D keycaps that sink on a spring (modifiers latch), and inline and field recorders with real key capture and reserved-chord conflicts |\n| Appearance | Surfaces and elevation, radii and borders, the type ramp, status pills and dots, buttons (Delete is a ConfirmButton) and live controls, toasts, callouts, and an EmptyState |\n",
       "readme_media_urls": [],
       "website": null,
       "local_assets": []
@@ -7818,13 +7818,13 @@
       "fork": false,
       "language": "TypeScript",
       "topics": [],
-      "stars": 17,
+      "stars": 19,
       "forks_count": 2,
       "open_issues_count": 1,
       "license": null,
       "default_branch": "dev",
       "created_at": "2026-11-25T19:30:08Z",
-      "updated_at": "2026-12-14T14:49:22Z",
+      "updated_at": "2026-12-19T09:28:28Z",
       "pushed_at": "2026-12-07T13:28:20Z",
       "latest_release": null,
       "contributors_top3": [
@@ -7848,7 +7848,7 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "# Radiant\n\nAgent-native financial data hub on Cloudflare Workers, Effect v4, and PlanetScale MySQL.\n\n- **Workspaces & invites:** create workspaces, invite collaborators with RBAC (`owner`, `admin`, `member`, `viewer`), all manageable via UI and MCP.\n- **Lossless Plaid sync:** `/transactions/sync` cursor loop with mutation retry, daily + on-sync balance snapshots, ES256 webhook verification, and automatic carry-forward of manual overlays/splits when pending transactions settle into posted ones.\n- **Non-destructive overlays, rules & undo:** raw Plaid tables are never mutated. Deterministic 3-layer materialization (`raw` \u2192 prioritized JSON-AST rules \u2192 chronological manual overlays/splits) with field provenance, `rule_preview` dry-runs, and O(affected rows) non-LIFO `overlay_undo` / `overlay_redo`.\n- **Structured queries + read-only SQL:** indexed filter/search/cursor-pagination (`transactions_query`), split-aware multi-dimension aggregations with period comparison (`transactions_aggregate`), and safe read-only MySQL SQL (`sql_query` / `sql_schema`) guarded by an AST validator and workspace-isolation rewriter over `DATABASE_READ_URL`.\n- **Remote MCP server (`/mcp`):** stateless Streamable HTTP with OAuth 2.1 (PKCE S256, dynamic client registration, rotating refresh tokens, device flow, and workspace API tokens) backed by `account.anoma.ly` OIDC.\n\nSee [docs/plan.md](docs/plan.md) for the full architecture.\n\n## Development\n\n```sh\nbun install --frozen-lockfile\nbun run check        #",
+      "readme_excerpt": "# Radiant\n\nAgent-native financial data hub on Cloudflare Workers, Effect v4, and PlanetScale MySQL.\n\n- **Workspaces & invites:** create workspaces, invite collaborators with RBAC (`owner`, `admin`, `member`, `viewer`), all manageable via UI and MCP.\n- **Lossless Plaid sync:** `/transactions/sync` cursor loop with mutation retry, daily + on-sync balance snapshots, ES256 webhook verification, and automatic carry-forward of manual overlays/splits when pending transactions settle into posted ones.\n- **Non-destructive overlays, rules & undo:** raw Plaid tables are never mutated. Deterministic 3-layer materialization (`raw` → prioritized JSON-AST rules → chronological manual overlays/splits) with field provenance, `rule_preview` dry-runs, and O(affected rows) non-LIFO `overlay_undo` / `overlay_redo`.\n- **Structured queries + read-only SQL:** indexed filter/search/cursor-pagination (`transactions_query`), split-aware multi-dimension aggregations with period comparison (`transactions_aggregate`), and safe read-only MySQL SQL (`sql_query` / `sql_schema`) guarded by an AST validator and workspace-isolation rewriter over `DATABASE_READ_URL`.\n- **Remote MCP server (`/mcp`):** stateless Streamable HTTP with OAuth 2.1 (PKCE S256, dynamic client registration, rotating refresh tokens, device flow, and workspace API tokens) backed by `account.anoma.ly` OIDC.\n\nSee [docs/plan.md](docs/plan.md) for the full architecture.\n\n## Development\n\n```sh\nbun install --frozen-lockfile\nbun run check        #",
       "readme_media_urls": [],
       "website": null,
       "local_assets": [
@@ -7928,19 +7928,19 @@
       "slug": "graft",
       "full_name": "anomalyco/graft",
       "html_url": "https://github.com/anomalyco/graft",
-      "description": "Graft \u2014 GitHub Desktop rebuilt 1:1 in Rust with Rune",
+      "description": "Graft — GitHub Desktop rebuilt 1:1 in Rust with Rune",
       "homepage": null,
       "archived": false,
       "fork": false,
       "language": "Rust",
       "topics": [],
-      "stars": 15,
+      "stars": 16,
       "forks_count": 3,
       "open_issues_count": 1,
       "license": "MIT",
       "default_branch": "main",
       "created_at": "2026-12-02T03:47:19Z",
-      "updated_at": "2026-12-13T13:35:05Z",
+      "updated_at": "2026-12-18T19:30:46Z",
       "pushed_at": "2026-12-02T16:04:14Z",
       "latest_release": null,
       "contributors_top3": [
@@ -7964,7 +7964,7 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "# Graft\n\nThis was an experiment to see if an Agent Swarm (DeepSeek v4.1) could rebuild Github Desktop but using Rune. This was done in a single night and is not polished at all\n\nA native, GPU-rendered recreation of GitHub Desktop built in Rust with [Rune](https://github.com/anomalyco/rune) for macOS, Windows, and Linux.\n\nMirrors GitHub Desktop's 1:1 layout and workflow (50px toolbar, Changes/History sidebar, interactive partial-staging diff gutter, slide-down foldouts, 3-column History pane, worktrees, pull requests, and conflict resolution) using the Rune design system (`Inter` + `IBM Plex Mono`, flat hairlines, and critically-damped springs).\n\n## Highlights\n\n- **Fast & lightweight:** ~31 MB stripped native binary (vs ~677 MB Electron bundle), zero I/O on the UI thread at launch (~6\u201311 ms first frame, ~0.58 ms median frame CPU, 0 ms idle draw).\n- **Changes & partial staging:** `git status --porcelain=v2 -z`, file checkboxes, interactive click/drag **line- and hunk-level partial staging** (`git apply --cached`), stashing with Stash Diff Viewer, Co-Authors, Amend, `#`/`@` autocomplete, and Undo Commit (`git reset --soft HEAD~1`).\n- **Virtualized diff viewer:** Unified and Split (side-by-side) modes, 80-language syntax highlighting (`rune-kit`), word-level intra-line diff highlights, hide whitespace, expandable context, Image Diff (2-Up, Swipe, Onion Skin, Difference), binary/submodule/large-file guards.\n- **History & commit rewriting:** Virtualized commit list, full-history se",
+      "readme_excerpt": "# Graft\n\nThis was an experiment to see if an Agent Swarm (DeepSeek v4.1) could rebuild Github Desktop but using Rune. This was done in a single night and is not polished at all\n\nA native, GPU-rendered recreation of GitHub Desktop built in Rust with [Rune](https://github.com/anomalyco/rune) for macOS, Windows, and Linux.\n\nMirrors GitHub Desktop's 1:1 layout and workflow (50px toolbar, Changes/History sidebar, interactive partial-staging diff gutter, slide-down foldouts, 3-column History pane, worktrees, pull requests, and conflict resolution) using the Rune design system (`Inter` + `IBM Plex Mono`, flat hairlines, and critically-damped springs).\n\n## Highlights\n\n- **Fast & lightweight:** ~31 MB stripped native binary (vs ~677 MB Electron bundle), zero I/O on the UI thread at launch (~6–11 ms first frame, ~0.58 ms median frame CPU, 0 ms idle draw).\n- **Changes & partial staging:** `git status --porcelain=v2 -z`, file checkboxes, interactive click/drag **line- and hunk-level partial staging** (`git apply --cached`), stashing with Stash Diff Viewer, Co-Authors, Amend, `#`/`@` autocomplete, and Undo Commit (`git reset --soft HEAD~1`).\n- **Virtualized diff viewer:** Unified and Split (side-by-side) modes, 80-language syntax highlighting (`rune-kit`), word-level intra-line diff highlights, hide whitespace, expandable context, Image Diff (2-Up, Swipe, Onion Skin, Difference), binary/submodule/large-file guards.\n- **History & commit rewriting:** Virtualized commit list, full-history se",
       "readme_media_urls": [],
       "website": null,
       "local_assets": []
@@ -7979,13 +7979,13 @@
       "fork": false,
       "language": "TypeScript",
       "topics": [],
-      "stars": 13,
+      "stars": 14,
       "forks_count": 12,
       "open_issues_count": 14,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-11-10T01:09:38Z",
-      "updated_at": "2026-12-16T15:43:55Z",
+      "updated_at": "2026-12-18T21:48:25Z",
       "pushed_at": "2026-12-18T08:22:23Z",
       "latest_release": {
         "tag_name": "v0.1.18",
@@ -8094,13 +8094,13 @@
       "fork": false,
       "language": "TypeScript",
       "topics": [],
-      "stars": 13,
+      "stars": 14,
       "forks_count": 1,
       "open_issues_count": 0,
       "license": "MIT",
       "default_branch": "main",
       "created_at": "2026-10-14T15:50:56Z",
-      "updated_at": "2026-12-13T14:32:27Z",
+      "updated_at": "2026-12-19T00:10:56Z",
       "pushed_at": "2026-12-01T21:02:20Z",
       "latest_release": {
         "tag_name": "v0.3.0",
@@ -8129,7 +8129,7 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "# knobs\n\nEmbeddable, keyboard-first tuning controls, workspace primitives, and review surfaces for plain DOM, React, and Solid.\n\nGive a component a schema of knobs, springs, OKLCH colors, curves, or live readouts. Attach a hover chip that unfolds into a floating glass panel, mount an inline inspector column, or render a multi-column tuning dashboard. Explore variations with presets, Random, and Mutate; copy modified values back into TypeScript, Swift, or Rust; and ship zero panel code in production by default.\n\n## Contents\n\n- [Install](#install)\n- [Quick Start](#quick-start)\n- [Fields and Readouts](#fields-and-readouts)\n- [Presets, Variants, and Keyboard](#presets-variants-and-keyboard)\n- [Remote Controls and App Embedding](#remote-controls-and-app-embedding)\n- [Workspaces and Review](#workspaces-and-review)\n- [Themes, Tokens, and Production](#themes-tokens-and-production)\n- [Store API](#store-api)\n- [Develop](#develop)\n\n## Install\n\n```sh\nbun add knobs@npm:@kitlangton/knobs\n```\n\nPublished as `@kitlangton/knobs` (aliasing to `knobs` keeps every subpath short). To build from source instead:\n\n```sh\ngit clone https://github.com/anomalyco/knobs\ncd knobs && bun install && bun run build\n```\n\n| Subpath | Purpose |\n| --- | --- |\n| `knobs` | Schema constructors, `defineControls`, `createRemoteControls`, sampling/CSS helpers, `unlock` |\n| `knobs/panel` | `mountPanel`, `mountPage`, `createPanel`, page-wide `hints`, `sound`, WebGPU overlay |\n| `knobs/react` \u00b7 `knobs/solid` | `useControls`",
+      "readme_excerpt": "# knobs\n\nEmbeddable, keyboard-first tuning controls, workspace primitives, and review surfaces for plain DOM, React, and Solid.\n\nGive a component a schema of knobs, springs, OKLCH colors, curves, or live readouts. Attach a hover chip that unfolds into a floating glass panel, mount an inline inspector column, or render a multi-column tuning dashboard. Explore variations with presets, Random, and Mutate; copy modified values back into TypeScript, Swift, or Rust; and ship zero panel code in production by default.\n\n## Contents\n\n- [Install](#install)\n- [Quick Start](#quick-start)\n- [Fields and Readouts](#fields-and-readouts)\n- [Presets, Variants, and Keyboard](#presets-variants-and-keyboard)\n- [Remote Controls and App Embedding](#remote-controls-and-app-embedding)\n- [Workspaces and Review](#workspaces-and-review)\n- [Themes, Tokens, and Production](#themes-tokens-and-production)\n- [Store API](#store-api)\n- [Develop](#develop)\n\n## Install\n\n```sh\nbun add knobs@npm:@kitlangton/knobs\n```\n\nPublished as `@kitlangton/knobs` (aliasing to `knobs` keeps every subpath short). To build from source instead:\n\n```sh\ngit clone https://github.com/anomalyco/knobs\ncd knobs && bun install && bun run build\n```\n\n| Subpath | Purpose |\n| --- | --- |\n| `knobs` | Schema constructors, `defineControls`, `createRemoteControls`, sampling/CSS helpers, `unlock` |\n| `knobs/panel` | `mountPanel`, `mountPage`, `createPanel`, page-wide `hints`, `sound`, WebGPU overlay |\n| `knobs/react` · `knobs/solid` | `useControls`",
       "readme_media_urls": [],
       "website": null,
       "local_assets": [
@@ -8232,19 +8232,19 @@
       "slug": "blackout",
       "full_name": "anomalyco/blackout",
       "html_url": "https://github.com/anomalyco/blackout",
-      "description": "BLACKOUT \u2014 a top-down multiplayer stealth/office shooter in the browser. WebGPU, TypeScript, Cloudflare Durable Objects.",
+      "description": "BLACKOUT — a top-down multiplayer stealth/office shooter in the browser. WebGPU, TypeScript, Cloudflare Durable Objects.",
       "homepage": "https://anoma.ly/labs/blackout",
       "archived": false,
       "fork": false,
       "language": "TypeScript",
       "topics": [],
-      "stars": 9,
+      "stars": 11,
       "forks_count": 5,
       "open_issues_count": 0,
       "license": null,
       "default_branch": "master",
       "created_at": "2026-10-12T05:17:10Z",
-      "updated_at": "2026-12-02T15:49:28Z",
+      "updated_at": "2026-12-19T03:59:57Z",
       "pushed_at": "2026-10-12T05:48:15Z",
       "latest_release": null,
       "contributors_top3": [
@@ -8310,18 +8310,18 @@
       "fork": false,
       "language": "Rust",
       "topics": [],
-      "stars": 36,
-      "forks_count": 1,
-      "open_issues_count": 2,
+      "stars": 666,
+      "forks_count": 34,
+      "open_issues_count": 42,
       "license": null,
       "default_branch": "dev",
       "created_at": "2026-12-02T21:57:58Z",
-      "updated_at": "2026-12-18T14:24:22Z",
-      "pushed_at": "2026-12-18T14:11:25Z",
+      "updated_at": "2026-12-19T16:15:16Z",
+      "pushed_at": "2026-12-19T15:37:37Z",
       "latest_release": {
-        "tag_name": "ios-beta-c5c7ec94f3b7",
-        "name": "Darkline iOS \u00b7 c5c7ec94f3b7",
-        "published_at": "2026-12-14T00:34:50Z",
+        "tag_name": "v1.1.2",
+        "name": "Darkline iOS · c5c7ec94f3b7",
+        "published_at": "2026-12-19T15:37:38Z",
         "prerelease": true,
         "html_url": "https://github.com/anomalyco/darkline/releases/tag/ios-beta-c5c7ec94f3b7"
       },
@@ -8452,13 +8452,13 @@
       "fork": false,
       "language": "Python",
       "topics": [],
-      "stars": 4,
+      "stars": 5,
       "forks_count": 0,
       "open_issues_count": 0,
       "license": null,
       "default_branch": "dev",
       "created_at": "2026-12-14T23:17:08Z",
-      "updated_at": "2026-12-17T18:50:47Z",
+      "updated_at": "2026-12-18T21:48:41Z",
       "pushed_at": "2026-12-18T05:53:57Z",
       "latest_release": {
         "tag_name": "v0.1.0",
@@ -8508,7 +8508,7 @@
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-11-04T17:45:01Z",
-      "updated_at": "2026-12-18T13:51:59Z",
+      "updated_at": "2026-12-19T15:55:50Z",
       "pushed_at": "2026-12-16T01:21:15Z",
       "latest_release": {
         "tag_name": "v0.0.0-dev-611",
@@ -8585,7 +8585,7 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "<p align=\"center\">\n  <a href=\"https://opencode.ai\">\n    <picture>\n      <source srcset=\"https://opencode.ai/brand/files/opencode-wordmark-transparent-dark.svg\" media=\"(prefers-color-scheme: dark)\">\n      <source srcset=\"https://opencode.ai/brand/files/opencode-wordmark-transparent-light.svg\" media=\"(prefers-color-scheme: light)\">\n      <img src=\"https://opencode.ai/brand/files/opencode-wordmark-transparent-light.svg\" alt=\"OpenCode\" height=\"44\">\n    </picture>\n  </a>\n</p>\n\n<h3 align=\"center\">OpenCode (Rune)</h3>\n\n<p align=\"center\">\n  OpenCode Desktop, rewritten from scratch in Rust on <a href=\"https://github.com/anomalyco/rune\">Rune</a>.<br>\n  10\u2013100\u00d7 faster and lighter. Native on macOS, Windows, and Linux \u2014 and the same app in the browser over WebGPU.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://opencode.ai\"><picture><source srcset=\"https://opencode.ai/brand/badges/opencode-built-with-a-dark-20.svg\" media=\"(prefers-color-scheme: dark)\"><source srcset=\"https://opencode.ai/brand/badges/opencode-built-with-a-light-20.svg\" media=\"(prefers-color-scheme: light)\"><img src=\"https://opencode.ai/brand/badges/opencode-built-with-a-light-20.svg\" alt=\"Built with OpenCode\" height=\"20\"></picture></a>\n  <img src=\"https://img.shields.io/badge/engine-Rune-242424?style=flat-square&labelColor=161616\" alt=\"Engine: Rune\" height=\"20\">\n  <img src=\"https://img.shields.io/badge/backends-Metal%20%C2%B7%20DX12%20%C2%B7%20Vulkan%20%C2%B7%20WebGPU-242424?style=flat-square&labelColor=161616\" alt=\"Backends: ",
+      "readme_excerpt": "<p align=\"center\">\n  <a href=\"https://opencode.ai\">\n    <picture>\n      <source srcset=\"https://opencode.ai/brand/files/opencode-wordmark-transparent-dark.svg\" media=\"(prefers-color-scheme: dark)\">\n      <source srcset=\"https://opencode.ai/brand/files/opencode-wordmark-transparent-light.svg\" media=\"(prefers-color-scheme: light)\">\n      <img src=\"https://opencode.ai/brand/files/opencode-wordmark-transparent-light.svg\" alt=\"OpenCode\" height=\"44\">\n    </picture>\n  </a>\n</p>\n\n<h3 align=\"center\">OpenCode (Rune)</h3>\n\n<p align=\"center\">\n  OpenCode Desktop, rewritten from scratch in Rust on <a href=\"https://github.com/anomalyco/rune\">Rune</a>.<br>\n  10–100× faster and lighter. Native on macOS, Windows, and Linux — and the same app in the browser over WebGPU.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://opencode.ai\"><picture><source srcset=\"https://opencode.ai/brand/badges/opencode-built-with-a-dark-20.svg\" media=\"(prefers-color-scheme: dark)\"><source srcset=\"https://opencode.ai/brand/badges/opencode-built-with-a-light-20.svg\" media=\"(prefers-color-scheme: light)\"><img src=\"https://opencode.ai/brand/badges/opencode-built-with-a-light-20.svg\" alt=\"Built with OpenCode\" height=\"20\"></picture></a>\n  <img src=\"https://img.shields.io/badge/engine-Rune-242424?style=flat-square&labelColor=161616\" alt=\"Engine: Rune\" height=\"20\">\n  <img src=\"https://img.shields.io/badge/backends-Metal%20%C2%B7%20DX12%20%C2%B7%20Vulkan%20%C2%B7%20WebGPU-242424?style=flat-square&labelColor=161616\" alt=\"Backends: ",
       "readme_media_urls": [
         {
           "url": "https://opencode.ai/brand/files/opencode-wordmark-transparent-light.svg",
@@ -8837,7 +8837,7 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "# @opencode/ai-sdk-provider\n\nThe [OpenCode](https://opencode.ai) inference provider for [AI SDK](https://ai-sdk.dev). One key reaches\nevery model OpenCode serves, OpenCode Go, and your workspace's own provider connections, and every response says what\nit cost.\n\n```sh\nnpm install @opencode/ai-sdk-provider ai\n```\n\n```ts\nimport { opencode } from \"@opencode/ai-sdk-provider\"\nimport { generateText } from \"ai\"\n\nconst { text, providerMetadata } = await generateText({\n  model: opencode(\"kimi-k3\"),\n  prompt: \"Write a haiku about the sea.\",\n})\n\nproviderMetadata?.opencode?.usage\n// { cost: 0.00041, listCost: 0.00041, billingSource: \"balance\", tokens: { input: 12, output: 24, ... } }\n```\n\nThe key is read from `OPENCODE_API_KEY`: a service account key from your workspace in the\n[OpenCode Console](https://opencode.ai/console). `createOpenCode` takes `apiKey`, `baseURL`, `headers`,\n`fetch` and `sessionId` to configure another instance:\n\n```ts\nimport { createOpenCode } from \"@opencode/ai-sdk-provider\"\n\nconst opencode = createOpenCode({ apiKey: process.env.MY_OPENCODE_KEY })\n```\n\nOn Cloudflare Workers without `nodejs_compat` there's no `process.env`, so pass `apiKey` from the Worker's `env`.\n\n## Models\n\n`opencode(id)` takes any model ID OpenCode lists:\n\n```ts\nopencode(\"glm-5.3\")\nopencode(\"deepseek-v4.1-flash\")\nopencode(\"claude-sonnet-5-5\")\n```\n\n`opencode.connection(id)` is one of your workspace's provider connections, by the connection ID on its page in the\nConsole (`conn_\u2026`), billed to the co",
+      "readme_excerpt": "# @opencode/ai-sdk-provider\n\nThe [OpenCode](https://opencode.ai) inference provider for [AI SDK](https://ai-sdk.dev). One key reaches\nevery model OpenCode serves, OpenCode Go, and your workspace's own provider connections, and every response says what\nit cost.\n\n```sh\nnpm install @opencode/ai-sdk-provider ai\n```\n\n```ts\nimport { opencode } from \"@opencode/ai-sdk-provider\"\nimport { generateText } from \"ai\"\n\nconst { text, providerMetadata } = await generateText({\n  model: opencode(\"kimi-k3\"),\n  prompt: \"Write a haiku about the sea.\",\n})\n\nproviderMetadata?.opencode?.usage\n// { cost: 0.00041, listCost: 0.00041, billingSource: \"balance\", tokens: { input: 12, output: 24, ... } }\n```\n\nThe key is read from `OPENCODE_API_KEY`: a service account key from your workspace in the\n[OpenCode Console](https://opencode.ai/console). `createOpenCode` takes `apiKey`, `baseURL`, `headers`,\n`fetch` and `sessionId` to configure another instance:\n\n```ts\nimport { createOpenCode } from \"@opencode/ai-sdk-provider\"\n\nconst opencode = createOpenCode({ apiKey: process.env.MY_OPENCODE_KEY })\n```\n\nOn Cloudflare Workers without `nodejs_compat` there's no `process.env`, so pass `apiKey` from the Worker's `env`.\n\n## Models\n\n`opencode(id)` takes any model ID OpenCode lists:\n\n```ts\nopencode(\"glm-5.3\")\nopencode(\"deepseek-v4.1-flash\")\nopencode(\"claude-sonnet-5-5\")\n```\n\n`opencode.connection(id)` is one of your workspace's provider connections, by the connection ID on its page in the\nConsole (`conn_…`), billed to the co",
       "readme_media_urls": [],
       "website": null,
       "local_assets": []
@@ -8854,14 +8854,14 @@
       "topics": [
         "opentui"
       ],
-      "stars": 25,
+      "stars": 26,
       "forks_count": 12,
       "open_issues_count": 0,
       "license": null,
       "default_branch": "main",
       "created_at": "2026-08-14T13:32:29Z",
-      "updated_at": "2026-12-09T13:02:28Z",
-      "pushed_at": "2026-12-18T02:23:43Z",
+      "updated_at": "2026-12-18T21:48:50Z",
+      "pushed_at": "2026-12-19T02:22:48Z",
       "latest_release": null,
       "contributors_top3": [
         {
@@ -9307,13 +9307,13 @@
         "serverless",
         "sst"
       ],
-      "stars": 3677,
+      "stars": 3678,
       "forks_count": 425,
       "open_issues_count": 128,
       "license": "MIT",
       "default_branch": "master",
       "created_at": "2017-01-18T00:44:21Z",
-      "updated_at": "2026-12-16T22:05:13Z",
+      "updated_at": "2026-12-18T21:57:45Z",
       "pushed_at": "2026-11-10T00:22:02Z",
       "latest_release": {
         "tag_name": "v9.0",
@@ -9497,7 +9497,7 @@
       "slug": "demo-ai-app",
       "full_name": "anomalyco/demo-ai-app",
       "html_url": "https://github.com/anomalyco/demo-ai-app",
-      "description": "Sample AI movies app built with \u274d Ion",
+      "description": "Sample AI movies app built with ❍ Ion",
       "homepage": "https://movies.sst.dev",
       "archived": false,
       "fork": false,
@@ -9553,7 +9553,7 @@
         }
       ],
       "readme_path": "README.md",
-      "readme_excerpt": "# \u274d Movies Demo\n\nA sample movies app built with [\u274d Ion](https://github.com/sst/ion) to demo how to **use AI in your apps using your data** \u2014 [movies.sst.dev](https://movies.sst.dev)\n\n![Movies App](screenshot.png)\n\nThe movie database in this app contains around 700 popular movies. You can search through them, check out related movies, and some of the movies are also tagged.\n\n## About\n\nMost of the AI demos to date include some form of chat. While this is useful, it doesn't apply to majority of the apps out there. It also involves storing your data outside your infrastructure.\n\nThis demo shows how you can use AI related features in your infrastructure in a way that makes sense to your users.\n\n## AI\n\nThe following AI features are powered by our new Vector component.\n\n1. **Tags** \u2014 Classify data based on text that's more descriptive and carries more context\n2. **Related** \u2014 Find semantically similar data in your database\n3. **Search** \u2014 Deep search your data and images using natural language\n4. **Search Images** \u2014 Do a deep search through your data, including your images\n\n### Vector Component\n\nThe Vector component is based on Amazon Bedrock and it exposes a couple of functions that makes it easy to use AI with your data.\n\n- `ingest`: This takes some text, generates an embedding with a given model, and stores it in a Vector database powered by RDS. Also takes some metadata to tag the data.\n- `retrieve`: Takes a prompt and optionally the metadata to filter on. Returns matching resul",
+      "readme_excerpt": "# ❍ Movies Demo\n\nA sample movies app built with [❍ Ion](https://github.com/sst/ion) to demo how to **use AI in your apps using your data** — [movies.sst.dev](https://movies.sst.dev)\n\n![Movies App](screenshot.png)\n\nThe movie database in this app contains around 700 popular movies. You can search through them, check out related movies, and some of the movies are also tagged.\n\n## About\n\nMost of the AI demos to date include some form of chat. While this is useful, it doesn't apply to majority of the apps out there. It also involves storing your data outside your infrastructure.\n\nThis demo shows how you can use AI related features in your infrastructure in a way that makes sense to your users.\n\n## AI\n\nThe following AI features are powered by our new Vector component.\n\n1. **Tags** — Classify data based on text that's more descriptive and carries more context\n2. **Related** — Find semantically similar data in your database\n3. **Search** — Deep search your data and images using natural language\n4. **Search Images** — Do a deep search through your data, including your images\n\n### Vector Component\n\nThe Vector component is based on Amazon Bedrock and it exposes a couple of functions that makes it easy to use AI with your data.\n\n- `ingest`: This takes some text, generates an embedding with a given model, and stores it in a Vector database powered by RDS. Also takes some metadata to tag the data.\n- `retrieve`: Takes a prompt and optionally the metadata to filter on. Returns matching resul",
       "readme_media_urls": [
         {
           "url": "https://raw.githubusercontent.com/anomalyco/demo-ai-app/main/screenshot.png",
@@ -9672,13 +9672,13 @@
       "fork": false,
       "language": "Kotlin",
       "topics": [],
-      "stars": 201,
-      "forks_count": 66,
+      "stars": 204,
+      "forks_count": 67,
       "open_issues_count": 2,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-10-07T08:00:37Z",
-      "updated_at": "2026-12-17T17:41:11Z",
+      "updated_at": "2026-12-19T12:15:26Z",
       "pushed_at": "2026-12-10T04:41:12Z",
       "latest_release": {
         "tag_name": "v0.8.30",
@@ -10525,7 +10525,7 @@
         },
         {
           "login": "atesahmet0",
-          "name": "Ate\u015f",
+          "name": "Ateş",
           "twitter_username": null,
           "company": null,
           "contributions": 1,
@@ -10551,7 +10551,7 @@
         },
         {
           "login": "atesahmet0",
-          "name": "Ate\u015f",
+          "name": "Ateş",
           "twitter_username": null,
           "company": null,
           "contributions": 1,
@@ -10744,7 +10744,7 @@
       "default_branch": "master",
       "created_at": "2023-11-16T21:34:34Z",
       "updated_at": "2026-11-19T22:45:01Z",
-      "pushed_at": "2026-12-18T11:26:33Z",
+      "pushed_at": "2026-12-19T02:28:04Z",
       "latest_release": null,
       "contributors_top3": [
         {
@@ -11092,58 +11092,56 @@
   "all_repos_index": [
     {
       "archived": false,
-      "description": "Rune: Native UI framework",
-      "homepage": "",
-      "html_url": "https://github.com/anomalyco/rune",
-      "language": "Rust",
-      "name": "rune",
-      "stars": 11803,
-      "topics": [],
-      "updated_at": "2026-12-18T14:04:53Z"
-    },
-    {
-      "archived": false,
       "description": "The open source coding agent.",
       "homepage": "https://opencode.ai",
       "html_url": "https://github.com/anomalyco/opencode",
       "language": "Rust",
       "name": "opencode",
-      "stars": 234108,
+      "stars": 234442,
       "topics": [],
-      "updated_at": "2026-12-18T14:04:42Z"
+      "updated_at": "2026-12-19T16:15:48Z"
     },
     {
       "archived": false,
-      "description": "Darkline: a free, native PDF reader and editor",
-      "homepage": "https://anoma.ly/darkline",
-      "html_url": "https://github.com/anomalyco/darkline",
+      "description": "Build full-stack apps on your own infrastructure.",
+      "homepage": "https://sst.dev",
+      "html_url": "https://github.com/anomalyco/sst",
+      "language": "TypeScript",
+      "name": "sst",
+      "stars": 26500,
+      "topics": [],
+      "updated_at": "2026-12-19T15:00:31Z"
+    },
+    {
+      "archived": false,
+      "description": "OpenTUI is a library to build terminal user interfaces (TUI)",
+      "homepage": "https://opentui.com/",
+      "html_url": "https://github.com/anomalyco/opentui",
+      "language": "TypeScript",
+      "name": "opentui",
+      "stars": 14170,
+      "topics": [
+        "library",
+        "open-source",
+        "opencode",
+        "opentui",
+        "terminal",
+        "terminal-ui",
+        "tui",
+        "typescript"
+      ],
+      "updated_at": "2026-12-19T15:00:39Z"
+    },
+    {
+      "archived": false,
+      "description": "Rune: Native UI framework",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/rune",
       "language": "Rust",
-      "name": "darkline",
-      "stars": 5,
+      "name": "rune",
+      "stars": 12594,
       "topics": [],
-      "updated_at": "2026-12-18T14:04:38Z"
-    },
-    {
-      "archived": false,
-      "description": "Let your AI agents use your real browser: an MCP server and a Chromium extension",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/browse",
-      "language": "TypeScript",
-      "name": "browse",
-      "stars": 1520,
-      "topics": [],
-      "updated_at": "2026-12-18T14:03:22Z"
-    },
-    {
-      "archived": false,
-      "description": "An open-source database of AI models.",
-      "homepage": "https://models.dev",
-      "html_url": "https://github.com/anomalyco/models.dev",
-      "language": "TypeScript",
-      "name": "models.dev",
-      "stars": 7977,
-      "topics": [],
-      "updated_at": "2026-12-18T14:03:14Z"
+      "updated_at": "2026-12-19T16:17:41Z"
     },
     {
       "archived": false,
@@ -11152,7 +11150,7 @@
       "html_url": "https://github.com/anomalyco/hex",
       "language": "Rust",
       "name": "hex",
-      "stars": 11042,
+      "stars": 11168,
       "topics": [
         "dictation",
         "linux",
@@ -11170,7 +11168,56 @@
         "voice-dictation",
         "whisper"
       ],
-      "updated_at": "2026-12-18T13:58:58Z"
+      "updated_at": "2026-12-19T16:04:47Z"
+    },
+    {
+      "archived": false,
+      "description": "An open-source database of AI models.",
+      "homepage": "https://models.dev",
+      "html_url": "https://github.com/anomalyco/models.dev",
+      "language": "TypeScript",
+      "name": "models.dev",
+      "stars": 7994,
+      "topics": [],
+      "updated_at": "2026-12-19T15:59:20Z"
+    },
+    {
+      "archived": false,
+      "description": "▦ Universal, standards-based auth provider.",
+      "homepage": "https://openauth.js.org",
+      "html_url": "https://github.com/anomalyco/openauth",
+      "language": "TypeScript",
+      "name": "openauth",
+      "stars": 7477,
+      "topics": [],
+      "updated_at": "2026-12-19T15:01:08Z"
+    },
+    {
+      "archived": false,
+      "description": "Repo for guide.sst.dev",
+      "homepage": "https://guide.sst.dev",
+      "html_url": "https://github.com/anomalyco/guide",
+      "language": "SCSS",
+      "name": "guide",
+      "stars": 3678,
+      "topics": [
+        "aws",
+        "reactjs",
+        "serverless",
+        "sst"
+      ],
+      "updated_at": "2026-12-18T21:57:45Z"
+    },
+    {
+      "archived": true,
+      "description": "OpenCode (Rune) desktop client and embeddable Rune session crates",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/opencode-rune",
+      "language": "Rust",
+      "name": "opencode-rune",
+      "stars": 2962,
+      "topics": [],
+      "updated_at": "2026-12-19T15:55:50Z"
     },
     {
       "archived": false,
@@ -11179,7 +11226,7 @@
       "html_url": "https://github.com/anomalyco/blood",
       "language": null,
       "name": "blood",
-      "stars": 2437,
+      "stars": 2540,
       "topics": [
         "algebraic-effects",
         "blood",
@@ -11189,7 +11236,7 @@
         "refinement-types",
         "systems-programming"
       ],
-      "updated_at": "2026-12-18T13:56:38Z"
+      "updated_at": "2026-12-19T16:16:17Z"
     },
     {
       "archived": false,
@@ -11198,55 +11245,93 @@
       "html_url": "https://github.com/anomalyco/tear",
       "language": "TypeScript",
       "name": "tear",
-      "stars": 2013,
+      "stars": 2118,
       "topics": [],
-      "updated_at": "2026-12-18T13:52:11Z"
+      "updated_at": "2026-12-19T16:07:39Z"
     },
     {
       "archived": true,
-      "description": "OpenCode (Rune) desktop client and embeddable Rune session crates",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/opencode-rune",
-      "language": "Rust",
-      "name": "opencode-rune",
-      "stars": 2962,
-      "topics": [],
-      "updated_at": "2026-12-18T13:51:59Z"
-    },
-    {
-      "archived": false,
-      "description": "Build Linux OCI images from Dockerfiles in Blood, without Docker, BuildKit or a daemon.",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/bpack",
-      "language": "Python",
-      "name": "bpack",
-      "stars": 20,
-      "topics": [],
-      "updated_at": "2026-12-18T13:51:35Z"
-    },
-    {
-      "archived": false,
-      "description": "Nightmail: email, finally fixed.",
-      "homepage": "nightmail.dev",
-      "html_url": "https://github.com/anomalyco/nightmail",
+      "description": "Moved to https://github.com/sst/sst",
+      "homepage": "https://github.com/sst/sst",
+      "html_url": "https://github.com/anomalyco/ion",
       "language": "TypeScript",
-      "name": "nightmail",
-      "stars": 260,
+      "name": "ion",
+      "stars": 1989,
       "topics": [
-        "email"
+        "ion",
+        "sst"
       ],
-      "updated_at": "2026-12-18T13:49:23Z"
+      "updated_at": "2026-12-13T03:04:22Z"
     },
     {
       "archived": false,
-      "description": "OpenCode for iOS and Android, the notification relay and shared packages",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/opencode-mobile",
-      "language": "Swift",
-      "name": "opencode-mobile",
-      "stars": 90,
+      "description": "Let your AI agents use your real browser: an MCP server and a Chromium extension",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/browse",
+      "language": "TypeScript",
+      "name": "browse",
+      "stars": 1537,
       "topics": [],
-      "updated_at": "2026-12-18T13:46:18Z"
+      "updated_at": "2026-12-19T16:16:53Z"
+    },
+    {
+      "archived": false,
+      "description": "",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/rift",
+      "language": "Rust",
+      "name": "rift",
+      "stars": 1409,
+      "topics": [],
+      "updated_at": "2026-12-18T23:13:40Z"
+    },
+    {
+      "archived": false,
+      "description": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/baku",
+      "language": "Rust",
+      "name": "baku",
+      "stars": 1188,
+      "topics": [],
+      "updated_at": "2026-12-19T15:37:17Z"
+    },
+    {
+      "archived": false,
+      "description": "OpenMono, a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1.",
+      "homepage": "https://openmono.com",
+      "html_url": "https://github.com/anomalyco/openmono",
+      "language": "TypeScript",
+      "name": "openmono",
+      "stars": 1175,
+      "topics": [],
+      "updated_at": "2026-12-19T15:42:42Z"
+    },
+    {
+      "archived": false,
+      "description": "",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/deadbolt",
+      "language": "Rust",
+      "name": "deadbolt",
+      "stars": 991,
+      "topics": [],
+      "updated_at": "2026-12-19T15:14:30Z"
+    },
+    {
+      "archived": false,
+      "description": "A macOS tiling window manager with stable logical windows",
+      "homepage": "https://anoma.ly/spaceman",
+      "html_url": "https://github.com/anomalyco/spaceman",
+      "language": "Rust",
+      "name": "spaceman",
+      "stars": 982,
+      "topics": [
+        "macos",
+        "rust",
+        "tiling-window-manager"
+      ],
+      "updated_at": "2026-12-19T16:09:04Z"
     },
     {
       "archived": false,
@@ -11255,73 +11340,90 @@
       "html_url": "https://github.com/anomalyco/psychoscript",
       "language": "Rust",
       "name": "psychoscript",
-      "stars": 804,
+      "stars": 822,
       "topics": [],
-      "updated_at": "2026-12-18T13:45:55Z"
+      "updated_at": "2026-12-19T13:21:49Z"
     },
     {
       "archived": false,
-      "description": "\u25a6 Universal, standards-based auth provider.",
-      "homepage": "https://openauth.js.org",
-      "html_url": "https://github.com/anomalyco/openauth",
+      "description": "Sample AI movies app built with ❍ Ion",
+      "homepage": "https://movies.sst.dev",
+      "html_url": "https://github.com/anomalyco/demo-ai-app",
       "language": "TypeScript",
-      "name": "openauth",
-      "stars": 7475,
-      "topics": [],
-      "updated_at": "2026-12-18T13:45:55Z"
+      "name": "demo-ai-app",
+      "stars": 735,
+      "topics": [
+        "ai",
+        "ion",
+        "sst"
+      ],
+      "updated_at": "2026-11-30T14:57:35Z"
     },
     {
       "archived": false,
-      "description": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/baku",
-      "language": "Rust",
-      "name": "baku",
-      "stars": 1098,
-      "topics": [],
-      "updated_at": "2026-12-18T13:44:00Z"
-    },
-    {
-      "archived": false,
-      "description": "Research for a Rust home automation platform where everything is a plugin.",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/wrath",
-      "language": "Rust",
-      "name": "wrath",
-      "stars": 155,
-      "topics": [],
-      "updated_at": "2026-12-18T12:34:35Z"
-    },
-    {
-      "archived": false,
-      "description": null,
-      "homepage": null,
+      "description": "",
+      "homepage": "",
       "html_url": "https://github.com/anomalyco/opentunnel",
       "language": "Rust",
       "name": "opentunnel",
-      "stars": 681,
+      "stars": 689,
       "topics": [],
-      "updated_at": "2026-12-18T12:28:46Z"
+      "updated_at": "2026-12-19T15:37:29Z"
     },
     {
       "archived": false,
-      "description": "OpenTUI is a library to build terminal user interfaces (TUI)",
-      "homepage": "https://opentui.com/",
-      "html_url": "https://github.com/anomalyco/opentui",
+      "description": "Darkline: a free, native PDF reader and editor",
+      "homepage": "https://anoma.ly/darkline",
+      "html_url": "https://github.com/anomalyco/darkline",
+      "language": "Rust",
+      "name": "darkline",
+      "stars": 666,
+      "topics": [],
+      "updated_at": "2026-12-19T16:15:16Z"
+    },
+    {
+      "archived": true,
+      "description": "Local browser driver for trusted agents: control your existing Chromium browser through a small extension and local relay",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/browser-control",
       "language": "TypeScript",
-      "name": "opentui",
-      "stars": 14149,
-      "topics": [
-        "library",
-        "open-source",
-        "opencode",
-        "opentui",
-        "terminal",
-        "terminal-ui",
-        "tui",
-        "typescript"
-      ],
-      "updated_at": "2026-12-18T12:16:27Z"
+      "name": "browser-control",
+      "stars": 498,
+      "topics": [],
+      "updated_at": "2026-12-16T04:41:44Z"
+    },
+    {
+      "archived": false,
+      "description": "",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/terminal-control",
+      "language": "Rust",
+      "name": "terminal-control",
+      "stars": 447,
+      "topics": [],
+      "updated_at": "2026-12-19T03:42:43Z"
+    },
+    {
+      "archived": false,
+      "description": "A React framework for apps that render in the browser console.",
+      "homepage": "https://textjs.org",
+      "html_url": "https://github.com/anomalyco/textjs",
+      "language": "TypeScript",
+      "name": "textjs",
+      "stars": 318,
+      "topics": [],
+      "updated_at": "2026-12-17T09:23:56Z"
+    },
+    {
+      "archived": false,
+      "description": "",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/opencode-beta",
+      "language": null,
+      "name": "opencode-beta",
+      "stars": 299,
+      "topics": [],
+      "updated_at": "2026-12-18T05:03:37Z"
     },
     {
       "archived": false,
@@ -11330,7 +11432,7 @@
       "html_url": "https://github.com/anomalyco/isocast",
       "language": "Rust",
       "name": "isocast",
-      "stars": 282,
+      "stars": 296,
       "topics": [
         "apple-silicon",
         "iso-recording",
@@ -11348,179 +11450,31 @@
         "streaming",
         "video-recording"
       ],
-      "updated_at": "2026-12-18T11:27:09Z"
+      "updated_at": "2026-12-19T13:40:18Z"
     },
     {
       "archived": false,
-      "description": "OpenMono, a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1.",
-      "homepage": "https://openmono.com",
-      "html_url": "https://github.com/anomalyco/openmono",
+      "description": "Nightmail: email, finally fixed.",
+      "homepage": "nightmail.dev",
+      "html_url": "https://github.com/anomalyco/nightmail",
       "language": "TypeScript",
-      "name": "openmono",
-      "stars": 1162,
-      "topics": [],
-      "updated_at": "2026-12-18T08:04:04Z"
-    },
-    {
-      "archived": false,
-      "description": "A macOS tiling window manager with stable logical windows",
-      "homepage": "https://anoma.ly/spaceman",
-      "html_url": "https://github.com/anomalyco/spaceman",
-      "language": "Rust",
-      "name": "spaceman",
-      "stars": 825,
+      "name": "nightmail",
+      "stars": 272,
       "topics": [
-        "macos",
-        "rust",
-        "tiling-window-manager"
+        "email"
       ],
-      "updated_at": "2026-12-18T06:42:30Z"
+      "updated_at": "2026-12-19T16:08:23Z"
     },
     {
       "archived": false,
-      "description": "Ghostty for the web with xterm.js API compatibility",
-      "homepage": "",
-      "html_url": "https://github.com/anomalyco/ghostty-web",
-      "language": "TypeScript",
-      "name": "ghostty-web",
-      "stars": 35,
-      "topics": [],
-      "updated_at": "2026-12-18T05:16:08Z"
-    },
-    {
-      "archived": false,
-      "description": null,
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/opencode-beta",
-      "language": null,
-      "name": "opencode-beta",
-      "stars": 299,
-      "topics": [],
-      "updated_at": "2026-12-18T05:03:37Z"
-    },
-    {
-      "archived": false,
-      "description": "A local-first mail client: a server on each of your machines, any app as a window onto it.",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/crypt",
+      "description": "Notifications for Wayland that look like they belong on a computer from this decade. Drawn with Rune.",
+      "homepage": "https://hokum.app",
+      "html_url": "https://github.com/anomalyco/hokum",
       "language": "Rust",
-      "name": "crypt",
-      "stars": 160,
+      "name": "hokum",
+      "stars": 269,
       "topics": [],
-      "updated_at": "2026-12-18T04:08:18Z"
-    },
-    {
-      "archived": false,
-      "description": "Infrastructure as code for agents",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/thermite",
-      "language": "JavaScript",
-      "name": "thermite",
-      "stars": 38,
-      "topics": [],
-      "updated_at": "2026-12-18T03:11:38Z"
-    },
-    {
-      "archived": false,
-      "description": "a package manager and build system with JavaScript recipes, written in Blood",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/thorn",
-      "language": "Shell",
-      "name": "thorn",
-      "stars": 84,
-      "topics": [],
-      "updated_at": "2026-12-18T02:18:21Z"
-    },
-    {
-      "archived": false,
-      "description": "Spaced repetition flascards",
-      "homepage": "",
-      "html_url": "https://github.com/anomalyco/furiten",
-      "language": "Rust",
-      "name": "furiten",
-      "stars": 17,
-      "topics": [
-        "anki",
-        "flashcards"
-      ],
-      "updated_at": "2026-12-18T00:36:56Z"
-    },
-    {
-      "archived": false,
-      "description": null,
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/deadbolt",
-      "language": "Rust",
-      "name": "deadbolt",
-      "stars": 979,
-      "topics": [],
-      "updated_at": "2026-12-17T23:28:58Z"
-    },
-    {
-      "archived": false,
-      "description": "Build full-stack apps on your own infrastructure.",
-      "homepage": "https://sst.dev",
-      "html_url": "https://github.com/anomalyco/sst",
-      "language": "TypeScript",
-      "name": "sst",
-      "stars": 26498,
-      "topics": [],
-      "updated_at": "2026-12-17T22:25:53Z"
-    },
-    {
-      "archived": false,
-      "description": "Alpha shared Anomaly UI components and showcase built on Rune",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/anomaly-rune-ui",
-      "language": "Rust",
-      "name": "anomaly-rune-ui",
-      "stars": 17,
-      "topics": [],
-      "updated_at": "2026-12-17T21:42:43Z"
-    },
-    {
-      "archived": false,
-      "description": "Lane copy-on-write worktree strategy for OpenCode V2",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/opencode-plugin-lane",
-      "language": "TypeScript",
-      "name": "opencode-plugin-lane",
-      "stars": 18,
-      "topics": [],
-      "updated_at": "2026-12-17T21:42:20Z"
-    },
-    {
-      "archived": false,
-      "description": "Let your agent make phone calls: Grok Voice + Twilio on Cloudflare, with mid-call questions, a CLI and an MCP server",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/phonecall",
-      "language": "TypeScript",
-      "name": "phonecall",
-      "stars": 19,
-      "topics": [],
-      "updated_at": "2026-12-17T18:57:29Z"
-    },
-    {
-      "archived": false,
-      "description": "Native build isolation for Linux and macOS, written in Blood.",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/casket",
-      "language": "Python",
-      "name": "casket",
-      "stars": 4,
-      "topics": [],
-      "updated_at": "2026-12-17T18:50:47Z"
-    },
-    {
-      "archived": true,
-      "description": "OpenCode for Android.",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/opencode-android",
-      "language": "Kotlin",
-      "name": "opencode-android",
-      "stars": 201,
-      "topics": [],
-      "updated_at": "2026-12-17T17:41:11Z"
+      "updated_at": "2026-12-19T04:26:10Z"
     },
     {
       "archived": false,
@@ -11529,53 +11483,183 @@
       "html_url": "https://github.com/anomalyco/strobe",
       "language": "Rust",
       "name": "strobe",
-      "stars": 205,
+      "stars": 208,
       "topics": [],
-      "updated_at": "2026-12-17T17:17:03Z"
+      "updated_at": "2026-12-19T06:31:10Z"
+    },
+    {
+      "archived": true,
+      "description": "OpenCode for Android.",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/opencode-android",
+      "language": "Kotlin",
+      "name": "opencode-android",
+      "stars": 204,
+      "topics": [],
+      "updated_at": "2026-12-19T12:15:26Z"
     },
     {
       "archived": false,
-      "description": "Bellhop: realtime support sites where people report issues and agents answer them (blhp.app)",
-      "homepage": "https://blhp.app",
-      "html_url": "https://github.com/anomalyco/bellhop",
+      "description": "Source for the demo notes app in the SST Guide",
+      "homepage": "https://demo.sst.dev",
+      "html_url": "https://github.com/anomalyco/demo-notes-app",
       "language": "TypeScript",
-      "name": "bellhop",
-      "stars": 11,
-      "topics": [],
-      "updated_at": "2026-12-17T13:41:15Z"
+      "name": "demo-notes-app",
+      "stars": 196,
+      "topics": [
+        "aws",
+        "lambda",
+        "react",
+        "serverless",
+        "sst"
+      ],
+      "updated_at": "2026-10-21T14:12:48Z"
     },
     {
       "archived": false,
-      "description": "A React framework for apps that render in the browser console.",
-      "homepage": "https://textjs.org",
-      "html_url": "https://github.com/anomalyco/textjs",
-      "language": "TypeScript",
-      "name": "textjs",
-      "stars": 318,
-      "topics": [],
-      "updated_at": "2026-12-17T09:23:56Z"
-    },
-    {
-      "archived": false,
-      "description": null,
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/opencode-drive",
-      "language": "TypeScript",
-      "name": "opencode-drive",
-      "stars": 50,
-      "topics": [],
-      "updated_at": "2026-12-17T08:40:46Z"
-    },
-    {
-      "archived": false,
-      "description": null,
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/rift",
+      "description": "Research for a Rust home automation platform where everything is a plugin.",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/wrath",
       "language": "Rust",
-      "name": "rift",
-      "stars": 1408,
+      "name": "wrath",
+      "stars": 171,
       "topics": [],
-      "updated_at": "2026-12-17T01:55:05Z"
+      "updated_at": "2026-12-19T15:30:30Z"
+    },
+    {
+      "archived": true,
+      "description": "",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/opencode-sdk-go",
+      "language": "Go",
+      "name": "opencode-sdk-go",
+      "stars": 166,
+      "topics": [],
+      "updated_at": "2026-12-13T09:21:32Z"
+    },
+    {
+      "archived": false,
+      "description": "A local-first mail client: a server on each of your machines, any app as a window onto it.",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/crypt",
+      "language": "Rust",
+      "name": "crypt",
+      "stars": 164,
+      "topics": [],
+      "updated_at": "2026-12-19T13:36:30Z"
+    },
+    {
+      "archived": false,
+      "description": "Don't think for yourself",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/grim",
+      "language": "TypeScript",
+      "name": "grim",
+      "stars": 137,
+      "topics": [],
+      "updated_at": "2026-12-19T07:10:09Z"
+    },
+    {
+      "archived": true,
+      "description": "SST v3 monorepo template",
+      "homepage": "https://sst.dev/docs/set-up-a-monorepo",
+      "html_url": "https://github.com/anomalyco/monorepo-template",
+      "language": "TypeScript",
+      "name": "monorepo-template",
+      "stars": 121,
+      "topics": [
+        "monorepo",
+        "sst"
+      ],
+      "updated_at": "2026-12-08T19:21:55Z"
+    },
+    {
+      "archived": false,
+      "description": "Connect to databases in private VPCs securely the easy way - no VPN required",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/torpedo",
+      "language": "Go",
+      "name": "torpedo",
+      "stars": 117,
+      "topics": [],
+      "updated_at": "2026-12-19T02:56:18Z"
+    },
+    {
+      "archived": false,
+      "description": "A small paragraph justification engine and typography playground",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/justice",
+      "language": "TypeScript",
+      "name": "justice",
+      "stars": 107,
+      "topics": [],
+      "updated_at": "2026-12-18T18:55:28Z"
+    },
+    {
+      "archived": false,
+      "description": "OpenCode for iOS and Android, the notification relay and shared packages",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/opencode-mobile",
+      "language": "Swift",
+      "name": "opencode-mobile",
+      "stars": 103,
+      "topics": [],
+      "updated_at": "2026-12-19T15:32:51Z"
+    },
+    {
+      "archived": false,
+      "description": "",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/kysely-data-api",
+      "language": "TypeScript",
+      "name": "kysely-data-api",
+      "stars": 92,
+      "topics": [],
+      "updated_at": "2026-11-28T06:02:38Z"
+    },
+    {
+      "archived": true,
+      "description": "",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/opencode-bench",
+      "language": "TypeScript",
+      "name": "opencode-bench",
+      "stars": 91,
+      "topics": [],
+      "updated_at": "2026-11-30T17:58:20Z"
+    },
+    {
+      "archived": true,
+      "description": "Theme-aware rainbow post-processing for the OpenCode TUI.",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/oc-plugin-rainbow",
+      "language": "TypeScript",
+      "name": "oc-plugin-rainbow",
+      "stars": 90,
+      "topics": [],
+      "updated_at": "2026-11-12T05:28:41Z"
+    },
+    {
+      "archived": false,
+      "description": "a package manager and build system with JavaScript recipes, written in Blood",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/thorn",
+      "language": "Shell",
+      "name": "thorn",
+      "stars": 84,
+      "topics": [],
+      "updated_at": "2026-12-18T19:25:39Z"
+    },
+    {
+      "archived": true,
+      "description": "Record and replay Effect HTTP and WebSocket traffic with deterministic cassettes",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/effect-http-recorder",
+      "language": "TypeScript",
+      "name": "effect-http-recorder",
+      "stars": 72,
+      "topics": [],
+      "updated_at": "2026-11-12T05:28:21Z"
     },
     {
       "archived": false,
@@ -11594,112 +11678,250 @@
     },
     {
       "archived": false,
-      "description": "Repo for guide.sst.dev",
-      "homepage": "https://guide.sst.dev",
-      "html_url": "https://github.com/anomalyco/guide",
-      "language": "SCSS",
-      "name": "guide",
-      "stars": 3677,
-      "topics": [
-        "aws",
-        "reactjs",
-        "serverless",
-        "sst"
-      ],
-      "updated_at": "2026-12-16T22:05:13Z"
+      "description": "",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/opencode-drive",
+      "language": "TypeScript",
+      "name": "opencode-drive",
+      "stars": 51,
+      "topics": [],
+      "updated_at": "2026-12-18T20:29:57Z"
     },
     {
       "archived": false,
-      "description": "Connect Claude Code, Codex, Pi, DeepSeek Harness and Hermes Agent to an OpenCode Console workspace",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/opencode-console-cli",
-      "language": "TypeScript",
-      "name": "opencode-console-cli",
-      "stars": 13,
+      "description": "Infrastructure as code for agents",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/thermite",
+      "language": "JavaScript",
+      "name": "thermite",
+      "stars": 47,
       "topics": [],
-      "updated_at": "2026-12-16T15:43:55Z"
+      "updated_at": "2026-12-19T12:27:22Z"
+    },
+    {
+      "archived": false,
+      "description": "An SST app that dynamically generates social cards.",
+      "homepage": "https://guide.sst.dev/archives/dynamically-generate-social-share-images-with-serverless.html",
+      "html_url": "https://github.com/anomalyco/social-cards",
+      "language": "HTML",
+      "name": "social-cards",
+      "stars": 41,
+      "topics": [
+        "aws",
+        "cdk",
+        "nodejs",
+        "puppeteer",
+        "serverless",
+        "sst"
+      ],
+      "updated_at": "2026-11-28T09:39:14Z"
+    },
+    {
+      "archived": true,
+      "description": "",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/ideal-stack-preview",
+      "language": "TypeScript",
+      "name": "ideal-stack-preview",
+      "stars": 40,
+      "topics": [],
+      "updated_at": "2026-11-28T17:08:53Z"
+    },
+    {
+      "archived": true,
+      "description": "",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/haunt-archive",
+      "language": "Zig",
+      "name": "haunt-archive",
+      "stars": 37,
+      "topics": [],
+      "updated_at": "2026-12-08T05:59:50Z"
+    },
+    {
+      "archived": false,
+      "description": "Ghostty for the web with xterm.js API compatibility",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/ghostty-web",
+      "language": "TypeScript",
+      "name": "ghostty-web",
+      "stars": 35,
+      "topics": [],
+      "updated_at": "2026-12-18T05:16:08Z"
+    },
+    {
+      "archived": true,
+      "description": "",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/provider",
+      "language": "TypeScript",
+      "name": "provider",
+      "stars": 32,
+      "topics": [],
+      "updated_at": "2026-11-10T00:56:57Z"
+    },
+    {
+      "archived": false,
+      "description": "Clip: double-tap ⌃ to record your screen, trim, crop and paste. A Rune app for macOS.",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/clip",
+      "language": "Rust",
+      "name": "clip",
+      "stars": 28,
+      "topics": [],
+      "updated_at": "2026-12-18T22:12:46Z"
     },
     {
       "archived": false,
       "description": "A lightweight Plex alternative in Rust: Flicks servers own your folders, the Flicks app merges any number of them into one library. No account, nothing hosted.",
-      "homepage": null,
+      "homepage": "",
       "html_url": "https://github.com/anomalyco/flicks",
       "language": "Rust",
       "name": "flicks",
-      "stars": 24,
+      "stars": 26,
       "topics": [],
-      "updated_at": "2026-12-16T15:13:58Z"
+      "updated_at": "2026-12-19T06:27:05Z"
     },
     {
       "archived": false,
-      "description": "A small paragraph justification engine and typography playground",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/justice",
-      "language": "TypeScript",
-      "name": "justice",
-      "stars": 106,
-      "topics": [],
-      "updated_at": "2026-12-16T14:11:46Z"
-    },
-    {
-      "archived": false,
-      "description": "the default package registry for thorn",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/thorn-packages",
-      "language": "JavaScript",
-      "name": "thorn-packages",
-      "stars": 0,
-      "topics": [],
-      "updated_at": "2026-12-16T04:57:31Z"
+      "description": "OpenTUI packages",
+      "homepage": "https://opentui.com/packages",
+      "html_url": "https://github.com/anomalyco/opentui-index",
+      "language": "MDX",
+      "name": "opentui-index",
+      "stars": 26,
+      "topics": [
+        "opentui"
+      ],
+      "updated_at": "2026-12-18T21:48:50Z"
     },
     {
       "archived": true,
-      "description": "Local browser driver for trusted agents: control your existing Chromium browser through a small extension and local relay",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/browser-control",
+      "description": "SST monorepo starter that uses Lerna and Yarn Workspaces.",
+      "homepage": "https://serverless-stack.com/chapters/using-lerna-and-yarn-workspaces-with-serverless.html",
+      "html_url": "https://github.com/anomalyco/lerna-yarn-starter",
+      "language": "JavaScript",
+      "name": "lerna-yarn-starter",
+      "stars": 26,
+      "topics": [
+        "lerna",
+        "monorepo",
+        "sst",
+        "yarn",
+        "yarn-workspaces"
+      ],
+      "updated_at": "2026-11-19T00:00:35Z"
+    },
+    {
+      "archived": true,
+      "description": "Repos from the SST Weekly streams",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/sst-weekly-repos",
       "language": "TypeScript",
-      "name": "browser-control",
-      "stars": 498,
+      "name": "sst-weekly-repos",
+      "stars": 24,
       "topics": [],
-      "updated_at": "2026-12-16T04:41:44Z"
+      "updated_at": "2026-11-12T05:29:12Z"
     },
     {
       "archived": false,
-      "description": "Clip: double-tap \u2303 to record your screen, trim, crop and paste. A Rune app for macOS.",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/clip",
+      "description": "Build Linux OCI images from Dockerfiles in Blood, without Docker, BuildKit or a daemon.",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/bpack",
+      "language": "Python",
+      "name": "bpack",
+      "stars": 22,
+      "topics": [],
+      "updated_at": "2026-12-19T05:29:28Z"
+    },
+    {
+      "archived": false,
+      "description": "Alpha shared Anomaly UI components and showcase built on Rune",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/anomaly-rune-ui",
       "language": "Rust",
-      "name": "clip",
-      "stars": 27,
+      "name": "anomaly-rune-ui",
+      "stars": 21,
       "topics": [],
-      "updated_at": "2026-12-15T14:41:39Z"
+      "updated_at": "2026-12-19T01:50:04Z"
     },
     {
       "archived": false,
-      "description": "Don't think for yourself",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/grim",
+      "description": "Define and pack/unpack C-style structs with memory layout control for FFI calls.",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/bun-ffi-structs",
       "language": "TypeScript",
-      "name": "grim",
-      "stars": 135,
+      "name": "bun-ffi-structs",
+      "stars": 21,
       "topics": [],
-      "updated_at": "2026-12-15T06:55:22Z"
+      "updated_at": "2026-12-13T03:27:54Z"
     },
     {
       "archived": false,
-      "description": "SHA-256 pinned upstream dependency mirror for anomalyco/baku builds",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/baku-upstream-mirror",
-      "language": null,
-      "name": "baku-upstream-mirror",
-      "stars": 0,
-      "topics": [],
-      "updated_at": "2026-12-15T01:24:11Z"
+      "description": "Spaced repetition flascards",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/furiten",
+      "language": "Rust",
+      "name": "furiten",
+      "stars": 20,
+      "topics": [
+        "anki",
+        "flashcards"
+      ],
+      "updated_at": "2026-12-19T15:05:36Z"
+    },
+    {
+      "archived": true,
+      "description": "A simple SST app to demo the new `sst start` command",
+      "homepage": "https://docs.serverless-stack.com",
+      "html_url": "https://github.com/anomalyco/sst-start-demo",
+      "language": "JavaScript",
+      "name": "sst-start-demo",
+      "stars": 20,
+      "topics": [
+        "cdk",
+        "serverless",
+        "sst"
+      ],
+      "updated_at": "2026-11-12T05:29:21Z"
     },
     {
       "archived": false,
-      "description": null,
-      "homepage": null,
+      "description": "",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/astro-sst",
+      "language": "TypeScript",
+      "name": "astro-sst",
+      "stars": 20,
+      "topics": [],
+      "updated_at": "2026-09-25T12:35:25Z"
+    },
+    {
+      "archived": false,
+      "description": "Lane copy-on-write worktree strategy for OpenCode V2",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/opencode-plugin-lane",
+      "language": "TypeScript",
+      "name": "opencode-plugin-lane",
+      "stars": 19,
+      "topics": [],
+      "updated_at": "2026-12-19T06:32:31Z"
+    },
+    {
+      "archived": false,
+      "description": "Let your agent make phone calls: Grok Voice + Twilio on Cloudflare, with mid-call questions, a CLI and an MCP server",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/phonecall",
+      "language": "TypeScript",
+      "name": "phonecall",
+      "stars": 19,
+      "topics": [],
+      "updated_at": "2026-12-17T18:57:29Z"
+    },
+    {
+      "archived": false,
+      "description": "",
+      "homepage": "",
       "html_url": "https://github.com/anomalyco/fiend",
       "language": "TypeScript",
       "name": "fiend",
@@ -11710,162 +11932,40 @@
     {
       "archived": false,
       "description": "Agent-native financial data hub with Plaid sync, non-destructive overlays, rules, SQL queries, and MCP",
-      "homepage": null,
+      "homepage": "",
       "html_url": "https://github.com/anomalyco/radiant",
       "language": "TypeScript",
       "name": "radiant",
-      "stars": 17,
+      "stars": 19,
       "topics": [],
-      "updated_at": "2026-12-14T14:49:22Z"
-    },
-    {
-      "archived": false,
-      "description": "Notifications for Wayland that look like they belong on a computer from this decade. Drawn with Rune.",
-      "homepage": "https://hokum.app",
-      "html_url": "https://github.com/anomalyco/hokum",
-      "language": "Rust",
-      "name": "hokum",
-      "stars": 268,
-      "topics": [],
-      "updated_at": "2026-12-14T02:04:24Z"
-    },
-    {
-      "archived": false,
-      "description": "Keyboard-first tuning panels for React, Solid, DOM and remote values",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/knobs",
-      "language": "TypeScript",
-      "name": "knobs",
-      "stars": 13,
-      "topics": [],
-      "updated_at": "2026-12-13T14:32:27Z"
-    },
-    {
-      "archived": false,
-      "description": "Graft \u2014 GitHub Desktop rebuilt 1:1 in Rust with Rune",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/graft",
-      "language": "Rust",
-      "name": "graft",
-      "stars": 15,
-      "topics": [],
-      "updated_at": "2026-12-13T13:35:05Z"
+      "updated_at": "2026-12-19T09:28:28Z"
     },
     {
       "archived": true,
-      "description": null,
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/opencode-sdk-go",
+      "description": "OpenCode Zed Extension (powered by OpenCode's ACP support)",
+      "homepage": "https://opencode.ai/",
+      "html_url": "https://github.com/anomalyco/opencode-zed-extension",
+      "language": null,
+      "name": "opencode-zed-extension",
+      "stars": 19,
+      "topics": [],
+      "updated_at": "2026-11-19T03:20:05Z"
+    },
+    {
+      "archived": true,
+      "description": "",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/pulumi-supabase",
       "language": "Go",
-      "name": "opencode-sdk-go",
-      "stars": 166,
+      "name": "pulumi-supabase",
+      "stars": 19,
       "topics": [],
-      "updated_at": "2026-12-13T09:21:32Z"
-    },
-    {
-      "archived": false,
-      "description": "Define and pack/unpack C-style structs with memory layout control for FFI calls.",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/bun-ffi-structs",
-      "language": "TypeScript",
-      "name": "bun-ffi-structs",
-      "stars": 21,
-      "topics": [],
-      "updated_at": "2026-12-13T03:27:54Z"
-    },
-    {
-      "archived": true,
-      "description": "Moved to https://github.com/sst/sst",
-      "homepage": "https://github.com/sst/sst",
-      "html_url": "https://github.com/anomalyco/ion",
-      "language": "TypeScript",
-      "name": "ion",
-      "stars": 1989,
-      "topics": [
-        "ion",
-        "sst"
-      ],
-      "updated_at": "2026-12-13T03:04:22Z"
-    },
-    {
-      "archived": false,
-      "description": "A tiny currency for your Slack",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/bank",
-      "language": "TypeScript",
-      "name": "bank",
-      "stars": 16,
-      "topics": [],
-      "updated_at": "2026-12-12T20:43:18Z"
-    },
-    {
-      "archived": false,
-      "description": "CEF built from source with the proprietary codecs (H.264, AAC)",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/cef-builds",
-      "language": "Shell",
-      "name": "cef-builds",
-      "stars": 0,
-      "topics": [],
-      "updated_at": "2026-12-11T03:13:49Z"
-    },
-    {
-      "archived": false,
-      "description": "OpenCode inference provider for the AI SDK",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/opencode-ai-sdk-provider",
-      "language": "TypeScript",
-      "name": "opencode-ai-sdk-provider",
-      "stars": 0,
-      "topics": [
-        "ai-sdk",
-        "ai-sdk-provider",
-        "opencode"
-      ],
-      "updated_at": "2026-12-09T14:16:12Z"
-    },
-    {
-      "archived": false,
-      "description": "OpenTUI packages",
-      "homepage": "https://opentui.com/packages",
-      "html_url": "https://github.com/anomalyco/opentui-index",
-      "language": "MDX",
-      "name": "opentui-index",
-      "stars": 25,
-      "topics": [
-        "opentui"
-      ],
-      "updated_at": "2026-12-09T13:02:28Z"
-    },
-    {
-      "archived": true,
-      "description": "SST v3 monorepo template",
-      "homepage": "https://sst.dev/docs/set-up-a-monorepo",
-      "html_url": "https://github.com/anomalyco/monorepo-template",
-      "language": "TypeScript",
-      "name": "monorepo-template",
-      "stars": 121,
-      "topics": [
-        "monorepo",
-        "sst"
-      ],
-      "updated_at": "2026-12-08T19:21:55Z"
-    },
-    {
-      "archived": true,
-      "description": null,
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/haunt-archive",
-      "language": "Zig",
-      "name": "haunt-archive",
-      "stars": 37,
-      "topics": [],
-      "updated_at": "2026-12-08T05:59:50Z"
+      "updated_at": "2026-11-12T05:29:02Z"
     },
     {
       "archived": false,
       "description": "File job applications into Git: Cloudflare Email Routing + Worker commits each email and its attachments to records/<role>/",
-      "homepage": null,
+      "homepage": "",
       "html_url": "https://github.com/anomalyco/jobmail",
       "language": "TypeScript",
       "name": "jobmail",
@@ -11875,14 +11975,280 @@
     },
     {
       "archived": false,
-      "description": null,
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/terminal-control",
+      "description": "Graft — GitHub Desktop rebuilt 1:1 in Rust with Rune",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/graft",
       "language": "Rust",
-      "name": "terminal-control",
-      "stars": 446,
+      "name": "graft",
+      "stars": 16,
       "topics": [],
-      "updated_at": "2026-12-04T20:25:01Z"
+      "updated_at": "2026-12-18T19:30:46Z"
+    },
+    {
+      "archived": false,
+      "description": "A tiny currency for your Slack",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/bank",
+      "language": "TypeScript",
+      "name": "bank",
+      "stars": 16,
+      "topics": [],
+      "updated_at": "2026-12-12T20:43:18Z"
+    },
+    {
+      "archived": false,
+      "description": "",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/homebrew-tap",
+      "language": "Ruby",
+      "name": "homebrew-tap",
+      "stars": 15,
+      "topics": [],
+      "updated_at": "2026-11-19T22:45:01Z"
+    },
+    {
+      "archived": false,
+      "description": "Connect Claude Code, Codex, Pi, DeepSeek Harness and Hermes Agent to an OpenCode Console workspace",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/opencode-console-cli",
+      "language": "TypeScript",
+      "name": "opencode-console-cli",
+      "stars": 14,
+      "topics": [],
+      "updated_at": "2026-12-18T21:48:25Z"
+    },
+    {
+      "archived": false,
+      "description": "Keyboard-first tuning panels for React, Solid, DOM and remote values",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/knobs",
+      "language": "TypeScript",
+      "name": "knobs",
+      "stars": 14,
+      "topics": [],
+      "updated_at": "2026-12-19T00:10:56Z"
+    },
+    {
+      "archived": true,
+      "description": "Source for the links app that we build in the SST tutorial.",
+      "homepage": "https://docs.sst.dev/learn",
+      "html_url": "https://github.com/anomalyco/tutorial-links-app",
+      "language": "TypeScript",
+      "name": "tutorial-links-app",
+      "stars": 14,
+      "topics": [
+        "sst",
+        "tutorial"
+      ],
+      "updated_at": "2026-11-28T17:02:53Z"
+    },
+    {
+      "archived": true,
+      "description": "Spotify Quarterly Report",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/sqr",
+      "language": "TypeScript",
+      "name": "sqr",
+      "stars": 14,
+      "topics": [],
+      "updated_at": "2026-11-12T05:29:08Z"
+    },
+    {
+      "archived": true,
+      "description": "A sample SST app deploying the notes app resources from the Serverless Stack guide.",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/serverless-stack-resources-sample",
+      "language": "JavaScript",
+      "name": "serverless-stack-resources-sample",
+      "stars": 14,
+      "topics": [],
+      "updated_at": "2026-11-12T05:29:08Z"
+    },
+    {
+      "archived": true,
+      "description": "",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/opencode-github-copilot",
+      "language": "TypeScript",
+      "name": "opencode-github-copilot",
+      "stars": 14,
+      "topics": [],
+      "updated_at": "2026-11-12T05:28:49Z"
+    },
+    {
+      "archived": false,
+      "description": "Bellhop: realtime support sites where people report issues and agents answer them (blhp.app)",
+      "homepage": "https://blhp.app",
+      "html_url": "https://github.com/anomalyco/bellhop",
+      "language": "TypeScript",
+      "name": "bellhop",
+      "stars": 11,
+      "topics": [],
+      "updated_at": "2026-12-17T13:41:15Z"
+    },
+    {
+      "archived": false,
+      "description": "BLACKOUT — a top-down multiplayer stealth/office shooter in the browser. WebGPU, TypeScript, Cloudflare Durable Objects.",
+      "homepage": "https://anoma.ly/labs/blackout",
+      "html_url": "https://github.com/anomalyco/blackout",
+      "language": "TypeScript",
+      "name": "blackout",
+      "stars": 11,
+      "topics": [],
+      "updated_at": "2026-12-19T03:59:57Z"
+    },
+    {
+      "archived": false,
+      "description": "",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/opencode-pty",
+      "language": "Rust",
+      "name": "opencode-pty",
+      "stars": 11,
+      "topics": [],
+      "updated_at": "2026-11-28T00:39:28Z"
+    },
+    {
+      "archived": true,
+      "description": "OpenCode plugin for text-to-speech using ElevenLabs v3 with expressive audio tags",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/opencode-voice",
+      "language": "TypeScript",
+      "name": "opencode-voice",
+      "stars": 11,
+      "topics": [],
+      "updated_at": "2026-11-20T09:00:09Z"
+    },
+    {
+      "archived": false,
+      "description": "Source for isserverlessready.com",
+      "homepage": "https://isserverlessready.com",
+      "html_url": "https://github.com/anomalyco/isserverlessready",
+      "language": "Astro",
+      "name": "isserverlessready",
+      "stars": 10,
+      "topics": [],
+      "updated_at": "2026-11-28T17:03:32Z"
+    },
+    {
+      "archived": false,
+      "description": "A library allowing providers built with the Terraform Plugin SDK to be bridged into Pulumi.",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/pulumi-railway",
+      "language": "Go",
+      "name": "pulumi-railway",
+      "stars": 10,
+      "topics": [],
+      "updated_at": "2026-11-28T06:02:38Z"
+    },
+    {
+      "archived": false,
+      "description": "An SST app powering the SST 1.0 Conf website.",
+      "homepage": "https://v1conf.sst.dev",
+      "html_url": "https://github.com/anomalyco/v1-conf",
+      "language": "HTML",
+      "name": "v1-conf",
+      "stars": 10,
+      "topics": [
+        "sst"
+      ],
+      "updated_at": "2026-10-21T14:11:03Z"
+    },
+    {
+      "archived": true,
+      "description": "Extensions for the Zed editor",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/zed-extensions",
+      "language": "JavaScript",
+      "name": "zed-extensions",
+      "stars": 8,
+      "topics": [],
+      "updated_at": "2026-11-12T05:29:17Z"
+    },
+    {
+      "archived": false,
+      "description": "An SST app that stores the telemetry data collected by the SST CLI.",
+      "homepage": "https://docs.sst.dev/anonymous-telemetry",
+      "html_url": "https://github.com/anomalyco/telemetry",
+      "language": "TypeScript",
+      "name": "telemetry",
+      "stars": 8,
+      "topics": [
+        "sst",
+        "telemetry"
+      ],
+      "updated_at": "2026-10-21T18:10:05Z"
+    },
+    {
+      "archived": true,
+      "description": "",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/agents-benchmark",
+      "language": "TypeScript",
+      "name": "agents-benchmark",
+      "stars": 7,
+      "topics": [],
+      "updated_at": "2026-11-12T05:28:17Z"
+    },
+    {
+      "archived": false,
+      "description": "It's free Next.js Jim!",
+      "homepage": "https://freenextjsforjim.biz",
+      "html_url": "https://github.com/anomalyco/freenextjsforjim.biz",
+      "language": "TypeScript",
+      "name": "freenextjsforjim.biz",
+      "stars": 7,
+      "topics": [
+        "free",
+        "is",
+        "it",
+        "nextjs"
+      ],
+      "updated_at": "2026-10-21T13:53:04Z"
+    },
+    {
+      "archived": true,
+      "description": "A Slack bot built with SST to help the SST team answer questions in Slack.",
+      "homepage": "https://serverless-stack.slack.com",
+      "html_url": "https://github.com/anomalyco/slack-support",
+      "language": "JavaScript",
+      "name": "slack-support",
+      "stars": 6,
+      "topics": [],
+      "updated_at": "2026-11-12T05:29:07Z"
+    },
+    {
+      "archived": true,
+      "description": "",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/pulumi-namecheap",
+      "language": "TypeScript",
+      "name": "pulumi-namecheap",
+      "stars": 6,
+      "topics": [],
+      "updated_at": "2026-11-12T05:28:55Z"
+    },
+    {
+      "archived": true,
+      "description": "SST logo and brand guidelines",
+      "homepage": "https://sst.dev",
+      "html_url": "https://github.com/anomalyco/identity",
+      "language": null,
+      "name": "identity",
+      "stars": 6,
+      "topics": [],
+      "updated_at": "2026-11-12T05:28:26Z"
+    },
+    {
+      "archived": false,
+      "description": "Native build isolation for Linux and macOS, written in Blood.",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/casket",
+      "language": "Python",
+      "name": "casket",
+      "stars": 5,
+      "topics": [],
+      "updated_at": "2026-12-18T21:48:41Z"
     },
     {
       "archived": false,
@@ -11908,105 +12274,69 @@
     },
     {
       "archived": false,
-      "description": "BLACKOUT \u2014 a top-down multiplayer stealth/office shooter in the browser. WebGPU, TypeScript, Cloudflare Durable Objects.",
-      "homepage": "https://anoma.ly/labs/blackout",
-      "html_url": "https://github.com/anomalyco/blackout",
-      "language": "TypeScript",
-      "name": "blackout",
-      "stars": 9,
-      "topics": [],
-      "updated_at": "2026-12-02T15:49:28Z"
-    },
-    {
-      "archived": true,
-      "description": null,
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/opencode-bench",
-      "language": "TypeScript",
-      "name": "opencode-bench",
-      "stars": 91,
-      "topics": [],
-      "updated_at": "2026-11-30T17:58:20Z"
-    },
-    {
-      "archived": false,
-      "description": "Sample AI movies app built with \u274d Ion",
-      "homepage": "https://movies.sst.dev",
-      "html_url": "https://github.com/anomalyco/demo-ai-app",
-      "language": "TypeScript",
-      "name": "demo-ai-app",
-      "stars": 735,
-      "topics": [
-        "ai",
-        "ion",
-        "sst"
-      ],
-      "updated_at": "2026-11-30T14:57:35Z"
-    },
-    {
-      "archived": true,
-      "description": null,
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/ideal-stack-preview",
-      "language": "TypeScript",
-      "name": "ideal-stack-preview",
-      "stars": 40,
-      "topics": [],
-      "updated_at": "2026-11-28T17:08:53Z"
-    },
-    {
-      "archived": false,
-      "description": "Source for isserverlessready.com",
-      "homepage": "https://isserverlessready.com",
-      "html_url": "https://github.com/anomalyco/isserverlessready",
-      "language": "Astro",
-      "name": "isserverlessready",
-      "stars": 10,
-      "topics": [],
-      "updated_at": "2026-11-28T17:03:32Z"
-    },
-    {
-      "archived": true,
-      "description": "Source for the links app that we build in the SST tutorial.",
-      "homepage": "https://docs.sst.dev/learn",
-      "html_url": "https://github.com/anomalyco/tutorial-links-app",
-      "language": "TypeScript",
-      "name": "tutorial-links-app",
-      "stars": 14,
-      "topics": [
-        "sst",
-        "tutorial"
-      ],
-      "updated_at": "2026-11-28T17:02:53Z"
-    },
-    {
-      "archived": false,
-      "description": "Connect to databases in private VPCs securely the easy way - no VPN required",
+      "description": "",
       "homepage": "",
-      "html_url": "https://github.com/anomalyco/torpedo",
-      "language": "Go",
-      "name": "torpedo",
-      "stars": 116,
+      "html_url": "https://github.com/anomalyco/bun-yoga",
+      "language": "TypeScript",
+      "name": "bun-yoga",
+      "stars": 4,
       "topics": [],
-      "updated_at": "2026-11-28T16:59:56Z"
+      "updated_at": "2026-11-28T06:02:38Z"
+    },
+    {
+      "archived": true,
+      "description": "Boilerplate showing how to create a native Pulumi provider",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/pulumi-sst",
+      "language": "Go",
+      "name": "pulumi-sst",
+      "stars": 4,
+      "topics": [],
+      "updated_at": "2026-11-12T05:28:58Z"
     },
     {
       "archived": false,
-      "description": "An SST app that dynamically generates social cards.",
-      "homepage": "https://guide.sst.dev/archives/dynamically-generate-social-share-images-with-serverless.html",
-      "html_url": "https://github.com/anomalyco/social-cards",
-      "language": "HTML",
-      "name": "social-cards",
-      "stars": 41,
-      "topics": [
-        "aws",
-        "cdk",
-        "nodejs",
-        "puppeteer",
-        "serverless",
-        "sst"
-      ],
-      "updated_at": "2026-11-28T09:39:14Z"
+      "description": "Clojure(Script) grammar for tree-sitter",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/tree-sitter-clojure",
+      "language": "C",
+      "name": "tree-sitter-clojure",
+      "stars": 3,
+      "topics": [],
+      "updated_at": "2026-11-28T06:02:38Z"
+    },
+    {
+      "archived": true,
+      "description": "",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/pulumi-planetscale",
+      "language": "Go",
+      "name": "pulumi-planetscale",
+      "stars": 3,
+      "topics": [],
+      "updated_at": "2026-11-12T05:28:57Z"
+    },
+    {
+      "archived": true,
+      "description": "",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/extension",
+      "language": "Go",
+      "name": "extension",
+      "stars": 3,
+      "topics": [],
+      "updated_at": "2026-11-12T05:28:21Z"
+    },
+    {
+      "archived": false,
+      "description": "Vue.js grammar for tree-sitter",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/tree-sitter-vue",
+      "language": "Tree-sitter Query",
+      "name": "tree-sitter-vue",
+      "stars": 3,
+      "topics": [],
+      "updated_at": "2026-11-11T22:20:54Z"
     },
     {
       "archived": false,
@@ -12021,338 +12351,6 @@
     },
     {
       "archived": false,
-      "description": "Clojure(Script) grammar for tree-sitter",
-      "homepage": "",
-      "html_url": "https://github.com/anomalyco/tree-sitter-clojure",
-      "language": "C",
-      "name": "tree-sitter-clojure",
-      "stars": 3,
-      "topics": [],
-      "updated_at": "2026-11-28T06:02:38Z"
-    },
-    {
-      "archived": false,
-      "description": null,
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/bun-yoga",
-      "language": "TypeScript",
-      "name": "bun-yoga",
-      "stars": 4,
-      "topics": [],
-      "updated_at": "2026-11-28T06:02:38Z"
-    },
-    {
-      "archived": false,
-      "description": "A library allowing providers built with the Terraform Plugin SDK to be bridged into Pulumi.",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/pulumi-railway",
-      "language": "Go",
-      "name": "pulumi-railway",
-      "stars": 10,
-      "topics": [],
-      "updated_at": "2026-11-28T06:02:38Z"
-    },
-    {
-      "archived": false,
-      "description": null,
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/kysely-data-api",
-      "language": "TypeScript",
-      "name": "kysely-data-api",
-      "stars": 92,
-      "topics": [],
-      "updated_at": "2026-11-28T06:02:38Z"
-    },
-    {
-      "archived": false,
-      "description": null,
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/opencode-pty",
-      "language": "Rust",
-      "name": "opencode-pty",
-      "stars": 11,
-      "topics": [],
-      "updated_at": "2026-11-28T00:39:28Z"
-    },
-    {
-      "archived": true,
-      "description": "OpenCode plugin for text-to-speech using ElevenLabs v3 with expressive audio tags",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/opencode-voice",
-      "language": "TypeScript",
-      "name": "opencode-voice",
-      "stars": 11,
-      "topics": [],
-      "updated_at": "2026-11-20T09:00:09Z"
-    },
-    {
-      "archived": false,
-      "description": null,
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/homebrew-tap",
-      "language": "Ruby",
-      "name": "homebrew-tap",
-      "stars": 15,
-      "topics": [],
-      "updated_at": "2026-11-19T22:45:01Z"
-    },
-    {
-      "archived": true,
-      "description": "OpenCode Zed Extension (powered by OpenCode's ACP support)",
-      "homepage": "https://opencode.ai/",
-      "html_url": "https://github.com/anomalyco/opencode-zed-extension",
-      "language": null,
-      "name": "opencode-zed-extension",
-      "stars": 19,
-      "topics": [],
-      "updated_at": "2026-11-19T03:20:05Z"
-    },
-    {
-      "archived": true,
-      "description": "SST monorepo starter that uses Lerna and Yarn Workspaces.",
-      "homepage": "https://serverless-stack.com/chapters/using-lerna-and-yarn-workspaces-with-serverless.html",
-      "html_url": "https://github.com/anomalyco/lerna-yarn-starter",
-      "language": "JavaScript",
-      "name": "lerna-yarn-starter",
-      "stars": 26,
-      "topics": [
-        "lerna",
-        "monorepo",
-        "sst",
-        "yarn",
-        "yarn-workspaces"
-      ],
-      "updated_at": "2026-11-19T00:00:35Z"
-    },
-    {
-      "archived": true,
-      "description": "A simple SST app to demo the new `sst start` command",
-      "homepage": "https://docs.serverless-stack.com",
-      "html_url": "https://github.com/anomalyco/sst-start-demo",
-      "language": "JavaScript",
-      "name": "sst-start-demo",
-      "stars": 20,
-      "topics": [
-        "cdk",
-        "serverless",
-        "sst"
-      ],
-      "updated_at": "2026-11-12T05:29:21Z"
-    },
-    {
-      "archived": true,
-      "description": "Extensions for the Zed editor",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/zed-extensions",
-      "language": "JavaScript",
-      "name": "zed-extensions",
-      "stars": 8,
-      "topics": [],
-      "updated_at": "2026-11-12T05:29:17Z"
-    },
-    {
-      "archived": true,
-      "description": "Repos from the SST Weekly streams",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/sst-weekly-repos",
-      "language": "TypeScript",
-      "name": "sst-weekly-repos",
-      "stars": 24,
-      "topics": [],
-      "updated_at": "2026-11-12T05:29:12Z"
-    },
-    {
-      "archived": true,
-      "description": "Spotify Quarterly Report",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/sqr",
-      "language": "TypeScript",
-      "name": "sqr",
-      "stars": 14,
-      "topics": [],
-      "updated_at": "2026-11-12T05:29:08Z"
-    },
-    {
-      "archived": true,
-      "description": "A sample SST app deploying the notes app resources from the Serverless Stack guide.",
-      "homepage": "",
-      "html_url": "https://github.com/anomalyco/serverless-stack-resources-sample",
-      "language": "JavaScript",
-      "name": "serverless-stack-resources-sample",
-      "stars": 14,
-      "topics": [],
-      "updated_at": "2026-11-12T05:29:08Z"
-    },
-    {
-      "archived": true,
-      "description": "A Slack bot built with SST to help the SST team answer questions in Slack.",
-      "homepage": "https://serverless-stack.slack.com",
-      "html_url": "https://github.com/anomalyco/slack-support",
-      "language": "JavaScript",
-      "name": "slack-support",
-      "stars": 6,
-      "topics": [],
-      "updated_at": "2026-11-12T05:29:07Z"
-    },
-    {
-      "archived": true,
-      "description": null,
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/pulumi-supabase",
-      "language": "Go",
-      "name": "pulumi-supabase",
-      "stars": 19,
-      "topics": [],
-      "updated_at": "2026-11-12T05:29:02Z"
-    },
-    {
-      "archived": true,
-      "description": null,
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/scoop-bucket",
-      "language": null,
-      "name": "scoop-bucket",
-      "stars": 1,
-      "topics": [],
-      "updated_at": "2026-11-12T05:29:01Z"
-    },
-    {
-      "archived": true,
-      "description": "Boilerplate showing how to create a native Pulumi provider",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/pulumi-sst",
-      "language": "Go",
-      "name": "pulumi-sst",
-      "stars": 4,
-      "topics": [],
-      "updated_at": "2026-11-12T05:28:58Z"
-    },
-    {
-      "archived": true,
-      "description": null,
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/pulumi-planetscale",
-      "language": "Go",
-      "name": "pulumi-planetscale",
-      "stars": 3,
-      "topics": [],
-      "updated_at": "2026-11-12T05:28:57Z"
-    },
-    {
-      "archived": true,
-      "description": null,
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/pulumi-namecheap",
-      "language": "TypeScript",
-      "name": "pulumi-namecheap",
-      "stars": 6,
-      "topics": [],
-      "updated_at": "2026-11-12T05:28:55Z"
-    },
-    {
-      "archived": true,
-      "description": null,
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/opencode-github-copilot",
-      "language": "TypeScript",
-      "name": "opencode-github-copilot",
-      "stars": 14,
-      "topics": [],
-      "updated_at": "2026-11-12T05:28:49Z"
-    },
-    {
-      "archived": true,
-      "description": "Theme-aware rainbow post-processing for the OpenCode TUI.",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/oc-plugin-rainbow",
-      "language": "TypeScript",
-      "name": "oc-plugin-rainbow",
-      "stars": 90,
-      "topics": [],
-      "updated_at": "2026-11-12T05:28:41Z"
-    },
-    {
-      "archived": true,
-      "description": "SST logo and brand guidelines",
-      "homepage": "https://sst.dev",
-      "html_url": "https://github.com/anomalyco/identity",
-      "language": null,
-      "name": "identity",
-      "stars": 6,
-      "topics": [],
-      "updated_at": "2026-11-12T05:28:26Z"
-    },
-    {
-      "archived": true,
-      "description": "Record and replay Effect HTTP and WebSocket traffic with deterministic cassettes",
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/effect-http-recorder",
-      "language": "TypeScript",
-      "name": "effect-http-recorder",
-      "stars": 72,
-      "topics": [],
-      "updated_at": "2026-11-12T05:28:21Z"
-    },
-    {
-      "archived": true,
-      "description": null,
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/extension",
-      "language": "Go",
-      "name": "extension",
-      "stars": 3,
-      "topics": [],
-      "updated_at": "2026-11-12T05:28:21Z"
-    },
-    {
-      "archived": true,
-      "description": null,
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/agents-benchmark",
-      "language": "TypeScript",
-      "name": "agents-benchmark",
-      "stars": 7,
-      "topics": [],
-      "updated_at": "2026-11-12T05:28:17Z"
-    },
-    {
-      "archived": false,
-      "description": "Vue.js grammar for tree-sitter",
-      "homepage": "",
-      "html_url": "https://github.com/anomalyco/tree-sitter-vue",
-      "language": "Tree-sitter Query",
-      "name": "tree-sitter-vue",
-      "stars": 3,
-      "topics": [],
-      "updated_at": "2026-11-11T22:20:54Z"
-    },
-    {
-      "archived": true,
-      "description": null,
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/provider",
-      "language": "TypeScript",
-      "name": "provider",
-      "stars": 32,
-      "topics": [],
-      "updated_at": "2026-11-10T00:56:57Z"
-    },
-    {
-      "archived": false,
-      "description": "An SST app that stores the telemetry data collected by the SST CLI.",
-      "homepage": "https://docs.sst.dev/anonymous-telemetry",
-      "html_url": "https://github.com/anomalyco/telemetry",
-      "language": "TypeScript",
-      "name": "telemetry",
-      "stars": 8,
-      "topics": [
-        "sst",
-        "telemetry"
-      ],
-      "updated_at": "2026-10-21T18:10:05Z"
-    },
-    {
-      "archived": false,
       "description": "Framework for evaluating and improving agents ",
       "homepage": "https://harborframework.com/",
       "html_url": "https://github.com/anomalyco/harbor",
@@ -12363,61 +12361,63 @@
       "updated_at": "2026-10-21T18:07:09Z"
     },
     {
-      "archived": false,
-      "description": "Source for the demo notes app in the SST Guide",
-      "homepage": "https://demo.sst.dev",
-      "html_url": "https://github.com/anomalyco/demo-notes-app",
-      "language": "TypeScript",
-      "name": "demo-notes-app",
-      "stars": 196,
-      "topics": [
-        "aws",
-        "lambda",
-        "react",
-        "serverless",
-        "sst"
-      ],
-      "updated_at": "2026-10-21T14:12:48Z"
-    },
-    {
-      "archived": false,
-      "description": "An SST app powering the SST 1.0 Conf website.",
-      "homepage": "https://v1conf.sst.dev",
-      "html_url": "https://github.com/anomalyco/v1-conf",
-      "language": "HTML",
-      "name": "v1-conf",
-      "stars": 10,
-      "topics": [
-        "sst"
-      ],
-      "updated_at": "2026-10-21T14:11:03Z"
-    },
-    {
-      "archived": false,
-      "description": "It's free Next.js Jim!",
-      "homepage": "https://freenextjsforjim.biz",
-      "html_url": "https://github.com/anomalyco/freenextjsforjim.biz",
-      "language": "TypeScript",
-      "name": "freenextjsforjim.biz",
-      "stars": 7,
-      "topics": [
-        "free",
-        "is",
-        "it",
-        "nextjs"
-      ],
-      "updated_at": "2026-10-21T13:53:04Z"
-    },
-    {
-      "archived": false,
-      "description": null,
-      "homepage": null,
-      "html_url": "https://github.com/anomalyco/astro-sst",
-      "language": "TypeScript",
-      "name": "astro-sst",
-      "stars": 20,
+      "archived": true,
+      "description": "",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/scoop-bucket",
+      "language": null,
+      "name": "scoop-bucket",
+      "stars": 1,
       "topics": [],
-      "updated_at": "2026-09-25T12:35:25Z"
+      "updated_at": "2026-11-12T05:29:01Z"
+    },
+    {
+      "archived": false,
+      "description": "the default package registry for thorn",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/thorn-packages",
+      "language": "JavaScript",
+      "name": "thorn-packages",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-12-16T04:57:31Z"
+    },
+    {
+      "archived": false,
+      "description": "SHA-256 pinned upstream dependency mirror for anomalyco/baku builds",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/baku-upstream-mirror",
+      "language": null,
+      "name": "baku-upstream-mirror",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-12-15T01:24:11Z"
+    },
+    {
+      "archived": false,
+      "description": "CEF built from source with the proprietary codecs (H.264, AAC)",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/cef-builds",
+      "language": "Shell",
+      "name": "cef-builds",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-12-11T03:13:49Z"
+    },
+    {
+      "archived": false,
+      "description": "OpenCode inference provider for the AI SDK",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/opencode-ai-sdk-provider",
+      "language": "TypeScript",
+      "name": "opencode-ai-sdk-provider",
+      "stars": 0,
+      "topics": [
+        "ai-sdk",
+        "ai-sdk-provider",
+        "opencode"
+      ],
+      "updated_at": "2026-12-09T14:16:12Z"
     }
   ]
 }

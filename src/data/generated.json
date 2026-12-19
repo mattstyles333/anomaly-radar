@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T09:17:01.964Z",
-  "asOfDate": "2026-12-18",
+  "generatedAt": "2026-12-19T16:18:18.450Z",
+  "asOfDate": "2026-12-19",
   "stats": {
     "totalOrgRepos": 110,
     "indexedProducts": 57,
-    "totalStars": 340795,
+    "totalStars": 343377,
     "buildersCount": 19,
     "dispatchesCount": 170,
     "localAssetsCount": 143,
@@ -19,12 +19,12 @@
       "category": "Flagship",
       "status": "flagship",
       "featured": true,
-      "stars": 234114,
-      "forks": 32178,
+      "stars": 234442,
+      "forks": 32235,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": "v2.6.4",
-      "pushedAt": "2026-12-18T14:23:02Z",
+      "pushedAt": "2026-12-19T15:51:27Z",
       "createdAt": "2025-04-30T20:08:00Z",
       "homepage": "https://opencode.ai",
       "githubUrl": "https://github.com/anomalyco/opencode",
@@ -82,7 +82,7 @@
       "category": "Core Stack",
       "status": "flagship",
       "featured": true,
-      "stars": 14149,
+      "stars": 14170,
       "forks": 853,
       "language": "TypeScript",
       "license": "MIT",
@@ -146,12 +146,12 @@
       "category": "Core Stack",
       "status": "flagship",
       "featured": true,
-      "stars": 11815,
-      "forks": 539,
+      "stars": 12594,
+      "forks": 570,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": null,
-      "pushedAt": "2026-12-18T14:19:55Z",
+      "pushedAt": "2026-12-19T16:18:11Z",
       "createdAt": "2026-10-22T05:51:40Z",
       "homepage": null,
       "githubUrl": "https://github.com/anomalyco/rune",
@@ -203,12 +203,12 @@
       "category": "Native Apps",
       "status": "flagship",
       "featured": true,
-      "stars": 11046,
-      "forks": 846,
+      "stars": 11168,
+      "forks": 864,
       "language": "Rust",
       "license": "MIT",
-      "latestRelease": "v3.9.0",
-      "pushedAt": "2026-12-18T14:04:37Z",
+      "latestRelease": "v3.9.1",
+      "pushedAt": "2026-12-19T16:14:47Z",
       "createdAt": "2026-07-17T23:48:56Z",
       "homepage": "https://anoma.ly/hex",
       "githubUrl": "https://github.com/anomalyco/hex",
@@ -276,7 +276,7 @@
       "category": "Systems & Blood",
       "status": "new",
       "featured": true,
-      "stars": 2439,
+      "stars": 2540,
       "forks": 33,
       "language": "Rust",
       "license": "MIT",
@@ -324,12 +324,12 @@
       "category": "Agent Tools",
       "status": "new",
       "featured": true,
-      "stars": 2014,
-      "forks": 63,
+      "stars": 2118,
+      "forks": 65,
       "language": "TypeScript",
       "license": "MIT",
       "latestRelease": "v0.4.0",
-      "pushedAt": "2026-12-18T14:12:00Z",
+      "pushedAt": "2026-12-19T14:50:05Z",
       "createdAt": "2026-12-10T17:27:35Z",
       "homepage": null,
       "githubUrl": "https://github.com/anomalyco/tear",
@@ -373,52 +373,6 @@
       "stackLayer": "verification"
     },
     {
-      "slug": "openmono",
-      "name": "OpenMono",
-      "tagline": "Anomaly's open-source monospace typeface for code & terminals — 90 styles, code ligatures, SIL OFL 1.1.",
-      "description": "OpenMono, a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1.",
-      "category": "Creative & Media",
-      "status": "new",
-      "featured": true,
-      "stars": 1162,
-      "forks": 25,
-      "language": "TypeScript",
-      "license": "OFL-1.1",
-      "latestRelease": "v1.002",
-      "pushedAt": "2026-12-12T00:31:43Z",
-      "createdAt": "2026-11-17T19:44:53Z",
-      "homepage": "https://openmono.com",
-      "githubUrl": "https://github.com/anomalyco/openmono",
-      "xUrl": "https://x.com/anomalyco/status/2127905395503251521",
-      "builders": [
-        {
-          "handle": "iamdavidhill",
-          "name": "David Hill",
-          "commits": 16
-        },
-        {
-          "handle": "thdxr",
-          "name": "Dax Raad",
-          "commits": 2
-        }
-      ],
-      "wordmark": null,
-      "logo": "/assets/logos/openmono.png",
-      "heroImage": "/assets/products/openmono-cover.png",
-      "gallery": [
-        "/assets/products/openmono-cover.png",
-        "/assets/products/openmono.png"
-      ],
-      "video": "/assets/videos/openmono-launch.mp4",
-      "highlights": [
-        "Designed by David Hill (@iamdavidhill, Head of Design at Anomaly)",
-        "90 styles across weights, widths, italics & ligatures — 100% free & open source",
-        "Launched Dec 1, 2026 with promo film voiced by Kit Langton"
-      ],
-      "topics": [],
-      "stackLayer": "ui"
-    },
-    {
       "slug": "baku",
       "name": "Baku",
       "tagline": "Warm, headless Blender for AI agents with snapshots, rollback, native GPU fluid sim & Psychoscript API.",
@@ -426,12 +380,12 @@
       "category": "Creative & Media",
       "status": "new",
       "featured": true,
-      "stars": 1098,
-      "forks": 60,
+      "stars": 1188,
+      "forks": 65,
       "language": "Rust",
       "license": "NOASSERTION",
       "latestRelease": "v0.7.5",
-      "pushedAt": "2026-12-18T06:04:06Z",
+      "pushedAt": "2026-12-19T14:31:31Z",
       "createdAt": "2026-12-08T14:52:28Z",
       "homepage": "https://anoma.ly/baku",
       "githubUrl": "https://github.com/anomalyco/baku",
@@ -476,6 +430,52 @@
       "stackLayer": "apps"
     },
     {
+      "slug": "openmono",
+      "name": "OpenMono",
+      "tagline": "Anomaly's open-source monospace typeface for code & terminals — 90 styles, code ligatures, SIL OFL 1.1.",
+      "description": "OpenMono, a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1.",
+      "category": "Creative & Media",
+      "status": "new",
+      "featured": true,
+      "stars": 1175,
+      "forks": 25,
+      "language": "TypeScript",
+      "license": "OFL-1.1",
+      "latestRelease": "v1.002",
+      "pushedAt": "2026-12-12T00:31:43Z",
+      "createdAt": "2026-11-17T19:44:53Z",
+      "homepage": "https://openmono.com",
+      "githubUrl": "https://github.com/anomalyco/openmono",
+      "xUrl": "https://x.com/anomalyco/status/2127905395503251521",
+      "builders": [
+        {
+          "handle": "iamdavidhill",
+          "name": "David Hill",
+          "commits": 16
+        },
+        {
+          "handle": "thdxr",
+          "name": "Dax Raad",
+          "commits": 2
+        }
+      ],
+      "wordmark": null,
+      "logo": "/assets/logos/openmono.png",
+      "heroImage": "/assets/products/openmono-cover.png",
+      "gallery": [
+        "/assets/products/openmono-cover.png",
+        "/assets/products/openmono.png"
+      ],
+      "video": "/assets/videos/openmono-launch.mp4",
+      "highlights": [
+        "Designed by David Hill (@iamdavidhill, Head of Design at Anomaly)",
+        "90 styles across weights, widths, italics & ligatures — 100% free & open source",
+        "Launched Dec 1, 2026 with promo film voiced by Kit Langton"
+      ],
+      "topics": [],
+      "stackLayer": "ui"
+    },
+    {
       "slug": "psychoscript",
       "name": "Psychoscript",
       "tagline": "Confined, pausable/resumable JavaScript bytecode runtime for agents calling schema-described tools.",
@@ -483,12 +483,12 @@
       "category": "Core Stack",
       "status": "new",
       "featured": true,
-      "stars": 804,
-      "forks": 23,
+      "stars": 822,
+      "forks": 25,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": "v0.20.0",
-      "pushedAt": "2026-12-18T08:33:15Z",
+      "pushedAt": "2026-12-18T15:34:25Z",
       "createdAt": "2026-11-13T23:03:51Z",
       "homepage": "https://psychoscript.com",
       "githubUrl": "https://github.com/anomalyco/psychoscript",
@@ -539,12 +539,12 @@
       "category": "Native Apps",
       "status": "new",
       "featured": true,
-      "stars": 36,
-      "forks": 1,
+      "stars": 666,
+      "forks": 34,
       "language": "Rust",
       "license": null,
-      "latestRelease": "ios-beta-c5c7ec94f3b7",
-      "pushedAt": "2026-12-18T14:11:25Z",
+      "latestRelease": "v1.1.2",
+      "pushedAt": "2026-12-19T15:37:37Z",
       "createdAt": "2026-12-02T21:57:58Z",
       "homepage": "https://anoma.ly/darkline",
       "githubUrl": "https://github.com/anomalyco/darkline",
@@ -584,7 +584,7 @@
       "category": "Labs & Arcade",
       "status": "experimental",
       "featured": true,
-      "stars": 9,
+      "stars": 11,
       "forks": 5,
       "language": "TypeScript",
       "license": null,
@@ -758,7 +758,7 @@
       "category": "Dev & Infra",
       "status": "flagship",
       "featured": false,
-      "stars": 26498,
+      "stars": 26500,
       "forks": 2145,
       "language": "TypeScript",
       "license": "MIT",
@@ -812,12 +812,12 @@
       "category": "Core Stack",
       "status": "flagship",
       "featured": false,
-      "stars": 7977,
-      "forks": 2403,
+      "stars": 7994,
+      "forks": 2418,
       "language": "TypeScript",
       "license": "MIT",
       "latestRelease": null,
-      "pushedAt": "2026-12-18T14:17:17Z",
+      "pushedAt": "2026-12-19T16:07:03Z",
       "createdAt": "2025-06-04T20:51:31Z",
       "homepage": "https://models.dev",
       "githubUrl": "https://github.com/anomalyco/models.dev",
@@ -866,8 +866,8 @@
       "category": "Dev & Infra",
       "status": "active",
       "featured": false,
-      "stars": 7475,
-      "forks": 323,
+      "stars": 7477,
+      "forks": 324,
       "language": "TypeScript",
       "license": "MIT",
       "latestRelease": "@openauthjs/openauth@0.4.3",
@@ -920,12 +920,12 @@
       "category": "Agent Tools",
       "status": "active",
       "featured": false,
-      "stars": 1520,
-      "forks": 117,
+      "stars": 1537,
+      "forks": 119,
       "language": "TypeScript",
       "license": "MIT",
       "latestRelease": "v0.5.1",
-      "pushedAt": "2026-12-18T11:49:28Z",
+      "pushedAt": "2026-12-18T23:29:58Z",
       "createdAt": "2026-10-27T14:33:24Z",
       "homepage": null,
       "githubUrl": "https://github.com/anomalyco/browse",
@@ -975,7 +975,7 @@
       "category": "Systems & Blood",
       "status": "active",
       "featured": false,
-      "stars": 1408,
+      "stars": 1409,
       "forks": 48,
       "language": "Rust",
       "license": null,
@@ -1026,8 +1026,8 @@
       "category": "Systems & Blood",
       "status": "active",
       "featured": false,
-      "stars": 979,
-      "forks": 38,
+      "stars": 991,
+      "forks": 39,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": null,
@@ -1079,12 +1079,12 @@
       "category": "Native Apps",
       "status": "active",
       "featured": false,
-      "stars": 825,
-      "forks": 51,
+      "stars": 982,
+      "forks": 52,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": "v0.3.8",
-      "pushedAt": "2026-12-17T17:22:18Z",
+      "pushedAt": "2026-12-19T12:30:31Z",
       "createdAt": "2026-08-05T01:18:51Z",
       "homepage": "https://anoma.ly/spaceman",
       "githubUrl": "https://github.com/anomalyco/spaceman",
@@ -1138,7 +1138,7 @@
       "category": "Dev & Infra",
       "status": "active",
       "featured": false,
-      "stars": 681,
+      "stars": 689,
       "forks": 54,
       "language": "Rust",
       "license": "MIT",
@@ -1191,7 +1191,7 @@
       "category": "Agent Tools",
       "status": "active",
       "featured": false,
-      "stars": 446,
+      "stars": 447,
       "forks": 27,
       "language": "Rust",
       "license": "MIT",
@@ -1290,12 +1290,12 @@
       "category": "Creative & Media",
       "status": "new",
       "featured": false,
-      "stars": 282,
+      "stars": 296,
       "forks": 13,
       "language": "Rust",
       "license": "Apache-2.0",
       "latestRelease": "v0.0.10",
-      "pushedAt": "2026-12-16T20:09:21Z",
+      "pushedAt": "2026-12-19T12:45:46Z",
       "createdAt": "2026-10-13T21:01:59Z",
       "homepage": "https://isocast.com",
       "githubUrl": "https://github.com/anomalyco/isocast",
@@ -1344,6 +1344,64 @@
       "stackLayer": "apps"
     },
     {
+      "slug": "nightmail",
+      "name": "Nightmail",
+      "tagline": "Email, finally fixed — multi-domain SMTP/IMAP platform with forwarded replies & BYO AWS.",
+      "description": "Nightmail: email, finally fixed.",
+      "category": "Native Apps",
+      "status": "active",
+      "featured": false,
+      "stars": 272,
+      "forks": 28,
+      "language": "TypeScript",
+      "license": "MIT",
+      "latestRelease": "v0.6.1",
+      "pushedAt": "2026-12-19T15:48:38Z",
+      "createdAt": "2026-11-09T22:09:40Z",
+      "homepage": "https://nightmail.dev",
+      "githubUrl": "https://github.com/anomalyco/nightmail",
+      "xUrl": null,
+      "builders": [
+        {
+          "handle": "ryanvogel",
+          "name": "Ryan Vogel",
+          "commits": 4766
+        },
+        {
+          "handle": "thdxr",
+          "name": "Dax Raad",
+          "commits": 78
+        },
+        {
+          "handle": "kitlangton",
+          "name": "Kit Langton",
+          "commits": 54
+        },
+        {
+          "handle": "mattstyles333",
+          "name": "mattstyles333",
+          "commits": 3
+        }
+      ],
+      "wordmark": "/assets/wordmarks/nightmail.svg",
+      "logo": "/assets/logos/nightmail.svg",
+      "heroImage": "/assets/products/nightmail-dashboard.png",
+      "gallery": [
+        "/assets/products/nightmail-dashboard.png",
+        "/assets/products/nightmail-scene.webp",
+        "/assets/products/nightmail.png"
+      ],
+      "video": null,
+      "highlights": [
+        "4,766+ commits by Ryan Vogel (@ryanvogel) with Dax & Kit",
+        "Pairs with Crypt (local-first client) and Hark (Apple Critical Alerts paging)"
+      ],
+      "topics": [
+        "email"
+      ],
+      "stackLayer": "apps"
+    },
+    {
       "slug": "hokum",
       "name": "Hokum",
       "tagline": "Notifications for Linux Wayland that look like they belong in this decade — drawn natively with Rune.",
@@ -1351,7 +1409,7 @@
       "category": "Native Apps",
       "status": "new",
       "featured": false,
-      "stars": 268,
+      "stars": 269,
       "forks": 13,
       "language": "Rust",
       "license": "MIT",
@@ -1398,64 +1456,6 @@
       "stackLayer": "apps"
     },
     {
-      "slug": "nightmail",
-      "name": "Nightmail",
-      "tagline": "Email, finally fixed — multi-domain SMTP/IMAP platform with forwarded replies & BYO AWS.",
-      "description": "Nightmail: email, finally fixed.",
-      "category": "Native Apps",
-      "status": "active",
-      "featured": false,
-      "stars": 260,
-      "forks": 27,
-      "language": "TypeScript",
-      "license": "MIT",
-      "latestRelease": "v0.6.1",
-      "pushedAt": "2026-12-18T08:32:27Z",
-      "createdAt": "2026-11-09T22:09:40Z",
-      "homepage": "https://nightmail.dev",
-      "githubUrl": "https://github.com/anomalyco/nightmail",
-      "xUrl": null,
-      "builders": [
-        {
-          "handle": "ryanvogel",
-          "name": "Ryan Vogel",
-          "commits": 4766
-        },
-        {
-          "handle": "thdxr",
-          "name": "Dax Raad",
-          "commits": 78
-        },
-        {
-          "handle": "kitlangton",
-          "name": "Kit Langton",
-          "commits": 54
-        },
-        {
-          "handle": "mattstyles333",
-          "name": "mattstyles333",
-          "commits": 3
-        }
-      ],
-      "wordmark": "/assets/wordmarks/nightmail.svg",
-      "logo": "/assets/logos/nightmail.svg",
-      "heroImage": "/assets/products/nightmail-dashboard.png",
-      "gallery": [
-        "/assets/products/nightmail-dashboard.png",
-        "/assets/products/nightmail-scene.webp",
-        "/assets/products/nightmail.png"
-      ],
-      "video": null,
-      "highlights": [
-        "4,766+ commits by Ryan Vogel (@ryanvogel) with Dax & Kit",
-        "Pairs with Crypt (local-first client) and Hark (Apple Critical Alerts paging)"
-      ],
-      "topics": [
-        "email"
-      ],
-      "stackLayer": "apps"
-    },
-    {
       "slug": "strobe",
       "name": "Strobe",
       "tagline": "Agent-native profiler that measures & explains performance across web pages, Electron, Bun/Node & any process.",
@@ -1463,7 +1463,7 @@
       "category": "Agent Tools",
       "status": "new",
       "featured": false,
-      "stars": 205,
+      "stars": 208,
       "forks": 11,
       "language": "Rust",
       "license": "MIT",
@@ -1499,6 +1499,54 @@
       "stackLayer": "verification"
     },
     {
+      "slug": "wrath",
+      "name": "Wrath",
+      "tagline": "Rust plugin-first home automation & orchestration platform where everything is a plugin.",
+      "description": "Research for a Rust home automation platform where everything is a plugin.",
+      "category": "Systems & Blood",
+      "status": "new",
+      "featured": false,
+      "stars": 171,
+      "forks": 5,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "latestRelease": null,
+      "pushedAt": "2026-12-19T08:50:06Z",
+      "createdAt": "2026-12-01T19:23:43Z",
+      "homepage": null,
+      "githubUrl": "https://github.com/anomalyco/wrath",
+      "xUrl": null,
+      "builders": [
+        {
+          "handle": "adamhearn",
+          "name": "Adam Hearn",
+          "commits": 1143
+        },
+        {
+          "handle": "ryanvogel",
+          "name": "Ryan Vogel",
+          "commits": 61
+        },
+        {
+          "handle": "LukeParkerDev",
+          "name": "Luke Parker",
+          "commits": 1
+        }
+      ],
+      "wordmark": null,
+      "logo": null,
+      "heroImage": "/assets/products/wrath.png",
+      "gallery": [
+        "/assets/products/wrath.png"
+      ],
+      "video": null,
+      "highlights": [
+        "1,143 commits by Adam Hearn (@adamhearn)"
+      ],
+      "topics": [],
+      "stackLayer": "apps"
+    },
+    {
       "slug": "crypt",
       "name": "Crypt",
       "tagline": "Local-first, agent-first mail client: a server on each machine, any app as a window onto it.",
@@ -1506,7 +1554,7 @@
       "category": "Native Apps",
       "status": "new",
       "featured": false,
-      "stars": 160,
+      "stars": 164,
       "forks": 14,
       "language": "Rust",
       "license": null,
@@ -1548,54 +1596,6 @@
       "stackLayer": "apps"
     },
     {
-      "slug": "wrath",
-      "name": "Wrath",
-      "tagline": "Rust plugin-first home automation & orchestration platform where everything is a plugin.",
-      "description": "Research for a Rust home automation platform where everything is a plugin.",
-      "category": "Systems & Blood",
-      "status": "new",
-      "featured": false,
-      "stars": 155,
-      "forks": 5,
-      "language": "Rust",
-      "license": "Apache-2.0",
-      "latestRelease": null,
-      "pushedAt": "2026-12-18T08:41:12Z",
-      "createdAt": "2026-12-01T19:23:43Z",
-      "homepage": null,
-      "githubUrl": "https://github.com/anomalyco/wrath",
-      "xUrl": null,
-      "builders": [
-        {
-          "handle": "adamhearn",
-          "name": "Adam Hearn",
-          "commits": 1143
-        },
-        {
-          "handle": "ryanvogel",
-          "name": "Ryan Vogel",
-          "commits": 61
-        },
-        {
-          "handle": "LukeParkerDev",
-          "name": "Luke Parker",
-          "commits": 1
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": "/assets/products/wrath.png",
-      "gallery": [
-        "/assets/products/wrath.png"
-      ],
-      "video": null,
-      "highlights": [
-        "1,143 commits by Adam Hearn (@adamhearn)"
-      ],
-      "topics": [],
-      "stackLayer": "apps"
-    },
-    {
       "slug": "grim",
       "name": "Grim",
       "tagline": "'Don't think for yourself' — a place to think with your agents (markdown, shared FS, hosted git).",
@@ -1603,7 +1603,7 @@
       "category": "Agent Tools",
       "status": "new",
       "featured": false,
-      "stars": 135,
+      "stars": 137,
       "forks": 12,
       "language": "TypeScript",
       "license": null,
@@ -1646,7 +1646,7 @@
       "category": "Dev & Infra",
       "status": "active",
       "featured": false,
-      "stars": 116,
+      "stars": 117,
       "forks": 2,
       "language": "Go",
       "license": "MIT",
@@ -1692,7 +1692,7 @@
       "category": "Creative & Media",
       "status": "active",
       "featured": false,
-      "stars": 106,
+      "stars": 107,
       "forks": 5,
       "language": "TypeScript",
       "license": "MIT",
@@ -1730,12 +1730,12 @@
       "category": "Flagship",
       "status": "new",
       "featured": false,
-      "stars": 91,
-      "forks": 38,
+      "stars": 103,
+      "forks": 48,
       "language": "Swift",
       "license": "MIT",
       "latestRelease": "android/v0.9.11",
-      "pushedAt": "2026-12-18T08:06:18Z",
+      "pushedAt": "2026-12-19T00:08:14Z",
       "createdAt": "2026-12-03T23:41:46Z",
       "homepage": null,
       "githubUrl": "https://github.com/anomalyco/opencode-mobile",
@@ -1820,12 +1820,12 @@
       "category": "Agent Tools",
       "status": "active",
       "featured": false,
-      "stars": 50,
+      "stars": 51,
       "forks": 16,
       "language": "TypeScript",
       "license": "MIT",
       "latestRelease": null,
-      "pushedAt": "2026-12-17T21:54:13Z",
+      "pushedAt": "2026-12-18T19:08:51Z",
       "createdAt": "2026-07-01T19:31:05Z",
       "homepage": null,
       "githubUrl": "https://github.com/anomalyco/opencode-drive",
@@ -1871,8 +1871,8 @@
       "category": "Dev & Infra",
       "status": "new",
       "featured": false,
-      "stars": 38,
-      "forks": 1,
+      "stars": 47,
+      "forks": 2,
       "language": "JavaScript",
       "license": "MIT",
       "latestRelease": "v0.0.4",
@@ -1960,7 +1960,7 @@
       "category": "Native Apps",
       "status": "new",
       "featured": false,
-      "stars": 27,
+      "stars": 28,
       "forks": 2,
       "language": "Rust",
       "license": null,
@@ -2004,7 +2004,7 @@
       "category": "Native Apps",
       "status": "new",
       "featured": false,
-      "stars": 24,
+      "stars": 26,
       "forks": 3,
       "language": "Rust",
       "license": null,
@@ -2043,7 +2043,7 @@
       "category": "Systems & Blood",
       "status": "new",
       "featured": false,
-      "stars": 20,
+      "stars": 22,
       "forks": 0,
       "language": "Python",
       "license": "MIT",
@@ -2072,159 +2072,6 @@
       "stackLayer": "foundation"
     },
     {
-      "slug": "phonecall",
-      "name": "Phonecall",
-      "tagline": "Let your AI agent make real phone calls via Grok Voice + Twilio on Cloudflare with mid-call questions.",
-      "description": "Let your agent make phone calls: Grok Voice + Twilio on Cloudflare, with mid-call questions, a CLI and an MCP server",
-      "category": "Agent Tools",
-      "status": "new",
-      "featured": false,
-      "stars": 19,
-      "forks": 7,
-      "language": "TypeScript",
-      "license": "MIT",
-      "latestRelease": null,
-      "pushedAt": "2026-11-14T03:47:55Z",
-      "createdAt": "2026-11-04T19:15:22Z",
-      "homepage": null,
-      "githubUrl": "https://github.com/anomalyco/phonecall",
-      "xUrl": null,
-      "builders": [
-        {
-          "handle": "ryanvogel",
-          "name": "Ryan Vogel",
-          "commits": 1
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": "/assets/products/phonecall.png",
-      "gallery": [
-        "/assets/products/phonecall.png"
-      ],
-      "video": null,
-      "highlights": [
-        "CLI + MCP server for autonomous voice calls by Ryan Vogel"
-      ],
-      "topics": [],
-      "stackLayer": "runtime"
-    },
-    {
-      "slug": "fiend",
-      "name": "Fiend",
-      "tagline": "Anomaly Labs experiment hosted at anoma.ly/labs/fiend.",
-      "description": "Anomaly Labs experiment hosted at anoma.ly/labs/fiend.",
-      "category": "Labs & Arcade",
-      "status": "experimental",
-      "featured": false,
-      "stars": 19,
-      "forks": 4,
-      "language": "TypeScript",
-      "license": null,
-      "latestRelease": null,
-      "pushedAt": "2026-11-14T03:46:13Z",
-      "createdAt": "2026-09-09T03:41:28Z",
-      "homepage": "https://anoma.ly/labs/fiend",
-      "githubUrl": "https://github.com/anomalyco/fiend",
-      "xUrl": null,
-      "builders": [
-        {
-          "handle": "thdxr",
-          "name": "Dax Raad",
-          "commits": 4
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": null,
-      "gallery": [],
-      "video": null,
-      "highlights": [
-        "Experimental Anomaly Labs drop by Dax Raad"
-      ],
-      "topics": [],
-      "stackLayer": "labs"
-    },
-    {
-      "slug": "opencode-plugin-lane",
-      "name": "OpenCode Plugin: Lane",
-      "tagline": "Copy-on-write git worktree isolation strategy for parallel OpenCode V2 agents.",
-      "description": "Lane copy-on-write worktree strategy for OpenCode V2",
-      "category": "Agent Tools",
-      "status": "new",
-      "featured": false,
-      "stars": 18,
-      "forks": 4,
-      "language": "TypeScript",
-      "license": "MIT",
-      "latestRelease": null,
-      "pushedAt": "2026-11-14T03:47:29Z",
-      "createdAt": "2026-09-08T14:53:58Z",
-      "homepage": null,
-      "githubUrl": "https://github.com/anomalyco/opencode-plugin-lane",
-      "xUrl": null,
-      "builders": [
-        {
-          "handle": "jlongster",
-          "name": "James Long",
-          "commits": 6
-        },
-        {
-          "handle": "lucazz",
-          "name": "Lucas Saboya",
-          "commits": 1
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": null,
-      "gallery": [],
-      "video": null,
-      "highlights": [
-        "Built by James Long (@jlongster)"
-      ],
-      "topics": [],
-      "stackLayer": "runtime"
-    },
-    {
-      "slug": "jobmail",
-      "name": "Jobmail",
-      "tagline": "File incoming job applications directly into Git via Cloudflare Email Routing + Workers.",
-      "description": "File job applications into Git: Cloudflare Email Routing + Worker commits each email and its attachments to records/<role>/",
-      "category": "Dev & Infra",
-      "status": "new",
-      "featured": false,
-      "stars": 18,
-      "forks": 2,
-      "language": "TypeScript",
-      "license": null,
-      "latestRelease": null,
-      "pushedAt": "2026-11-14T03:46:46Z",
-      "createdAt": "2026-09-18T22:52:08Z",
-      "homepage": null,
-      "githubUrl": "https://github.com/anomalyco/jobmail",
-      "xUrl": null,
-      "builders": [
-        {
-          "handle": "ryanvogel",
-          "name": "Ryan Vogel",
-          "commits": 3
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": "/assets/products/jobmail.png",
-      "gallery": [
-        "/assets/products/jobmail.png"
-      ],
-      "video": null,
-      "highlights": [
-        "Commits emails & attachments straight to Git branches by Ryan Vogel"
-      ],
-      "topics": [],
-      "stackLayer": "infra"
-    },
-    {
       "slug": "anomaly-rune-ui",
       "name": "Anomaly Rune UI",
       "tagline": "Alpha shared Anomaly design system components and interactive showcase built natively on Rune.",
@@ -2232,12 +2079,12 @@
       "category": "Core Stack",
       "status": "new",
       "featured": false,
-      "stars": 17,
+      "stars": 21,
       "forks": 1,
       "language": "Rust",
       "license": null,
       "latestRelease": null,
-      "pushedAt": "2026-12-18T05:05:56Z",
+      "pushedAt": "2026-12-19T05:06:18Z",
       "createdAt": "2026-12-08T22:05:11Z",
       "homepage": null,
       "githubUrl": "https://github.com/anomalyco/anomaly-rune-ui",
@@ -2261,42 +2108,6 @@
       "stackLayer": "ui"
     },
     {
-      "slug": "radiant",
-      "name": "Radiant",
-      "tagline": "Agent-native personal financial data hub with Plaid sync, non-destructive overlays, SQL & MCP.",
-      "description": "Agent-native financial data hub with Plaid sync, non-destructive overlays, rules, SQL queries, and MCP",
-      "category": "Agent Tools",
-      "status": "new",
-      "featured": false,
-      "stars": 17,
-      "forks": 2,
-      "language": "TypeScript",
-      "license": null,
-      "latestRelease": null,
-      "pushedAt": "2026-12-07T13:28:20Z",
-      "createdAt": "2026-11-25T19:30:08Z",
-      "homepage": null,
-      "githubUrl": "https://github.com/anomalyco/radiant",
-      "xUrl": null,
-      "builders": [
-        {
-          "handle": "thdxr",
-          "name": "Dax Raad",
-          "commits": 16
-        }
-      ],
-      "wordmark": null,
-      "logo": "/assets/logos/radiant.svg",
-      "heroImage": null,
-      "gallery": [],
-      "video": null,
-      "highlights": [
-        "Plaid + SQL + MCP finance workspace by Dax Raad"
-      ],
-      "topics": [],
-      "stackLayer": "apps"
-    },
-    {
       "slug": "furiten",
       "name": "Furiten",
       "tagline": "Native Rust spaced-repetition flashcards app built for fast daily recall.",
@@ -2304,7 +2115,7 @@
       "category": "Native Apps",
       "status": "new",
       "featured": false,
-      "stars": 17,
+      "stars": 20,
       "forks": 1,
       "language": "Rust",
       "license": null,
@@ -2346,6 +2157,231 @@
       "stackLayer": "apps"
     },
     {
+      "slug": "phonecall",
+      "name": "Phonecall",
+      "tagline": "Let your AI agent make real phone calls via Grok Voice + Twilio on Cloudflare with mid-call questions.",
+      "description": "Let your agent make phone calls: Grok Voice + Twilio on Cloudflare, with mid-call questions, a CLI and an MCP server",
+      "category": "Agent Tools",
+      "status": "new",
+      "featured": false,
+      "stars": 19,
+      "forks": 7,
+      "language": "TypeScript",
+      "license": "MIT",
+      "latestRelease": null,
+      "pushedAt": "2026-11-14T03:47:55Z",
+      "createdAt": "2026-11-04T19:15:22Z",
+      "homepage": null,
+      "githubUrl": "https://github.com/anomalyco/phonecall",
+      "xUrl": null,
+      "builders": [
+        {
+          "handle": "ryanvogel",
+          "name": "Ryan Vogel",
+          "commits": 1
+        }
+      ],
+      "wordmark": null,
+      "logo": null,
+      "heroImage": "/assets/products/phonecall.png",
+      "gallery": [
+        "/assets/products/phonecall.png"
+      ],
+      "video": null,
+      "highlights": [
+        "CLI + MCP server for autonomous voice calls by Ryan Vogel"
+      ],
+      "topics": [],
+      "stackLayer": "runtime"
+    },
+    {
+      "slug": "opencode-plugin-lane",
+      "name": "OpenCode Plugin: Lane",
+      "tagline": "Copy-on-write git worktree isolation strategy for parallel OpenCode V2 agents.",
+      "description": "Lane copy-on-write worktree strategy for OpenCode V2",
+      "category": "Agent Tools",
+      "status": "new",
+      "featured": false,
+      "stars": 19,
+      "forks": 4,
+      "language": "TypeScript",
+      "license": "MIT",
+      "latestRelease": null,
+      "pushedAt": "2026-11-14T03:47:29Z",
+      "createdAt": "2026-09-08T14:53:58Z",
+      "homepage": null,
+      "githubUrl": "https://github.com/anomalyco/opencode-plugin-lane",
+      "xUrl": null,
+      "builders": [
+        {
+          "handle": "jlongster",
+          "name": "James Long",
+          "commits": 6
+        },
+        {
+          "handle": "lucazz",
+          "name": "Lucas Saboya",
+          "commits": 1
+        }
+      ],
+      "wordmark": null,
+      "logo": null,
+      "heroImage": null,
+      "gallery": [],
+      "video": null,
+      "highlights": [
+        "Built by James Long (@jlongster)"
+      ],
+      "topics": [],
+      "stackLayer": "runtime"
+    },
+    {
+      "slug": "radiant",
+      "name": "Radiant",
+      "tagline": "Agent-native personal financial data hub with Plaid sync, non-destructive overlays, SQL & MCP.",
+      "description": "Agent-native financial data hub with Plaid sync, non-destructive overlays, rules, SQL queries, and MCP",
+      "category": "Agent Tools",
+      "status": "new",
+      "featured": false,
+      "stars": 19,
+      "forks": 2,
+      "language": "TypeScript",
+      "license": null,
+      "latestRelease": null,
+      "pushedAt": "2026-12-07T13:28:20Z",
+      "createdAt": "2026-11-25T19:30:08Z",
+      "homepage": null,
+      "githubUrl": "https://github.com/anomalyco/radiant",
+      "xUrl": null,
+      "builders": [
+        {
+          "handle": "thdxr",
+          "name": "Dax Raad",
+          "commits": 16
+        }
+      ],
+      "wordmark": null,
+      "logo": "/assets/logos/radiant.svg",
+      "heroImage": null,
+      "gallery": [],
+      "video": null,
+      "highlights": [
+        "Plaid + SQL + MCP finance workspace by Dax Raad"
+      ],
+      "topics": [],
+      "stackLayer": "apps"
+    },
+    {
+      "slug": "fiend",
+      "name": "Fiend",
+      "tagline": "Anomaly Labs experiment hosted at anoma.ly/labs/fiend.",
+      "description": "Anomaly Labs experiment hosted at anoma.ly/labs/fiend.",
+      "category": "Labs & Arcade",
+      "status": "experimental",
+      "featured": false,
+      "stars": 19,
+      "forks": 4,
+      "language": "TypeScript",
+      "license": null,
+      "latestRelease": null,
+      "pushedAt": "2026-11-14T03:46:13Z",
+      "createdAt": "2026-09-09T03:41:28Z",
+      "homepage": "https://anoma.ly/labs/fiend",
+      "githubUrl": "https://github.com/anomalyco/fiend",
+      "xUrl": null,
+      "builders": [
+        {
+          "handle": "thdxr",
+          "name": "Dax Raad",
+          "commits": 4
+        }
+      ],
+      "wordmark": null,
+      "logo": null,
+      "heroImage": null,
+      "gallery": [],
+      "video": null,
+      "highlights": [
+        "Experimental Anomaly Labs drop by Dax Raad"
+      ],
+      "topics": [],
+      "stackLayer": "labs"
+    },
+    {
+      "slug": "jobmail",
+      "name": "Jobmail",
+      "tagline": "File incoming job applications directly into Git via Cloudflare Email Routing + Workers.",
+      "description": "File job applications into Git: Cloudflare Email Routing + Worker commits each email and its attachments to records/<role>/",
+      "category": "Dev & Infra",
+      "status": "new",
+      "featured": false,
+      "stars": 18,
+      "forks": 2,
+      "language": "TypeScript",
+      "license": null,
+      "latestRelease": null,
+      "pushedAt": "2026-11-14T03:46:46Z",
+      "createdAt": "2026-09-18T22:52:08Z",
+      "homepage": null,
+      "githubUrl": "https://github.com/anomalyco/jobmail",
+      "xUrl": null,
+      "builders": [
+        {
+          "handle": "ryanvogel",
+          "name": "Ryan Vogel",
+          "commits": 3
+        }
+      ],
+      "wordmark": null,
+      "logo": null,
+      "heroImage": "/assets/products/jobmail.png",
+      "gallery": [
+        "/assets/products/jobmail.png"
+      ],
+      "video": null,
+      "highlights": [
+        "Commits emails & attachments straight to Git branches by Ryan Vogel"
+      ],
+      "topics": [],
+      "stackLayer": "infra"
+    },
+    {
+      "slug": "graft",
+      "name": "Graft",
+      "tagline": "GitHub Desktop rebuilt 1:1 in Rust with Rune.",
+      "description": "Graft — GitHub Desktop rebuilt 1:1 in Rust with Rune",
+      "category": "Native Apps",
+      "status": "new",
+      "featured": false,
+      "stars": 16,
+      "forks": 3,
+      "language": "Rust",
+      "license": "MIT",
+      "latestRelease": null,
+      "pushedAt": "2026-12-02T16:04:14Z",
+      "createdAt": "2026-12-02T03:47:19Z",
+      "homepage": null,
+      "githubUrl": "https://github.com/anomalyco/graft",
+      "xUrl": null,
+      "builders": [
+        {
+          "handle": "ryanvogel",
+          "name": "Ryan Vogel",
+          "commits": 4
+        }
+      ],
+      "wordmark": null,
+      "logo": null,
+      "heroImage": null,
+      "gallery": [],
+      "video": null,
+      "highlights": [
+        "Native Git GUI built on Rune by Ryan Vogel (@ryanvogel)"
+      ],
+      "topics": [],
+      "stackLayer": "apps"
+    },
+    {
       "slug": "bank",
       "name": "Bank",
       "tagline": "A tiny internal currency and ledger economy for your Slack workspace.",
@@ -2384,42 +2420,6 @@
       "stackLayer": "labs"
     },
     {
-      "slug": "graft",
-      "name": "Graft",
-      "tagline": "GitHub Desktop rebuilt 1:1 in Rust with Rune.",
-      "description": "Graft — GitHub Desktop rebuilt 1:1 in Rust with Rune",
-      "category": "Native Apps",
-      "status": "new",
-      "featured": false,
-      "stars": 15,
-      "forks": 3,
-      "language": "Rust",
-      "license": "MIT",
-      "latestRelease": null,
-      "pushedAt": "2026-12-02T16:04:14Z",
-      "createdAt": "2026-12-02T03:47:19Z",
-      "homepage": null,
-      "githubUrl": "https://github.com/anomalyco/graft",
-      "xUrl": null,
-      "builders": [
-        {
-          "handle": "ryanvogel",
-          "name": "Ryan Vogel",
-          "commits": 4
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": null,
-      "gallery": [],
-      "video": null,
-      "highlights": [
-        "Native Git GUI built on Rune by Ryan Vogel (@ryanvogel)"
-      ],
-      "topics": [],
-      "stackLayer": "apps"
-    },
-    {
       "slug": "opencode-console-cli",
       "name": "OpenCode Console CLI",
       "tagline": "Connect Claude Code, Codex, Pi, DeepSeek Harness & Hermes Agent into one OpenCode Console workspace.",
@@ -2427,7 +2427,7 @@
       "category": "Agent Tools",
       "status": "new",
       "featured": false,
-      "stars": 13,
+      "stars": 14,
       "forks": 12,
       "language": "TypeScript",
       "license": "MIT",
@@ -2478,7 +2478,7 @@
       "category": "Creative & Media",
       "status": "new",
       "featured": false,
-      "stars": 13,
+      "stars": 14,
       "forks": 1,
       "language": "TypeScript",
       "license": "MIT",
@@ -2554,7 +2554,7 @@
       "category": "Systems & Blood",
       "status": "new",
       "featured": false,
-      "stars": 4,
+      "stars": 5,
       "forks": 0,
       "language": "Python",
       "license": null,
@@ -2754,8 +2754,8 @@
         "opencode",
         "rune",
         "hex",
-        "openmono",
         "baku",
+        "openmono",
         "darkline",
         "blackout",
         "sst",
@@ -2768,8 +2768,8 @@
         "terminal-control",
         "textjs",
         "isocast",
-        "hokum",
         "nightmail",
+        "hokum",
         "strobe",
         "grim",
         "torpedo",
@@ -2779,9 +2779,9 @@
         "thermite",
         "clip",
         "bpack",
-        "fiend",
-        "radiant",
         "furiten",
+        "radiant",
+        "fiend",
         "bank",
         "opencode-console-cli",
         "casket"
@@ -2883,8 +2883,8 @@
         "spaceman",
         "opentunnel",
         "terminal-control",
-        "hokum",
         "nightmail",
+        "hokum",
         "justice",
         "opencode-drive",
         "anomaly-rune-ui",
@@ -2912,8 +2912,8 @@
         "deadbolt",
         "isocast",
         "nightmail",
-        "crypt",
         "wrath",
+        "crypt",
         "opencode-mobile",
         "clip",
         "flicks",
@@ -2987,8 +2987,8 @@
         "psychoscript",
         "deadbolt",
         "strobe",
-        "crypt",
         "wrath",
+        "crypt",
         "ghostty-web"
       ],
       "postCount": 12
@@ -6095,31 +6095,13 @@
       "id": "media-32"
     },
     {
-      "title": "OpenMono",
-      "subtitle": "Anomaly's open-source monospace typeface for code & terminals — 90 styles, code ligatures, SIL OFL 1.1.",
-      "productSlug": "openmono",
-      "kind": "screenshot",
-      "src": "/assets/products/openmono-cover.png",
-      "url": "https://openmono.com",
-      "id": "media-33"
-    },
-    {
-      "title": "OpenMono",
-      "subtitle": "Anomaly's open-source monospace typeface for code & terminals — 90 styles, code ligatures, SIL OFL 1.1.",
-      "productSlug": "openmono",
-      "kind": "screenshot",
-      "src": "/assets/products/openmono.png",
-      "url": "https://openmono.com",
-      "id": "media-34"
-    },
-    {
       "title": "Baku",
       "subtitle": "Warm, headless Blender for AI agents with snapshots, rollback, native GPU fluid sim & Psychoscript API.",
       "productSlug": "baku",
       "kind": "screenshot",
       "src": "/assets/demos/baku-demo.jpg",
       "url": "https://anoma.ly/baku",
-      "id": "media-35"
+      "id": "media-33"
     },
     {
       "title": "Baku",
@@ -6128,7 +6110,7 @@
       "kind": "screenshot",
       "src": "/assets/demos/baku-fluid.jpg",
       "url": "https://anoma.ly/baku",
-      "id": "media-36"
+      "id": "media-34"
     },
     {
       "title": "Baku",
@@ -6137,6 +6119,24 @@
       "kind": "screenshot",
       "src": "/assets/demos/blood-motion-blender.jpg",
       "url": "https://anoma.ly/baku",
+      "id": "media-35"
+    },
+    {
+      "title": "OpenMono",
+      "subtitle": "Anomaly's open-source monospace typeface for code & terminals — 90 styles, code ligatures, SIL OFL 1.1.",
+      "productSlug": "openmono",
+      "kind": "screenshot",
+      "src": "/assets/products/openmono-cover.png",
+      "url": "https://openmono.com",
+      "id": "media-36"
+    },
+    {
+      "title": "OpenMono",
+      "subtitle": "Anomaly's open-source monospace typeface for code & terminals — 90 styles, code ligatures, SIL OFL 1.1.",
+      "productSlug": "openmono",
+      "kind": "screenshot",
+      "src": "/assets/products/openmono.png",
+      "url": "https://openmono.com",
       "id": "media-37"
     },
     {
@@ -6347,31 +6347,13 @@
       "id": "media-60"
     },
     {
-      "title": "Hokum",
-      "subtitle": "Notifications for Linux Wayland that look like they belong in this decade — drawn natively with Rune.",
-      "productSlug": "hokum",
-      "kind": "screenshot",
-      "src": "/assets/products/hokum-settings.webp",
-      "url": "https://hokum.app",
-      "id": "media-61"
-    },
-    {
-      "title": "Hokum",
-      "subtitle": "Notifications for Linux Wayland that look like they belong in this decade — drawn natively with Rune.",
-      "productSlug": "hokum",
-      "kind": "screenshot",
-      "src": "/assets/products/hokum.png",
-      "url": "https://hokum.app",
-      "id": "media-62"
-    },
-    {
       "title": "Nightmail",
       "subtitle": "Email, finally fixed — multi-domain SMTP/IMAP platform with forwarded replies & BYO AWS.",
       "productSlug": "nightmail",
       "kind": "screenshot",
       "src": "/assets/products/nightmail-dashboard.png",
       "url": "https://nightmail.dev",
-      "id": "media-63"
+      "id": "media-61"
     },
     {
       "title": "Nightmail",
@@ -6380,7 +6362,7 @@
       "kind": "screenshot",
       "src": "/assets/products/nightmail-scene.webp",
       "url": "https://nightmail.dev",
-      "id": "media-64"
+      "id": "media-62"
     },
     {
       "title": "Nightmail",
@@ -6389,6 +6371,24 @@
       "kind": "screenshot",
       "src": "/assets/products/nightmail.png",
       "url": "https://nightmail.dev",
+      "id": "media-63"
+    },
+    {
+      "title": "Hokum",
+      "subtitle": "Notifications for Linux Wayland that look like they belong in this decade — drawn natively with Rune.",
+      "productSlug": "hokum",
+      "kind": "screenshot",
+      "src": "/assets/products/hokum-settings.webp",
+      "url": "https://hokum.app",
+      "id": "media-64"
+    },
+    {
+      "title": "Hokum",
+      "subtitle": "Notifications for Linux Wayland that look like they belong in this decade — drawn natively with Rune.",
+      "productSlug": "hokum",
+      "kind": "screenshot",
+      "src": "/assets/products/hokum.png",
+      "url": "https://hokum.app",
       "id": "media-65"
     },
     {
@@ -6401,21 +6401,21 @@
       "id": "media-66"
     },
     {
-      "title": "Crypt",
-      "subtitle": "Local-first, agent-first mail client: a server on each machine, any app as a window onto it.",
-      "productSlug": "crypt",
-      "kind": "screenshot",
-      "src": "/assets/demos/crypt-demo.jpg",
-      "url": "https://anoma.ly/crypt",
-      "id": "media-67"
-    },
-    {
       "title": "Wrath",
       "subtitle": "Rust plugin-first home automation & orchestration platform where everything is a plugin.",
       "productSlug": "wrath",
       "kind": "screenshot",
       "src": "/assets/products/wrath.png",
       "url": "https://github.com/anomalyco/wrath",
+      "id": "media-67"
+    },
+    {
+      "title": "Crypt",
+      "subtitle": "Local-first, agent-first mail client: a server on each machine, any app as a window onto it.",
+      "productSlug": "crypt",
+      "kind": "screenshot",
+      "src": "/assets/demos/crypt-demo.jpg",
+      "url": "https://anoma.ly/crypt",
       "id": "media-68"
     },
     {
@@ -6590,21 +6590,21 @@
       "id": "media-87"
     },
     {
-      "title": "OpenMono Mark",
-      "subtitle": "Creative & Media · TypeScript",
-      "productSlug": "openmono",
-      "kind": "logo",
-      "src": "/assets/logos/openmono.png",
-      "url": "https://openmono.com",
-      "id": "media-88"
-    },
-    {
       "title": "Baku Mark",
       "subtitle": "Creative & Media · Rust",
       "productSlug": "baku",
       "kind": "logo",
       "src": "/assets/logos/baku.svg",
       "url": "https://anoma.ly/baku",
+      "id": "media-88"
+    },
+    {
+      "title": "OpenMono Mark",
+      "subtitle": "Creative & Media · TypeScript",
+      "productSlug": "openmono",
+      "kind": "logo",
+      "src": "/assets/logos/openmono.png",
+      "url": "https://openmono.com",
       "id": "media-89"
     },
     {
@@ -6698,21 +6698,21 @@
       "id": "media-99"
     },
     {
-      "title": "Hokum Mark",
-      "subtitle": "Native Apps · Rust",
-      "productSlug": "hokum",
-      "kind": "logo",
-      "src": "/assets/logos/hokum.svg",
-      "url": "https://hokum.app",
-      "id": "media-100"
-    },
-    {
       "title": "Nightmail Mark",
       "subtitle": "Native Apps · TypeScript",
       "productSlug": "nightmail",
       "kind": "logo",
       "src": "/assets/logos/nightmail.svg",
       "url": "https://nightmail.dev",
+      "id": "media-100"
+    },
+    {
+      "title": "Hokum Mark",
+      "subtitle": "Native Apps · Rust",
+      "productSlug": "hokum",
+      "kind": "logo",
+      "src": "/assets/logos/hokum.svg",
+      "url": "https://hokum.app",
       "id": "media-101"
     },
     {
@@ -6743,21 +6743,21 @@
       "id": "media-104"
     },
     {
-      "title": "Radiant Mark",
-      "subtitle": "Agent Tools · TypeScript",
-      "productSlug": "radiant",
-      "kind": "logo",
-      "src": "/assets/logos/radiant.svg",
-      "url": "https://github.com/anomalyco/radiant",
-      "id": "media-105"
-    },
-    {
       "title": "Furiten Mark",
       "subtitle": "Native Apps · Rust",
       "productSlug": "furiten",
       "kind": "logo",
       "src": "/assets/logos/furiten.svg",
       "url": "https://github.com/anomalyco/furiten",
+      "id": "media-105"
+    },
+    {
+      "title": "Radiant Mark",
+      "subtitle": "Agent Tools · TypeScript",
+      "productSlug": "radiant",
+      "kind": "logo",
+      "src": "/assets/logos/radiant.svg",
+      "url": "https://github.com/anomalyco/radiant",
       "id": "media-106"
     },
     {
