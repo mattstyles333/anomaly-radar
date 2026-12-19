@@ -1,4 +1,4 @@
-import { useMemo } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useQueryState, useQueryStates } from "nuqs";
 import { Search } from "lucide-react";
 import { CinemaPlayer } from "../components/CinemaPlayer";
@@ -12,7 +12,10 @@ interface FeedPageProps {
 
 export function FeedPage({ dataset }: FeedPageProps) {
   const [filters, setFilters] = useQueryStates(feedParsers);
-  const [, setItem] = useQueryState("item", itemParser);
+  const [selectedItem, setItem] = useQueryState("item", itemParser);
+  const searchRef = useRef<HTMLInputElement | null>(null);
+  const entryRefs = useRef<Map<string, HTMLElement>>(new Map());
+  const [activeId, setActiveId] = useState<string | null>(null);
 
   const activeBuilders = useMemo(() => {
     const counts = new Map<string, number>();
@@ -51,6 +54,71 @@ export function FeedPage({ dataset }: FeedPageProps) {
     return Array.from(groups.entries()).sort((a, b) => b[0].localeCompare(a[0]));
   }, [filtered]);
 
+  const flatDispatches = useMemo(
+    () => groupedByDate.flatMap(([, entries]) => entries),
+    [groupedByDate],
+  );
+
+  // Keyboard navigation: `/` focuses filter, `j`/`k` moves active entry, `Enter` opens linked product drawer or tweet
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (selectedItem) return;
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      const tag = document.activeElement?.tagName;
+      const typing =
+        tag === "INPUT" ||
+        tag === "TEXTAREA" ||
+        tag === "SELECT" ||
+        (document.activeElement as HTMLElement | null)?.isContentEditable;
+
+      if (e.key === "/" && !typing) {
+        e.preventDefault();
+        searchRef.current?.focus();
+        return;
+      }
+      if (typing || flatDispatches.length === 0) return;
+
+      if (e.key === "j" || e.key === "ArrowDown") {
+        e.preventDefault();
+        const idx = flatDispatches.findIndex((d) => d.id === activeId);
+        const next = flatDispatches[(idx + 1) % flatDispatches.length];
+        if (next) {
+          setActiveId(next.id);
+          entryRefs.current.get(next.id)?.scrollIntoView({
+            block: "nearest",
+            behavior: "smooth",
+          });
+        }
+      } else if (e.key === "k" || e.key === "ArrowUp") {
+        e.preventDefault();
+        const idx = flatDispatches.findIndex((d) => d.id === activeId);
+        const prev =
+          flatDispatches[
+            idx <= 0 ? flatDispatches.length - 1 : idx - 1
+          ];
+        if (prev) {
+          setActiveId(prev.id);
+          entryRefs.current.get(prev.id)?.scrollIntoView({
+            block: "nearest",
+            behavior: "smooth",
+          });
+        }
+      } else if (e.key === "Enter" && activeId) {
+        const activeTag = document.activeElement?.tagName;
+        if (activeTag === "A" || activeTag === "BUTTON") return;
+        const target = flatDispatches.find((d) => d.id === activeId);
+        if (target) {
+          e.preventDefault();
+          if (target.productSlug) setItem(target.productSlug);
+          else window.open(target.tweetUrl, "_blank", "noopener,noreferrer");
+        }
+      }
+    };
+
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [flatDispatches, activeId, selectedItem, setItem]);
+
   return (
     <div className="animate-view-enter mx-auto max-w-[1380px] px-5 sm:px-8">
       <section className="border-b border-white/[0.12] pt-12 pb-8">
@@ -69,6 +137,7 @@ export function FeedPage({ dataset }: FeedPageProps) {
           <div className="relative flex-1 min-w-[220px] max-w-md border-b border-white/[0.18] focus-within:border-white/70 transition-colors">
             <Search className="pointer-events-none absolute top-1/2 left-0 h-3.5 w-3.5 -translate-y-1/2 text-white/35" />
             <input
+              ref={searchRef}
               type="text"
               value={filters.q}
               onChange={(e) => setFilters({ q: e.target.value })}
@@ -155,90 +224,99 @@ export function FeedPage({ dataset }: FeedPageProps) {
             </div>
 
             <div className="divide-y divide-white/[0.07]">
-              {entries.map((d, entryIdx) => (
-                <article
-                  key={d.id}
-                  className="grid grid-cols-1 gap-5 py-5 first:pt-0 md:grid-cols-[1fr_220px]"
-                >
-                  <div className="space-y-2">
-                    <div className="flex flex-wrap items-center gap-2.5 text-xs">
-                      <img
-                        src={d.builderAvatar}
-                        alt={d.builderName}
-                        loading={entryIdx < 6 ? "eager" : "lazy"}
-                        decoding={entryIdx < 6 ? "sync" : "async"}
-                        className="h-5 w-5 rounded-full bg-white/15 ring-1 ring-white/20 object-cover"
-                      />
-                      <span className="font-medium text-white/90">
-                        {d.builderName}
-                      </span>
-                      <span className="font-mono-tech text-[11px] text-white/38">
-                        @{d.builderHandle}
-                      </span>
-                      {d.productSlug ? (
-                        <button
-                          type="button"
-                          onClick={() => setItem(d.productSlug)}
-                          className="cursor-pointer border-b border-white/25 text-white/75 transition-colors hover:border-white hover:text-white"
-                        >
-                          {d.productName}
-                        </button>
-                      ) : (
-                        <span className="text-white/45">{d.productName}</span>
-                      )}
-                    </div>
-
-                    <p className="text-sm leading-relaxed text-white/68">
-                      {d.summary}
-                    </p>
-
-                    <div className="flex items-center gap-5 pt-1 text-xs text-white/40">
-                      <a
-                        href={d.tweetUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="transition-colors hover:text-white"
-                      >
-                        Read on X
-                      </a>
-                      {d.productSlug && (
-                        <button
-                          type="button"
-                          onClick={() => setItem(d.productSlug)}
-                          className="cursor-pointer transition-colors hover:text-white"
-                        >
-                          Open file
-                        </button>
-                      )}
-                    </div>
-                  </div>
-
-                  {(d.video || d.thumbnail) && (
-                    <div className="overflow-hidden bg-[#0b0b0c] self-start">
-                      {d.video ? (
-                        <CinemaPlayer
-                          src={d.video}
-                          poster={d.thumbnail}
-                          title={d.productName}
-                          compact
-                          priority={entryIdx < 4}
-                        />
-                      ) : d.thumbnail ? (
+              {entries.map((d, entryIdx) => {
+                const isActive = activeId === d.id;
+                return (
+                  <article
+                    key={d.id}
+                    ref={(el) => {
+                      if (el) entryRefs.current.set(d.id, el);
+                      else entryRefs.current.delete(d.id);
+                    }}
+                    data-active={isActive ? "true" : "false"}
+                    onClick={() => setActiveId(d.id)}
+                    className="ledger-row grid grid-cols-1 gap-5 py-5 pr-3 pl-3 first:pt-2 md:grid-cols-[1fr_220px]"
+                  >
+                    <div className="space-y-2">
+                      <div className="flex flex-wrap items-center gap-2.5 text-xs">
                         <img
-                          src={d.thumbnail}
-                          alt={d.productName}
+                          src={d.builderAvatar}
+                          alt={d.builderName}
                           loading={entryIdx < 6 ? "eager" : "lazy"}
                           decoding={entryIdx < 6 ? "sync" : "async"}
-                          onClick={() =>
-                            d.productSlug && setItem(d.productSlug)
-                          }
-                          className="aspect-video w-full cursor-pointer object-cover opacity-95 transition-opacity hover:opacity-100"
+                          className="h-5 w-5 rounded-full bg-white/15 ring-1 ring-white/20 object-cover"
                         />
-                      ) : null}
+                        <span className="font-medium text-white/90">
+                          {d.builderName}
+                        </span>
+                        <span className="font-mono-tech text-[11px] text-white/38">
+                          @{d.builderHandle}
+                        </span>
+                        {d.productSlug ? (
+                          <button
+                            type="button"
+                            onClick={() => setItem(d.productSlug)}
+                            className="cursor-pointer border-b border-white/25 text-white/75 transition-colors hover:border-white hover:text-white"
+                          >
+                            {d.productName}
+                          </button>
+                        ) : (
+                          <span className="text-white/45">{d.productName}</span>
+                        )}
+                      </div>
+
+                      <p className="text-sm leading-relaxed text-white/68">
+                        {d.summary}
+                      </p>
+
+                      <div className="flex items-center gap-5 pt-1 text-xs text-white/40">
+                        <a
+                          href={d.tweetUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="transition-colors hover:text-white"
+                        >
+                          Read on X
+                        </a>
+                        {d.productSlug && (
+                          <button
+                            type="button"
+                            onClick={() => setItem(d.productSlug)}
+                            className="cursor-pointer transition-colors hover:text-white"
+                          >
+                            Open file
+                          </button>
+                        )}
+                      </div>
                     </div>
-                  )}
-                </article>
-              ))}
+
+                    {(d.video || d.thumbnail) && (
+                      <div className="overflow-hidden bg-[#0b0b0c] self-start">
+                        {d.video ? (
+                          <CinemaPlayer
+                            src={d.video}
+                            poster={d.thumbnail}
+                            title={d.productName}
+                            compact
+                            priority={entryIdx < 4}
+                          />
+                        ) : d.thumbnail ? (
+                          <img
+                            src={d.thumbnail}
+                            alt={d.productName}
+                            loading={entryIdx < 6 ? "eager" : "lazy"}
+                            decoding={entryIdx < 6 ? "sync" : "async"}
+                            onClick={() =>
+                              d.productSlug && setItem(d.productSlug)
+                            }
+                            className="aspect-video w-full cursor-pointer object-cover opacity-95 transition-opacity hover:opacity-100"
+                          />
+                        ) : null}
+                      </div>
+                    )}
+                  </article>
+                );
+              })}
             </div>
           </section>
         ))}

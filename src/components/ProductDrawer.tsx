@@ -103,7 +103,8 @@ export function ProductDrawer({
     .slice(0, 6);
 
   const handleCopyLink = () => {
-    navigator.clipboard.writeText(window.location.href).catch(() => {});
+    const shareUrl = `${window.location.origin}/p/${encodeURIComponent(renderedProduct.slug)}`;
+    navigator.clipboard.writeText(shareUrl).catch(() => {});
     setCopied(true);
     setTimeout(() => setCopied(false), 1800);
   };
@@ -232,6 +233,11 @@ export function ProductDrawer({
                   {formatNumber(renderedProduct.stars)}
                 </strong>{" "}
                 stars
+                {renderedProduct.live && renderedProduct.live.starDelta > 0 && (
+                  <span className="ml-1.5 text-[10px] text-white/75">
+                    +{formatNumber(renderedProduct.live.starDelta)}
+                  </span>
+                )}
               </span>
             )}
             <span>
@@ -245,9 +251,21 @@ export function ProductDrawer({
                 <strong className="font-medium text-white">
                   {formatReleaseTag(renderedProduct.latestRelease)}
                 </strong>
+                {renderedProduct.live?.hasNewRelease && (
+                  <span className="ml-1.5 border border-white/25 px-1 py-0.5 text-[9px] uppercase tracking-[0.1em] text-white/80">
+                    New
+                  </span>
+                )}
               </span>
             )}
-            <span>updated {formatShortDate(renderedProduct.pushedAt)}</span>
+            <span>
+              updated {formatShortDate(renderedProduct.pushedAt)}
+              {renderedProduct.live?.recentlyPushed && (
+                <span className="ml-1.5 text-[10px] uppercase tracking-[0.08em] text-white/70">
+                  · active
+                </span>
+              )}
+            </span>
           </div>
 
           {/* Clean action links */}

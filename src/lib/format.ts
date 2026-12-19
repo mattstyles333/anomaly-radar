@@ -60,3 +60,20 @@ export function formatReleaseTag(tag: string | null | undefined): string | null 
   }
   return stripped;
 }
+
+export function formatRelativeAge(
+  iso: string | null | undefined,
+  nowMs = Date.now(),
+): string {
+  if (!iso) return "";
+  const ts = Date.parse(iso);
+  if (Number.isNaN(ts)) return "";
+  const diffSec = Math.max(0, Math.floor((nowMs - ts) / 1000));
+  if (diffSec < 60) return "just now";
+  const mins = Math.floor(diffSec / 60);
+  if (mins < 60) return `${mins}m ago`;
+  const hrs = Math.floor(mins / 60);
+  if (hrs < 48) return `${hrs}h ago`;
+  const days = Math.floor(hrs / 24);
+  return `${days}d ago`;
+}

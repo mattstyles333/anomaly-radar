@@ -1,0 +1,218 @@
+import {
+  buildBaselineSnapshot,
+  getLiveSnapshot,
+  readCachedSnapshot,
+  runLiveSync,
+  workerCatalog,
+  type WorkerEnv,
+} from "./live";
+import {
+  renderDynamicOgSvgForPath,
+  resolveOgMeta,
+  rewriteHtmlWithOg,
+} from "./og";
+
+const LIVE_EDGE_CACHE_TTL = 300; // 5 minutes at Cloudflare edge
+
+function isHtmlPageRequest(request: Request, pathname: string): boolean {
+  if (request.method !== "GET" && request.method !== "HEAD") return false;
+  if (
+    pathname.startsWith("/api/") ||
+    pathname.startsWith("/og/") ||
+    pathname.startsWith("/assets/") ||
+    pathname.startsWith("/chunks/")
+  ) {
+    return false;
+  }
+  // Skip requests for explicit static file extensions
+  if (/\.[a-z0-9]{2,6}$/i.test(pathname) && !pathname.endsWith(".html")) {
+    return false;
+  }
+  return true;
+}
+
+async function handleApiLive(
+  request: Request,
+  env: WorkerEnv,
+  ctx: ExecutionContext,
+): Promise<Response> {
+  const url = new URL(request.url);
+  const forceRefresh = url.searchParams.get("refresh") === "1";
+
+  // Edge Cache API lookup (skip when refresh=1)
+  const cache = caches.default;
+  const cacheKey = new Request(`${url.origin}/api/live`, { method: "GET" });
+
+  if (!forceRefresh) {
+    try {
+      const cached = await cache.match(cacheKey);
+      if (cached) {
+        const hitHeaders = new Headers(cached.headers);
+        hitHeaders.set("X-Anomaly-Cache", "EDGE-HIT");
+        return new Response(cached.body, {
+          status: cached.status,
+          headers: hitHeaders,
+        });
+      }
+    } catch {
+      // Cache API may not be available in some test runners; fall through cleanly.
+    }
+  }
+
+  let snapshot;
+  let cacheState: "HIT" | "MISS" | "STALE" = "MISS";
+  try {
+    const result = await getLiveSnapshot(env, ctx, forceRefresh);
+    snapshot = result.snapshot;
+    cacheState = result.cacheState;
+  } catch {
+    snapshot = buildBaselineSnapshot();
+    cacheState = "STALE";
+  }
+
+  const response = new Response(JSON.stringify(snapshot), {
+    status: 200,
+    headers: {
+      "Content-Type": "application/json; charset=utf-8",
+      "Cache-Control": `public, max-age=${LIVE_EDGE_CACHE_TTL}, stale-while-revalidate=1800`,
+      "Access-Control-Allow-Origin": "*",
+      "X-Anomaly-Cache": `KV-${cacheState}`,
+    },
+  });
+
+  if (!forceRefresh) {
+    try {
+      ctx.waitUntil(cache.put(cacheKey, response.clone()));
+    } catch {
+      // Non-fatal
+    }
+  }
+
+  return response;
+}
+
+async function handleOgRequest(
+  request: Request,
+  url: URL,
+  env: WorkerEnv,
+): Promise<Response> {
+  const pathname = url.pathname;
+
+  // Dynamic SVG endpoint (live stars + release aware)
+  if (pathname.endsWith(".svg")) {
+    const live = await readCachedSnapshot(env);
+    const svg = renderDynamicOgSvgForPath(pathname, live);
+    if (!svg) {
+      return new Response("OG card not found", { status: 404 });
+    }
+    return new Response(svg, {
+      status: 200,
+      headers: {
+        "Content-Type": "image/svg+xml; charset=utf-8",
+        "Cache-Control": "public, max-age=1800, stale-while-revalidate=86400",
+        "X-Content-Type-Options": "nosniff",
+      },
+    });
+  }
+
+  // Pre-rendered PNG served from Static Assets, with safe PNG fallback for brand-new slugs
+  if (pathname.endsWith(".png")) {
+    const assetRes = await env.ASSETS.fetch(request);
+    const contentType = assetRes.headers.get("content-type") || "";
+    if (assetRes.ok && contentType.includes("image/png")) {
+      const headers = new Headers(assetRes.headers);
+      headers.set("Content-Type", "image/png");
+      headers.set(
+        "Cache-Control",
+        "public, max-age=86400, stale-while-revalidate=604800",
+      );
+      headers.set("X-Content-Type-Options", "nosniff");
+      return new Response(assetRes.body, { status: 200, headers });
+    }
+
+    // Fallback to pre-rendered index PNG so social crawlers never receive HTML
+    const fallbackReq = new Request(new URL("/og/page/index.png", url.origin), {
+      method: "GET",
+    });
+    const fallbackRes = await env.ASSETS.fetch(fallbackReq);
+    if (
+      fallbackRes.ok &&
+      (fallbackRes.headers.get("content-type") || "").includes("image/png")
+    ) {
+      const headers = new Headers(fallbackRes.headers);
+      headers.set("Content-Type", "image/png");
+      headers.set("Cache-Control", "public, max-age=3600");
+      return new Response(fallbackRes.body, { status: 200, headers });
+    }
+  }
+
+  return new Response("Not found", { status: 404 });
+}
+
+export default {
+  async fetch(
+    request: Request,
+    env: WorkerEnv,
+    ctx: ExecutionContext,
+  ): Promise<Response> {
+    const url = new URL(request.url);
+    const pathname = url.pathname;
+
+    if (pathname === "/api/live") {
+      return handleApiLive(request, env, ctx);
+    }
+
+    if (pathname === "/api/health") {
+      const live = await readCachedSnapshot(env);
+      return Response.json(
+        {
+          ok: true,
+          service: "anomaly-radar",
+          version: "1.1.0",
+          baselineProducts: workerCatalog.stats.indexedProducts,
+          baselineGeneratedAt: workerCatalog.generatedAt,
+          liveSyncedAt: live?.syncedAt || null,
+          sources: live?.sources || null,
+        },
+        {
+          headers: {
+            "Cache-Control": "no-store",
+          },
+        },
+      );
+    }
+
+    if (pathname.startsWith("/og/")) {
+      return handleOgRequest(request, url, env);
+    }
+
+    if (isHtmlPageRequest(request, pathname)) {
+      const indexRequest = new Request(new URL("/index.html", url.origin), {
+        method: "GET",
+        headers: request.headers,
+      });
+      const assetRes = await env.ASSETS.fetch(indexRequest);
+      if (!assetRes.ok) {
+        return assetRes;
+      }
+      const live = await readCachedSnapshot(env);
+      const meta = resolveOgMeta(url, live);
+      return rewriteHtmlWithOg(assetRes, meta);
+    }
+
+    return env.ASSETS.fetch(request);
+  },
+
+  async scheduled(
+    _controller: ScheduledController,
+    env: WorkerEnv,
+    ctx: ExecutionContext,
+  ): Promise<void> {
+    ctx.waitUntil(
+      (async () => {
+        const prev = await readCachedSnapshot(env);
+        await runLiveSync(env, prev);
+      })(),
+    );
+  },
+} satisfies ExportedHandler<WorkerEnv>;

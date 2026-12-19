@@ -10,6 +10,7 @@ import type {
   ProductItem,
   ProductStatus,
   StackLayer,
+  WorkerCatalog,
 } from "../src/data/types";
 
 const ROOT = process.cwd();
@@ -1584,7 +1585,10 @@ const totalStars = (ghData.all_repos_index || []).reduce((acc: number, r: any) =
 
 const dataset: AnomalyDataset = {
   generatedAt: new Date().toISOString(),
-  asOfDate: "2026-12-18",
+  asOfDate:
+    typeof ghData.generated_at === "string"
+      ? ghData.generated_at.slice(0, 10)
+      : "2026-12-18",
   stats: {
     totalOrgRepos: (ghData.all_repos_index || []).length || 110,
     indexedProducts: products.length,
@@ -1603,4 +1607,43 @@ const dataset: AnomalyDataset = {
 
 fs.mkdirSync(path.join(ROOT, "src/data"), { recursive: true });
 fs.writeFileSync(path.join(ROOT, "src/data/generated.json"), JSON.stringify(dataset, null, 2));
+
+const workerCatalog: WorkerCatalog = {
+  generatedAt: dataset.generatedAt,
+  asOfDate: dataset.asOfDate,
+  stats: dataset.stats,
+  products: dataset.products.map((p) => ({
+    slug: p.slug,
+    name: p.name,
+    tagline: p.tagline,
+    category: p.category,
+    status: p.status,
+    stars: p.stars,
+    forks: p.forks,
+    language: p.language,
+    latestRelease: p.latestRelease,
+    pushedAt: p.pushedAt,
+    githubUrl: p.githubUrl,
+    homepage: p.homepage,
+    heroImage: p.heroImage,
+    logo: p.logo,
+    builders: p.builders.map((b) => ({ handle: b.handle, name: b.name })),
+    stackLayer: p.stackLayer,
+  })),
+  builders: dataset.builders.map((b) => ({
+    handle: b.handle,
+    githubLogin: b.githubLogin,
+    name: b.name,
+    role: b.role,
+    bio: b.bio,
+    avatar: b.avatar,
+    productSlugs: b.productSlugs,
+    isOrg: b.isOrg,
+  })),
+};
+
+fs.writeFileSync(
+  path.join(ROOT, "src/data/workerCatalog.json"),
+  JSON.stringify(workerCatalog),
+);
 console.log("Compiled dataset:", dataset.stats);

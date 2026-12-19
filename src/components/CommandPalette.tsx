@@ -1,9 +1,19 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate } from "@tanstack/react-router";
-import { ArrowRight, Play, Search, X } from "lucide-react";
+import { ArrowRight, Filter, MessageSquare, Play, Search, Sparkles, X } from "lucide-react";
 import { ProductBrandTitle } from "./ProductBrandTitle";
-import type { AnomalyDataset, BuilderProfile, ProductItem } from "../data/types";
+import type {
+  AnomalyDataset,
+  BuilderProfile,
+  DispatchItem,
+  ProductItem,
+} from "../data/types";
 import { formatNumber } from "../lib/format";
+import {
+  matchesDispatchFacets,
+  matchesProductFacets,
+  parseSearchFacets,
+} from "../lib/searchFacets";
 
 interface CommandPaletteProps {
   open: boolean;
@@ -12,17 +22,42 @@ interface CommandPaletteProps {
   onClose: () => void;
 }
 
+type RoutePath = "/" | "/feed" | "/team" | "/media" | "/stack" | "/graph";
+
 type ResultItem =
+  | {
+      kind: "action";
+      id: string;
+      label: string;
+      hint: string;
+      run: () => void;
+    }
   | { kind: "product"; product: ProductItem }
+  | { kind: "dispatch"; dispatch: DispatchItem }
   | { kind: "builder"; builder: BuilderProfile }
-  | { kind: "route"; to: "/" | "/feed" | "/team" | "/media" | "/stack"; label: string; hint: string };
+  | {
+      kind: "route";
+      to: RoutePath;
+      label: string;
+      hint: string;
+      shortcut: string;
+    };
 
 const ROUTES: Array<Extract<ResultItem, { kind: "route" }>> = [
-  { kind: "route", to: "/", label: "Index", hint: "All 57 releases & sticky cinema plate" },
-  { kind: "route", to: "/feed", label: "Field log", hint: "170 release dispatches from X" },
-  { kind: "route", to: "/team", label: "Builders", hint: "19 founders, engineers & designers" },
-  { kind: "route", to: "/media", label: "Films & stills", hint: "11 launch films, stills & marks" },
-  { kind: "route", to: "/stack", label: "The Anomaly stack", hint: "Blood → Rune → OpenTUI → OpenCode" },
+  { kind: "route", to: "/", label: "Index", hint: "All releases & sticky cinema plate", shortcut: "g i" },
+  { kind: "route", to: "/feed", label: "Field log", hint: "170 release dispatches from X", shortcut: "g f" },
+  { kind: "route", to: "/team", label: "Builders", hint: "19 founders, engineers & designers", shortcut: "g t" },
+  { kind: "route", to: "/media", label: "Films & stills", hint: "Launch films, stills & marks", shortcut: "g m" },
+  { kind: "route", to: "/stack", label: "The Anomaly stack", hint: "Blood → Rune → OpenTUI → OpenCode", shortcut: "g s" },
+  { kind: "route", to: "/graph", label: "Constellation graph", hint: "Interactive builder × project map", shortcut: "g g" },
+];
+
+const FACET_SUGGESTIONS = [
+  "by:thdxr",
+  "cat:flagship",
+  "status:shipped",
+  "lang:rust",
+  "has:video",
 ];
 
 export function CommandPalette({
@@ -60,42 +95,120 @@ export function CommandPalette({
     [dataset.builders],
   );
 
-  const results = useMemo<ResultItem[]>(() => {
-    const q = query.trim().toLowerCase();
-    const out: ResultItem[] = [];
+  const parsed = useMemo(() => parseSearchFacets(query), [query]);
 
-    const matchedProducts = q
-      ? dataset.products
-          .filter((p) =>
-            `${p.name} ${p.slug} ${p.tagline} ${p.category} ${p.language} ${p.builders.map((b) => `${b.name} ${b.handle}`).join(" ")}`
-              .toLowerCase()
-              .includes(q),
+  const results = useMemo<ResultItem[]>(() => {
+    const out: ResultItem[] = [];
+    const hasQuery = query.trim().length > 0;
+    const hasFacets = parsed.tokens.length > 0;
+
+    // 1. Contextual Quick Filter Action when shorthand facets are entered
+    if (hasFacets) {
+      const matchedBuilder = parsed.by
+        ? humanBuilders.find(
+            (b) =>
+              b.handle.toLowerCase() === parsed.by ||
+              b.handle.toLowerCase().includes(parsed.by!),
           )
-          .slice(0, 10)
-      : dataset.products.slice(0, 8);
+        : null;
+
+      const indexSearch: Record<string, string | boolean | undefined> = {};
+      if (parsed.text) indexSearch.q = parsed.text;
+      if (parsed.cat) indexSearch.cat = parsed.cat;
+      if (matchedBuilder) indexSearch.builder = matchedBuilder.handle;
+      if (parsed.hasVideo) indexSearch.videoOnly = true;
+      if (
+        parsed.status === "new" ||
+        parsed.status === "flagship" ||
+        parsed.status === "active" ||
+        parsed.status === "experimental"
+      ) {
+        indexSearch.status = parsed.status;
+      }
+
+      out.push({
+        kind: "action",
+        id: "apply-index-facets",
+        label: `Filter Index by ${parsed.tokens.map((t) => `${t.key}:${t.value}`).join(" ")}`,
+        hint: "Jump to filtered Index view",
+        run: () => {
+          navigate({ to: "/", search: indexSearch });
+        },
+      });
+    } else if (!hasQuery) {
+      // Quick filter presets when palette opens cleanly
+      out.push(
+        {
+          kind: "action",
+          id: "preset-dec26",
+          label: "Dec '26 drops",
+          hint: "Filter Index to newest wave",
+          run: () => navigate({ to: "/", search: { status: "new" } }),
+        },
+        {
+          kind: "action",
+          id: "preset-films",
+          label: "Launch films only",
+          hint: "Filter Index to releases with video",
+          run: () => navigate({ to: "/", search: { videoOnly: true } }),
+        },
+      );
+    }
+
+    // 2. Products
+    const matchedProducts = hasQuery
+      ? dataset.products
+          .filter((p) => matchesProductFacets(p, parsed))
+          .slice(0, hasFacets ? 12 : 8)
+      : dataset.products.slice(0, 6);
 
     for (const p of matchedProducts) out.push({ kind: "product", product: p });
 
-    const matchedBuilders = q
-      ? humanBuilders
-          .filter((b) =>
-            `${b.name} ${b.handle} ${b.role} ${b.bio}`.toLowerCase().includes(q),
+    // 3. Field Dispatches (170 full-text search!)
+    if (hasQuery && (parsed.text.length >= 2 || parsed.by || parsed.hasVideo)) {
+      const matchedDispatches = dataset.dispatches
+        .filter((d) => matchesDispatchFacets(d, parsed))
+        .slice(0, 8);
+      for (const d of matchedDispatches) {
+        out.push({ kind: "dispatch", dispatch: d });
+      }
+    }
+
+    // 4. Builders
+    if (!parsed.catRaw && !parsed.lang && !parsed.status) {
+      const matchedBuilders = hasQuery
+        ? humanBuilders
+            .filter((b) => {
+              if (parsed.by) {
+                return (
+                  b.handle.toLowerCase().includes(parsed.by) ||
+                  b.name.toLowerCase().includes(parsed.by)
+                );
+              }
+              return `${b.name} ${b.handle} ${b.role} ${b.bio}`
+                .toLowerCase()
+                .includes(parsed.text);
+            })
+            .slice(0, 5)
+        : humanBuilders.slice(0, 4);
+
+      for (const b of matchedBuilders) out.push({ kind: "builder", builder: b });
+    }
+
+    // 5. Routes
+    if (!hasFacets) {
+      const matchedRoutes = hasQuery
+        ? ROUTES.filter((r) =>
+            `${r.label} ${r.hint} ${r.shortcut}`
+              .toLowerCase()
+              .includes(parsed.text),
           )
-          .slice(0, 5)
-      : humanBuilders.slice(0, 4);
-
-    for (const b of matchedBuilders) out.push({ kind: "builder", builder: b });
-
-    const matchedRoutes = q
-      ? ROUTES.filter((r) =>
-          `${r.label} ${r.hint}`.toLowerCase().includes(q),
-        )
-      : ROUTES;
-
-    for (const r of matchedRoutes) out.push(r);
+        : ROUTES;
+      for (const r of matchedRoutes) out.push(r);
+    }
 
     return out;
-  }, [query, dataset.products, humanBuilders]);
+  }, [query, parsed, dataset.products, dataset.dispatches, humanBuilders, navigate]);
 
   useEffect(() => {
     setCursor(0);
@@ -107,8 +220,22 @@ export function CommandPalette({
 
   const execute = (item: ResultItem) => {
     onClose();
-    if (item.kind === "product") {
+    if (item.kind === "action") {
+      item.run();
+    } else if (item.kind === "product") {
       onSelectProduct(item.product.slug);
+    } else if (item.kind === "dispatch") {
+      if (item.dispatch.productSlug) {
+        onSelectProduct(item.dispatch.productSlug);
+      } else {
+        navigate({
+          to: "/feed",
+          search: {
+            q: parsed.text || item.dispatch.productName,
+            builder: item.dispatch.builderHandle,
+          },
+        });
+      }
     } else if (item.kind === "builder") {
       navigate({ to: "/", search: { builder: item.builder.handle } });
     } else {
@@ -122,10 +249,10 @@ export function CommandPalette({
       if (e.key === "Escape") {
         e.preventDefault();
         onClose();
-      } else if (e.key === "ArrowDown") {
+      } else if (e.key === "ArrowDown" || (e.ctrlKey && e.key === "n")) {
         e.preventDefault();
         setCursor((c) => (results.length ? (c + 1) % results.length : 0));
-      } else if (e.key === "ArrowUp") {
+      } else if (e.key === "ArrowUp" || (e.ctrlKey && e.key === "p")) {
         e.preventDefault();
         setCursor((c) =>
           results.length ? (c - 1 + results.length) % results.length : 0,
@@ -141,10 +268,18 @@ export function CommandPalette({
 
   if (!mounted) return null;
 
+  const appendFacetToken = (token: string) => {
+    const next = query.trim() ? `${query.trim()} ${token} ` : `${token} `;
+    setQuery(next);
+    inputRef.current?.focus();
+  };
+
   return (
     <div
-      className={`fixed inset-0 z-50 flex items-start justify-center px-4 pt-[10vh] sm:pt-[13vh] transition-all duration-180 ease-out ${
-        visible ? "bg-black/75 backdrop-blur-sm opacity-100" : "pointer-events-none bg-black/0 opacity-0"
+      className={`fixed inset-0 z-50 flex items-start justify-center px-4 pt-[8vh] sm:pt-[11vh] transition-all duration-180 ease-out ${
+        visible
+          ? "bg-black/75 backdrop-blur-sm opacity-100"
+          : "pointer-events-none bg-black/0 opacity-0"
       }`}
       onClick={onClose}
     >
@@ -153,8 +288,10 @@ export function CommandPalette({
         aria-modal="true"
         aria-label="Command search"
         onClick={(e) => e.stopPropagation()}
-        className={`w-full max-w-xl overflow-hidden border border-white/[0.15] bg-[#08080a] shadow-2xl transition-all duration-180 ease-[cubic-bezier(0.16,1,0.3,1)] ${
-          visible ? "translate-y-0 scale-100 opacity-100" : "-translate-y-2 scale-[0.98] opacity-0"
+        className={`w-full max-w-2xl overflow-hidden border border-white/[0.15] bg-[#08080a] shadow-2xl transition-all duration-180 ease-[cubic-bezier(0.16,1,0.3,1)] ${
+          visible
+            ? "translate-y-0 scale-100 opacity-100"
+            : "-translate-y-2 scale-[0.98] opacity-0"
         }`}
       >
         {/* Search header */}
@@ -165,7 +302,7 @@ export function CommandPalette({
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search products, builders, films, or jump to page..."
+            placeholder="Search releases, 170 dispatches, builders — or try by:thdxr cat:flagship status:shipped"
             className="w-full bg-transparent text-sm text-white placeholder:text-white/35 focus-visible:outline-none"
           />
           {query && (
@@ -183,11 +320,46 @@ export function CommandPalette({
           </kbd>
         </div>
 
+        {/* Facet chips / syntax bar */}
+        <div className="no-scrollbar flex items-center gap-2 overflow-x-auto border-b border-white/[0.07] bg-white/[0.015] px-4 py-2 font-mono-tech text-[10px]">
+          {parsed.tokens.length > 0 ? (
+            <>
+              <span className="shrink-0 uppercase tracking-[0.1em] text-white/32">
+                Active facets:
+              </span>
+              {parsed.tokens.map((t, i) => (
+                <span
+                  key={`${t.key}-${t.value}-${i}`}
+                  className="shrink-0 border border-white/25 bg-white/[0.08] px-1.5 py-0.5 text-white/85"
+                >
+                  {t.key}:{t.value}
+                </span>
+              ))}
+            </>
+          ) : (
+            <>
+              <span className="shrink-0 uppercase tracking-[0.1em] text-white/32">
+                Facets:
+              </span>
+              {FACET_SUGGESTIONS.map((s) => (
+                <button
+                  key={s}
+                  type="button"
+                  onClick={() => appendFacetToken(s)}
+                  className="shrink-0 cursor-pointer border border-white/[0.1] px-1.5 py-0.5 text-white/48 transition-colors hover:border-white/35 hover:text-white"
+                >
+                  {s}
+                </button>
+              ))}
+            </>
+          )}
+        </div>
+
         {/* Results */}
         <div className="max-h-[58vh] overflow-y-auto py-2">
           {results.length === 0 ? (
             <div className="px-4 py-12 text-center text-xs text-white/40">
-              No matching products, builders, or views.
+              No matching releases, dispatches, builders, or views.
             </div>
           ) : (
             results.map((item, idx) => {
@@ -195,14 +367,29 @@ export function CommandPalette({
               const prevKind = idx > 0 ? results[idx - 1].kind : null;
               const showGroupLabel = prevKind !== item.kind;
               const groupLabel =
-                item.kind === "product"
-                  ? "Releases"
-                  : item.kind === "builder"
-                    ? "Builders"
-                    : "Navigation";
+                item.kind === "action"
+                  ? "Quick actions"
+                  : item.kind === "product"
+                    ? "Releases"
+                    : item.kind === "dispatch"
+                      ? "Field dispatches"
+                      : item.kind === "builder"
+                        ? "Builders"
+                        : "Navigation";
+
+              const key =
+                item.kind === "action"
+                  ? `a-${item.id}`
+                  : item.kind === "product"
+                    ? `p-${item.product.slug}`
+                    : item.kind === "dispatch"
+                      ? `d-${item.dispatch.id}`
+                      : item.kind === "builder"
+                        ? `b-${item.builder.handle}`
+                        : `r-${item.to}`;
 
               return (
-                <div key={item.kind === "product" ? `p-${item.product.slug}` : item.kind === "builder" ? `b-${item.builder.handle}` : `r-${item.to}`}>
+                <div key={key}>
                   {showGroupLabel && (
                     <div className="px-4 pt-2.5 pb-1.5 anomaly-eyebrow text-[10px] text-white/35">
                       {groupLabel}
@@ -216,10 +403,29 @@ export function CommandPalette({
                     onMouseEnter={() => setCursor(idx)}
                     onClick={() => execute(item)}
                     className={`flex w-full cursor-pointer items-center justify-between gap-3 px-4 py-2.5 text-left transition-colors ${
-                      active ? "bg-white/[0.08] text-white" : "text-white/70 hover:bg-white/[0.04]"
+                      active
+                        ? "bg-white/[0.08] text-white"
+                        : "text-white/70 hover:bg-white/[0.04]"
                     }`}
                   >
-                    {item.kind === "product" ? (
+                    {item.kind === "action" ? (
+                      <>
+                        <div className="flex min-w-0 items-center gap-2.5">
+                          {item.id === "apply-index-facets" ? (
+                            <Filter className="h-3.5 w-3.5 shrink-0 text-white/55" />
+                          ) : (
+                            <Sparkles className="h-3.5 w-3.5 shrink-0 text-white/55" />
+                          )}
+                          <span className="truncate text-sm text-white/92">
+                            {item.label}
+                          </span>
+                          <span className="hidden sm:inline truncate text-xs text-white/38">
+                            {item.hint}
+                          </span>
+                        </div>
+                        <ArrowRight className="h-3.5 w-3.5 shrink-0 text-white/35" />
+                      </>
+                    ) : item.kind === "product" ? (
                       <>
                         <div className="flex min-w-0 items-center gap-3">
                           <ProductBrandTitle
@@ -231,6 +437,11 @@ export function CommandPalette({
                           {item.product.video && (
                             <Play className="h-2.5 w-2.5 shrink-0 fill-current text-white/38" />
                           )}
+                          {item.product.live?.hasNewRelease && (
+                            <span className="font-mono-tech shrink-0 border border-white/25 px-1 py-0.2 text-[9px] uppercase text-white/75">
+                              New
+                            </span>
+                          )}
                           <span className="hidden sm:inline truncate text-xs text-white/40">
                             {item.product.tagline}
                           </span>
@@ -240,6 +451,25 @@ export function CommandPalette({
                             ? formatNumber(item.product.stars)
                             : item.product.category}
                         </span>
+                      </>
+                    ) : item.kind === "dispatch" ? (
+                      <>
+                        <div className="min-w-0 flex-1 space-y-0.5">
+                          <div className="flex items-center gap-2 font-mono-tech text-[10px] text-white/42">
+                            <MessageSquare className="h-2.5 w-2.5 shrink-0" />
+                            <span>@{item.dispatch.builderHandle}</span>
+                            <span>·</span>
+                            <span className="text-white/65">
+                              {item.dispatch.productName}
+                            </span>
+                            <span>·</span>
+                            <span>{item.dispatch.date}</span>
+                          </div>
+                          <p className="line-clamp-1 text-xs text-white/75">
+                            {item.dispatch.summary}
+                          </p>
+                        </div>
+                        <ArrowRight className="h-3.5 w-3.5 shrink-0 text-white/30" />
                       </>
                     ) : item.kind === "builder" ? (
                       <>
@@ -272,7 +502,9 @@ export function CommandPalette({
                             {item.hint}
                           </span>
                         </div>
-                        <ArrowRight className="h-3.5 w-3.5 shrink-0 text-white/35" />
+                        <kbd className="font-mono-tech shrink-0 border border-white/[0.12] px-1.5 py-0.5 text-[10px] text-white/40">
+                          {item.shortcut}
+                        </kbd>
                       </>
                     )}
                   </button>
@@ -284,8 +516,8 @@ export function CommandPalette({
 
         {/* Footer keyboard hints */}
         <div className="hidden sm:flex items-center justify-between border-t border-white/[0.08] px-4 py-2 font-mono-tech text-[10px] text-white/32">
-          <span>↑↓ navigate · ↵ open</span>
-          <span>⌘K anywhere</span>
+          <span>↑↓ navigate · ↵ open · by: cat: status: lang: has:video</span>
+          <span>? shortcuts · ⌘K anywhere</span>
         </div>
       </div>
     </div>

@@ -31,6 +31,9 @@ const ProductTable = lazy(() =>
 interface IndexPageProps {
   dataset: AnomalyDataset;
   builderMap: Map<string, BuilderProfile>;
+  isLiveSynced?: boolean;
+  syncedAgo?: string | null;
+  liveChangeCount?: number;
 }
 
 const ERA_GROUPS: Array<{
@@ -112,7 +115,13 @@ function TableLoadingSkeleton() {
   );
 }
 
-export function IndexPage({ dataset, builderMap }: IndexPageProps) {
+export function IndexPage({
+  dataset,
+  builderMap,
+  isLiveSynced,
+  syncedAgo,
+  liveChangeCount = 0,
+}: IndexPageProps) {
   const [filters, setFilters] = useQueryStates(catalogParsers);
   const [selectedItem, setItem] = useQueryState("item", itemParser);
   const searchInputRef = useRef<HTMLInputElement | null>(null);
@@ -331,7 +340,7 @@ export function IndexPage({ dataset, builderMap }: IndexPageProps) {
         setFilters({ q: "" });
         return;
       }
-      if (typing || filters.view !== "grid" || flatOrder.length === 0) return;
+      if (typing || flatOrder.length === 0) return;
 
       if (e.key === "ArrowDown" || e.key === "j") {
         e.preventDefault();
@@ -363,7 +372,8 @@ export function IndexPage({ dataset, builderMap }: IndexPageProps) {
           setPlayingInline((p) => !p);
         }
       } else if (e.key === "Enter" && activeProduct) {
-        if (document.activeElement === document.body) {
+        const activeTag = document.activeElement?.tagName;
+        if (activeTag !== "A" && activeTag !== "BUTTON") {
           e.preventDefault();
           setItem(activeProduct.slug);
         }
@@ -419,11 +429,24 @@ export function IndexPage({ dataset, builderMap }: IndexPageProps) {
           <h1 className="anomaly-display text-[clamp(2rem,4.6vw,4.1rem)] text-white">
             Looking for anomalies.
           </h1>
-          <p className="max-w-xs text-[13px] leading-relaxed text-white/48 md:text-right">
-            {dataset.stats.indexedProducts} products,{" "}
-            {dataset.stats.buildersCount} builders, and{" "}
-            {dataset.stats.videosCount} launch films tracked from @anomalyco.
-          </p>
+          <div className="max-w-xs space-y-1.5 text-[13px] leading-relaxed text-white/48 md:text-right">
+            <p>
+              {dataset.stats.indexedProducts} products,{" "}
+              {dataset.stats.buildersCount} builders, and{" "}
+              {dataset.stats.videosCount} launch films tracked from @anomalyco.
+            </p>
+            {isLiveSynced && syncedAgo && (
+              <p className="inline-flex items-center gap-1.5 font-mono-tech text-[10px] tracking-[0.06em] text-white/45 md:justify-end">
+                <span className="h-1.5 w-1.5 rounded-full bg-white/75" />
+                <span>Live synced · {syncedAgo}</span>
+                {liveChangeCount > 0 && (
+                  <span className="text-white/35">
+                    · {liveChangeCount} updated
+                  </span>
+                )}
+              </p>
+            )}
+          </div>
         </div>
       </section>
 
@@ -671,6 +694,24 @@ export function IndexPage({ dataset, builderMap }: IndexPageProps) {
                                 Film
                               </span>
                             )}
+                            {product.live?.isNewlyDiscovered && (
+                              <span className="font-mono-tech border border-white/25 px-1.5 py-0.5 text-[9px] tracking-[0.1em] uppercase text-white/80">
+                                New repo
+                              </span>
+                            )}
+                            {!product.live?.isNewlyDiscovered &&
+                              product.live?.hasNewRelease && (
+                                <span className="font-mono-tech border border-white/20 px-1.5 py-0.5 text-[9px] tracking-[0.1em] uppercase text-white/72">
+                                  New release
+                                </span>
+                              )}
+                            {!product.live?.isNewlyDiscovered &&
+                              !product.live?.hasNewRelease &&
+                              product.live?.recentlyPushed && (
+                                <span className="font-mono-tech text-[9px] tracking-[0.1em] uppercase text-white/42">
+                                  Pushed
+                                </span>
+                              )}
                           </div>
                           <p className="mt-2 line-clamp-2 sm:line-clamp-1 text-[13px] leading-snug text-white/48">
                             {product.tagline}
@@ -688,8 +729,8 @@ export function IndexPage({ dataset, builderMap }: IndexPageProps) {
                           </div>
                         </div>
 
-                        {/* Right column: stars + compact mobile thumbnail preview */}
-                        <div className="flex shrink-0 flex-col items-end gap-2 pt-[8px]">
+                        {/* Right column: stars + live star delta + compact mobile thumbnail preview */}
+                        <div className="flex shrink-0 flex-col items-end gap-1.5 pt-[8px]">
                           <div className="text-right font-mono-tech text-xs text-white/42">
                             {product.stars > 0 ? (
                               <span className={isActive ? "text-white/80" : ""}>
@@ -699,6 +740,11 @@ export function IndexPage({ dataset, builderMap }: IndexPageProps) {
                               <span className="text-white/25">—</span>
                             )}
                           </div>
+                          {product.live && product.live.starDelta > 0 && (
+                            <span className="font-mono-tech text-[10px] text-white/58">
+                              +{formatNumber(product.live.starDelta)}
+                            </span>
+                          )}
 
                           {product.heroImage && (
                             <div className="relative h-9 w-14 overflow-hidden border border-white/[0.1] bg-[#0a0a0c] md:hidden">

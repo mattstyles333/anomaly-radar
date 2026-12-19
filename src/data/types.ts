@@ -43,6 +43,111 @@ export interface ProductItem {
   highlights: string[];
   topics: string[];
   stackLayer?: string;
+  live?: ProductLiveOverlay;
+}
+
+export interface ProductLiveOverlay {
+  starDelta: number;
+  forkDelta: number;
+  hasNewRelease: boolean;
+  liveRelease?: string | null;
+  recentlyPushed: boolean;
+  isNewlyDiscovered?: boolean;
+  latestCommitMessage?: string | null;
+  latestCommitAt?: string | null;
+}
+
+export interface LiveRepoSnapshot {
+  fullName: string;
+  name: string;
+  owner: string;
+  stars: number;
+  forks: number;
+  pushedAt: string;
+  createdAt?: string;
+  description?: string | null;
+  language?: string | null;
+  homepage?: string | null;
+  htmlUrl: string;
+  latestRelease?: string | null;
+  latestReleaseAt?: string | null;
+  topics?: string[];
+  archived?: boolean;
+}
+
+export interface LiveXPost {
+  id: string;
+  handle: string;
+  text: string;
+  url: string;
+  createdAt: string;
+}
+
+export interface LiveSourceStatus {
+  state: "ok" | "cached" | "degraded" | "skipped";
+  checkedAt: string;
+  note?: string;
+  rateLimitRemaining?: number | null;
+}
+
+export interface LiveSnapshot {
+  version: 1;
+  syncedAt: string;
+  baselineGeneratedAt: string;
+  repos: Record<string, LiveRepoSnapshot>;
+  newRepos: LiveRepoSnapshot[];
+  xPosts: LiveXPost[];
+  builderActivity: Record<
+    string,
+    {
+      login: string;
+      latestPushAt: string | null;
+      latestRepo: string | null;
+      recentPushCount: number;
+    }
+  >;
+  sources: {
+    github: LiveSourceStatus;
+    x: LiveSourceStatus;
+  };
+}
+
+export interface WorkerCatalogProduct {
+  slug: string;
+  name: string;
+  tagline: string;
+  category: ProductCategory;
+  status: ProductStatus;
+  stars: number;
+  forks: number;
+  language: string;
+  latestRelease: string | null;
+  pushedAt: string;
+  githubUrl: string | null;
+  homepage: string | null;
+  heroImage: string | null;
+  logo: string | null;
+  builders: Array<{ handle: string; name: string }>;
+  stackLayer?: string;
+}
+
+export interface WorkerCatalogBuilder {
+  handle: string;
+  githubLogin: string | null;
+  name: string;
+  role: string;
+  bio: string;
+  avatar: string;
+  productSlugs: string[];
+  isOrg?: boolean;
+}
+
+export interface WorkerCatalog {
+  generatedAt: string;
+  asOfDate: string;
+  stats: AnomalyDataset["stats"];
+  products: WorkerCatalogProduct[];
+  builders: WorkerCatalogBuilder[];
 }
 
 export interface BuilderProfile {

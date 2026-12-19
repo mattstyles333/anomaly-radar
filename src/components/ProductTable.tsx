@@ -92,11 +92,19 @@ export function ProductTable({
       }),
       columnHelper.accessor("stars", {
         header: "Stars",
-        cell: (info) => (
-          <span className="font-mono-tech text-xs text-white/75">
-            {info.getValue() > 0 ? formatNumber(info.getValue()) : "—"}
-          </span>
-        ),
+        cell: (info) => {
+          const p = info.row.original;
+          return (
+            <span className="inline-flex items-center gap-1.5 font-mono-tech text-xs text-white/75">
+              <span>{info.getValue() > 0 ? formatNumber(info.getValue()) : "—"}</span>
+              {p.live && p.live.starDelta > 0 && (
+                <span className="text-[10px] text-white/50">
+                  +{formatNumber(p.live.starDelta)}
+                </span>
+              )}
+            </span>
+          );
+        },
       }),
       columnHelper.accessor("latestRelease", {
         header: "Release",

@@ -5,7 +5,10 @@ import { Search } from "lucide-react";
 interface NavbarProps {
   totalProducts: number;
   totalDispatches: number;
+  isLiveSynced?: boolean;
+  syncedAgo?: string | null;
   onOpenCommand: () => void;
+  onOpenShortcuts: () => void;
 }
 
 const NAV_LINKS = [
@@ -14,18 +17,22 @@ const NAV_LINKS = [
   { to: "/team", label: "Builders" },
   { to: "/media", label: "Films" },
   { to: "/stack", label: "Stack" },
+  { to: "/graph", label: "Graph" },
 ] as const;
 
 export function Navbar({
   totalProducts,
   totalDispatches,
+  isLiveSynced,
+  syncedAgo,
   onOpenCommand,
+  onOpenShortcuts,
 }: NavbarProps) {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const [progress, setProgress] = useState(0);
   const [scrollY, setScrollY] = useState(0);
 
-  const isIndex = pathname === "/";
+  const isIndex = pathname === "/" || pathname.startsWith("/p/");
   const scrolled = scrollY > 16;
   // On Index, reveal the navbar wordmark only once the hero monolith scrolls away
   const showBrandMark = !isIndex || scrollY > 160;
@@ -63,7 +70,7 @@ export function Navbar({
     >
       <div className="mx-auto grid h-13 max-w-[1380px] grid-cols-[1fr_auto] items-center gap-4 px-5 sm:h-14 sm:grid-cols-[1fr_auto_1fr] sm:px-8">
         {/* Left: Standalone brush wordmark — zero redundant text, choreographed with hero scroll */}
-        <div className="flex items-center">
+        <div className="flex items-center gap-3">
           <Link
             to="/"
             aria-label="Anomaly Index Home"
@@ -83,11 +90,11 @@ export function Navbar({
         </div>
 
         {/* Center: Quiet plain-text navigation */}
-        <nav aria-label="Primary" className="hidden sm:flex items-center gap-7">
+        <nav aria-label="Primary" className="hidden sm:flex items-center gap-6 lg:gap-7">
           {NAV_LINKS.map((item) => {
             const active =
               item.to === "/"
-                ? pathname === "/"
+                ? pathname === "/" || pathname.startsWith("/p/")
                 : pathname.startsWith(item.to);
             return (
               <Link
@@ -115,8 +122,18 @@ export function Navbar({
           })}
         </nav>
 
-        {/* Right: Quick Command Palette trigger + quiet external links */}
-        <div className="flex items-center justify-end gap-4 sm:gap-5 text-[12px] text-white/45">
+        {/* Right: Live sync indicator + Command Palette trigger + shortcuts + external link */}
+        <div className="flex items-center justify-end gap-3 sm:gap-4 text-[12px] text-white/45">
+          {isLiveSynced && syncedAgo && (
+            <span
+              title={`Live synced from GitHub/X (${syncedAgo})`}
+              className="hidden xl:inline-flex items-center gap-1.5 font-mono-tech text-[10px] text-white/42"
+            >
+              <span className="h-1.5 w-1.5 rounded-full bg-white/75" />
+              Live · {syncedAgo}
+            </span>
+          )}
+
           <button
             type="button"
             onClick={onOpenCommand}
@@ -130,14 +147,16 @@ export function Navbar({
             </kbd>
           </button>
 
-          <a
-            href="https://x.com/anomalyco"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden md:inline transition-colors hover:text-white"
+          <button
+            type="button"
+            onClick={onOpenShortcuts}
+            aria-label="Keyboard shortcuts (?)"
+            title="Keyboard shortcuts (?)"
+            className="hidden sm:inline-flex h-6 w-6 cursor-pointer items-center justify-center border border-white/[0.1] font-mono-tech text-[11px] text-white/40 transition-colors hover:border-white/35 hover:text-white"
           >
-            @anomalyco
-          </a>
+            ?
+          </button>
+
           <a
             href="https://anoma.ly"
             target="_blank"
@@ -156,7 +175,9 @@ export function Navbar({
       >
         {NAV_LINKS.map((item) => {
           const active =
-            item.to === "/" ? pathname === "/" : pathname.startsWith(item.to);
+            item.to === "/"
+              ? pathname === "/" || pathname.startsWith("/p/")
+              : pathname.startsWith(item.to);
           return (
             <Link
               key={item.to}

@@ -4,43 +4,44 @@ An independent, dark-deep field archive tracking everything shipped across **Ano
 
 > **Unofficial archive.** `anomaly.minpeter.com` is an independent personal project and is not affiliated with, associated with, endorsed by, or sponsored by Anomaly or OpenCode. All product names, logos, films, and trademarks belong to their respective owners.
 
-## What's Inside
+## What's Inside (v1.1)
 
-- **57 indexed releases** across Flagship, Core Stack, Native Apps, Systems & Blood, Agent Tools, Creative & Media, Dev & Infra, and Labs & Arcade
-- **19 builders** with commit attribution, X profiles, and per-builder filtering
-- **170 field dispatches** chronologically grouped with media previews
-- **11 launch films, 60+ stills, and official product wordmarks/marks** served locally via Cloudflare Workers Static Assets
-- **6-layer Anomaly Stack decoder** (`OpenTUI · Rune · Psychoscript · Blood → OpenCode → Native Apps`)
-
-## Features
-
-- Unboxed typographic **Night Ledger** + sticky **Cinema Preview Plate** with multi-frame gallery scrubbing, scroll-sync, and inline `Space`-to-play launch films
-- Global **`⌘K` Command Palette** searching products, builders, and views
-- Shareable URL state via **`nuqs`** + **`@tanstack/react-router`** + **`@tanstack/react-table`** + **`@tanstack/react-query`**
-- Responsive **Desktop / Tablet (2-column sticky)** and **Mobile (swipeable drawer + horizontal category rail)** layouts
+- **Static Baseline + Live Delta Overlay** via Cloudflare Worker (`worker/index.ts`) + Cron Trigger (`0 */6 * * *`) + KV (`LIVE_KV`) + Edge Cache API serving `/api/live` with conditional GitHub ETag caching and graceful best-effort X detection
+- **57+ indexed releases** across Flagship, Core Stack, Native Apps, Systems & Blood, Agent Tools, Creative & Media, Dev & Infra, and Labs & Arcade (plus automatic detection of newly published `@anomalyco` repos)
+- **Interactive Constellation Graph (`/graph`)** visualizing all 19 builders × 57+ releases across 6 architectural layers with 60fps Canvas rendering, Constellation & Stack Orbit modes, hover isolation, drag/zoom/pan, and instant drawer inspection
+- **Supercharged `⌘K` Command Palette & Global Keyboard Navigation**:
+  - Searches Releases, Builders, Navigation, and **all 170 Field Dispatches**
+  - Facet shorthand filters (`by:thdxr`, `cat:flagship`, `status:shipped`, `lang:rust`, `has:video`, `is:live`)
+  - Global shortcuts: `j`/`k` + `Enter`, `g i`/`g f`/`g t`/`g m`/`g s`/`g g`, `/`, and `?` cheatsheet modal
+- **Dynamic Shareable OG Cards & Meta Injection**:
+  - `HTMLRewriter` injects route/query-aware `og:*` & `twitter:*` meta tags for `/`, `/?product=<slug>`, `/p/<slug>`, `/team?builder=<handle>`, `/graph`, `/feed`, `/stack`
+  - Pre-rendered dark-deep PNG OG cards (`/og/product/:slug.png`, `/og/builder/:handle.png`, `/og/page/:page.png`) + live-aware dynamic SVG cards (`/og/product/:slug.svg`)
 
 ## Stack
 
 - **React 19** + **TypeScript** + **Vite 7** + **Tailwind CSS v4**
 - **TanStack Router / Query / Table** + **nuqs**
-- **Cloudflare Workers Static Assets** (`cloudflare.config.ts`, deployed via `cf deploy dist`)
+- **Cloudflare Workers + Static Assets + Cron + KV** (`cloudflare.config.ts`, `@cloudflare/vite-plugin`, deployed via `cf deploy`)
 
 ## Local Development
 
 ```bash
 bun install
-bun run dev
+cf dev
 ```
 
-## Build & Deploy
+## Sync, Test, Build & Deploy
 
 ```bash
+# Refresh GitHub snapshot, recompile catalog & regenerate OG PNGs
+bun run sync
+
+# Run unit tests
+bun test
+
+# Typecheck & build client + Worker bundle
 bun run build
-cf deploy dist
-```
 
-Recompile `src/data/generated.json` from `research/`:
-
-```bash
-bun run scripts/compile-data.ts
+# Deploy to anomaly.minpeter.com
+cf deploy
 ```

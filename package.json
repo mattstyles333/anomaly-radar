@@ -4,9 +4,13 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
-    "preview": "vite preview"
+    "dev": "cf dev",
+    "build": "tsc -b && cf build",
+    "preview": "vite preview",
+    "compile-data": "bun run scripts/compile-data.ts",
+    "generate-og": "bun run scripts/generate-og.ts",
+    "sync": "bun run scripts/sync-live.ts",
+    "test": "bun test"
   },
   "dependencies": {
     "@tanstack/react-query": "^5.90.0",
@@ -18,10 +22,14 @@
     "react-dom": "^19.2.0"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.2.0",
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "@resvg/resvg-js": "^2.6.2",
     "@tailwindcss/vite": "^4.1.17",
     "@types/react": "^19.2.2",
     "@types/react-dom": "^19.2.2",
     "@vitejs/plugin-react": "^5.1.4",
+    "cf": "^1.2.0",
     "tailwindcss": "^4.1.17",
     "typescript": "^5.9.3",
     "vite": "^7.2.4"
