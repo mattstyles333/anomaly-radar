@@ -12,6 +12,7 @@ interface ProductDrawerProps {
   allProducts: ProductItem[];
   builderMap: Map<string, BuilderProfile>;
   dispatches: DispatchItem[];
+  isTopMost?: boolean;
   onSelectSlug: (slug: string) => void;
   onClose: () => void;
 }
@@ -21,6 +22,7 @@ export function ProductDrawer({
   allProducts,
   builderMap,
   dispatches,
+  isTopMost = true,
   onSelectSlug,
   onClose,
 }: ProductDrawerProps) {
@@ -77,9 +79,9 @@ export function ProductDrawer({
       ? allProducts[currentIdx + 1]
       : allProducts[0] || null;
 
-  // Keyboard shortcuts: Escape closes, Left/Right steps through catalog
+  // Keyboard shortcuts: Escape closes, Left/Right steps through catalog (only when top-most overlay)
   useEffect(() => {
-    if (!product) return;
+    if (!product || !isTopMost) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
         e.preventDefault();
@@ -94,7 +96,7 @@ export function ProductDrawer({
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [product, prevProduct, nextProduct, onSelectSlug, onClose]);
+  }, [product, isTopMost, prevProduct, nextProduct, onSelectSlug, onClose]);
 
   if (!renderedProduct) return null;
 
@@ -167,10 +169,12 @@ export function ProductDrawer({
                 >
                   <ChevronLeft className="h-4 w-4" />
                 </button>
-                <span className="hidden font-mono-tech text-[10px] text-white/35 sm:inline px-1">
-                  {String(currentIdx + 1).padStart(2, "0")}/
-                  {String(allProducts.length).padStart(2, "0")}
-                </span>
+                {currentIdx >= 0 && (
+                  <span className="hidden font-mono-tech text-[10px] text-white/35 sm:inline px-1">
+                    {String(currentIdx + 1).padStart(2, "0")}/
+                    {String(allProducts.length).padStart(2, "0")}
+                  </span>
+                )}
                 <button
                   type="button"
                   onClick={() => onSelectSlug(nextProduct.slug)}
@@ -408,6 +412,7 @@ export function ProductDrawer({
                             ...prev,
                             builder: b.handle,
                             item: undefined,
+                            product: undefined,
                           }),
                         });
                       }}

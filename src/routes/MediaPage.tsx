@@ -1,10 +1,11 @@
 import { useMemo } from "react";
-import { useQueryState, useQueryStates } from "nuqs";
+import { useQueryStates } from "nuqs";
 import { Search } from "lucide-react";
 import { CinemaPlayer } from "../components/CinemaPlayer";
 import { SmoothImage } from "../components/SmoothImage";
 import type { AnomalyDataset } from "../data/types";
-import { itemParser, mediaParsers } from "../lib/urlState";
+import { useProductNav } from "../lib/productNavContext";
+import { mediaParsers } from "../lib/urlState";
 
 interface MediaPageProps {
   dataset: AnomalyDataset;
@@ -12,7 +13,7 @@ interface MediaPageProps {
 
 export function MediaPage({ dataset }: MediaPageProps) {
   const [filters, setFilters] = useQueryStates(mediaParsers);
-  const [, setItem] = useQueryState("item", itemParser);
+  const { openProduct } = useProductNav();
 
   const counts = useMemo(() => {
     const c = {
@@ -130,7 +131,7 @@ export function MediaPage({ dataset }: MediaPageProps) {
                     {v.productSlug && (
                       <button
                         type="button"
-                        onClick={() => setItem(v.productSlug)}
+                        onClick={() => openProduct(v.productSlug!)}
                         className="shrink-0 cursor-pointer text-xs text-white/55 transition-colors hover:text-white"
                       >
                         Open file
@@ -154,7 +155,7 @@ export function MediaPage({ dataset }: MediaPageProps) {
                 <button
                   key={s.id}
                   type="button"
-                  onClick={() => s.productSlug && setItem(s.productSlug)}
+                  onClick={() => s.productSlug && openProduct(s.productSlug)}
                   className="group cursor-pointer space-y-2.5 text-left"
                 >
                   <div className="aspect-[16/10] w-full overflow-hidden border border-white/[0.06] bg-[#0b0b0c]">
@@ -191,7 +192,7 @@ export function MediaPage({ dataset }: MediaPageProps) {
                 <button
                   key={m.id}
                   type="button"
-                  onClick={() => m.productSlug && setItem(m.productSlug)}
+                  onClick={() => m.productSlug && openProduct(m.productSlug)}
                   className="group flex cursor-pointer flex-col items-center gap-3 bg-[#0a0a0c] p-6 text-center transition-colors hover:bg-[#121215]"
                 >
                   <img

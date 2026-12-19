@@ -1,10 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { useQueryState, useQueryStates } from "nuqs";
+import { useQueryStates } from "nuqs";
 import { Search } from "lucide-react";
 import { CinemaPlayer } from "../components/CinemaPlayer";
 import { MinimalSelect } from "../components/MinimalSelect";
 import type { AnomalyDataset } from "../data/types";
-import { feedParsers, itemParser } from "../lib/urlState";
+import { useProductNav } from "../lib/productNavContext";
+import { feedParsers } from "../lib/urlState";
 
 interface FeedPageProps {
   dataset: AnomalyDataset;
@@ -12,7 +13,7 @@ interface FeedPageProps {
 
 export function FeedPage({ dataset }: FeedPageProps) {
   const [filters, setFilters] = useQueryStates(feedParsers);
-  const [selectedItem, setItem] = useQueryState("item", itemParser);
+  const { isOverlayOpen, openProduct } = useProductNav();
   const searchRef = useRef<HTMLInputElement | null>(null);
   const entryRefs = useRef<Map<string, HTMLElement>>(new Map());
   const [activeId, setActiveId] = useState<string | null>(null);
@@ -62,7 +63,7 @@ export function FeedPage({ dataset }: FeedPageProps) {
   // Keyboard navigation: `/` focuses filter, `j`/`k` moves active entry, `Enter` opens linked product drawer or tweet
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (selectedItem) return;
+      if (isOverlayOpen) return;
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       const tag = document.activeElement?.tagName;
       const typing =
@@ -109,7 +110,7 @@ export function FeedPage({ dataset }: FeedPageProps) {
         const target = flatDispatches.find((d) => d.id === activeId);
         if (target) {
           e.preventDefault();
-          if (target.productSlug) setItem(target.productSlug);
+          if (target.productSlug) openProduct(target.productSlug);
           else window.open(target.tweetUrl, "_blank", "noopener,noreferrer");
         }
       }
@@ -117,7 +118,7 @@ export function FeedPage({ dataset }: FeedPageProps) {
 
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [flatDispatches, activeId, selectedItem, setItem]);
+  }, [flatDispatches, activeId, isOverlayOpen, openProduct]);
 
   return (
     <div className="animate-view-enter mx-auto max-w-[1380px] px-5 sm:px-8">
@@ -255,7 +256,7 @@ export function FeedPage({ dataset }: FeedPageProps) {
                         {d.productSlug ? (
                           <button
                             type="button"
-                            onClick={() => setItem(d.productSlug)}
+                            onClick={() => openProduct(d.productSlug!)}
                             className="cursor-pointer border-b border-white/25 text-white/75 transition-colors hover:border-white hover:text-white"
                           >
                             {d.productName}
@@ -281,7 +282,7 @@ export function FeedPage({ dataset }: FeedPageProps) {
                         {d.productSlug && (
                           <button
                             type="button"
-                            onClick={() => setItem(d.productSlug)}
+                            onClick={() => openProduct(d.productSlug!)}
                             className="cursor-pointer transition-colors hover:text-white"
                           >
                             Open file
@@ -307,7 +308,7 @@ export function FeedPage({ dataset }: FeedPageProps) {
                             loading={entryIdx < 6 ? "eager" : "lazy"}
                             decoding={entryIdx < 6 ? "sync" : "async"}
                             onClick={() =>
-                              d.productSlug && setItem(d.productSlug)
+                              d.productSlug && openProduct(d.productSlug)
                             }
                             className="aspect-video w-full cursor-pointer object-cover opacity-95 transition-opacity hover:opacity-100"
                           />

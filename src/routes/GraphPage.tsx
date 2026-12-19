@@ -1,6 +1,5 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useNavigate } from "@tanstack/react-router";
-import { useQueryState } from "nuqs";
 import { ArrowUpRight, Search, X } from "lucide-react";
 import { ConstellationGraph } from "../components/ConstellationGraph";
 import { MinimalSelect } from "../components/MinimalSelect";
@@ -10,7 +9,7 @@ import {
   buildConstellationGraph,
   type GraphLayoutMode,
 } from "../lib/graphModel";
-import { itemParser } from "../lib/urlState";
+import { useProductNav } from "../lib/productNavContext";
 
 interface GraphPageProps {
   dataset: AnomalyDataset;
@@ -18,7 +17,7 @@ interface GraphPageProps {
 
 export function GraphPage({ dataset }: GraphPageProps) {
   const navigate = useNavigate();
-  const [, setItem] = useQueryState("item", itemParser);
+  const { openProduct } = useProductNav();
 
   const [layoutMode, setLayoutMode] = useState<GraphLayoutMode>("constellation");
   const [categoryFilter, setCategoryFilter] = useState<string>("all");
@@ -81,9 +80,23 @@ export function GraphPage({ dataset }: GraphPageProps) {
     return matched;
   }, [graph.nodes, visibleNodeIds, searchQuery]);
 
+  const effectiveSelectedNodeId =
+    selectedNodeId && visibleNodeIds.has(selectedNodeId)
+      ? selectedNodeId
+      : null;
+
+  useEffect(() => {
+    if (selectedNodeId && !visibleNodeIds.has(selectedNodeId)) {
+      setSelectedNodeId(null);
+    }
+  }, [selectedNodeId, visibleNodeIds]);
+
   const selectedNode = useMemo(
-    () => (selectedNodeId ? graph.nodeById.get(selectedNodeId) || null : null),
-    [graph.nodeById, selectedNodeId],
+    () =>
+      effectiveSelectedNodeId
+        ? graph.nodeById.get(effectiveSelectedNodeId) || null
+        : null,
+    [graph.nodeById, effectiveSelectedNodeId],
   );
 
   const selectedConnections = useMemo(() => {
@@ -276,11 +289,11 @@ export function GraphPage({ dataset }: GraphPageProps) {
           graph={graph}
           layoutMode={layoutMode}
           visibleNodeIds={visibleNodeIds}
-          selectedNodeId={selectedNodeId}
+          selectedNodeId={effectiveSelectedNodeId}
           searchHighlightIds={searchHighlightIds}
           showAllLabels={showAllLabels}
           onSelectNode={setSelectedNodeId}
-          onOpenProduct={(slug) => setItem(slug)}
+          onOpenProduct={(slug) => openProduct(slug)}
         />
 
         {/* Selected Node Inspector HUD */}
@@ -347,7 +360,7 @@ export function GraphPage({ dataset }: GraphPageProps) {
                 <div className="flex shrink-0 flex-wrap items-center gap-3">
                   <button
                     type="button"
-                    onClick={() => setItem(selectedNode.product!.slug)}
+                    onClick={() => openProduct(selectedNode.product!.slug)}
                     className="inline-flex cursor-pointer items-center gap-1.5 border border-white/60 bg-white px-4 py-2 text-xs font-medium text-black transition-colors hover:bg-white/90"
                   >
                     Open product file

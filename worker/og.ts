@@ -21,12 +21,51 @@ export interface ResolvedOgMeta {
   type: "website" | "article";
 }
 
+function safeDecodeURIComponent(value: string): string | null {
+  try {
+    return decodeURIComponent(value);
+  } catch {
+    return null;
+  }
+}
+
 function findProduct(slug: string | null | undefined): WorkerCatalogProduct | null {
   if (!slug) return null;
   const clean = slug.trim().toLowerCase();
   return (
     workerCatalog.products.find((p) => p.slug.toLowerCase() === clean) || null
   );
+}
+
+function findProductWithLive(
+  slug: string | null | undefined,
+  live?: LiveSnapshot | null,
+): WorkerCatalogProduct | null {
+  const staticMatch = findProduct(slug);
+  if (staticMatch) return staticMatch;
+  if (!slug || !live?.newRepos?.length) return null;
+  const clean = slug.trim().toLowerCase();
+  const liveNew = live.newRepos.find((r) => r.name.toLowerCase() === clean);
+  if (!liveNew) return null;
+  return {
+    slug: liveNew.name.toLowerCase(),
+    name: liveNew.name,
+    tagline:
+      liveNew.description ||
+      `Newly discovered public repository under @${liveNew.owner}.`,
+    category: "Labs & Arcade",
+    status: "new",
+    stars: liveNew.stars,
+    forks: liveNew.forks,
+    language: liveNew.language || "Code",
+    latestRelease: liveNew.latestRelease || null,
+    pushedAt: liveNew.pushedAt,
+    githubUrl: liveNew.htmlUrl,
+    homepage: liveNew.homepage || null,
+    heroImage: null,
+    logo: null,
+    builders: [{ handle: "anomalyco", name: "Anomaly" }],
+  };
 }
 
 function findBuilder(handle: string | null | undefined): WorkerCatalogBuilder | null {
@@ -71,10 +110,10 @@ export function resolveOgMeta(
   const queryProductSlug =
     url.searchParams.get("product") || url.searchParams.get("item");
   const productSlug = pathProductMatch?.[1]
-    ? decodeURIComponent(pathProductMatch[1])
+    ? safeDecodeURIComponent(pathProductMatch[1])
     : queryProductSlug;
 
-  const product = findProduct(productSlug);
+  const product = findProductWithLive(productSlug, live);
   if (product) {
     const liveRepo = live?.repos?.[product.slug.toLowerCase()];
     const stars = Math.max(product.stars, liveRepo?.stars ?? 0);
@@ -256,8 +295,9 @@ export function renderDynamicOgSvgForPath(
 ): string | null {
   const productMatch = pathname.match(/^\/og\/product\/([^/]+)\.svg$/i);
   if (productMatch?.[1]) {
-    const slug = decodeURIComponent(productMatch[1]);
-    const product = findProduct(slug);
+    const slug = safeDecodeURIComponent(productMatch[1]);
+    if (!slug) return null;
+    const product = findProductWithLive(slug, live);
     if (product) {
       const liveRepo = live?.repos?.[product.slug.toLowerCase()];
       return renderProductOgSvg({
@@ -266,39 +306,13 @@ export function renderDynamicOgSvgForPath(
         liveRelease: liveRepo?.latestRelease,
       });
     }
-    // Check live-discovered repos
-    const liveNew = live?.newRepos?.find(
-      (r) => r.name.toLowerCase() === slug.toLowerCase(),
-    );
-    if (liveNew) {
-      return renderProductOgSvg({
-        product: {
-          slug: liveNew.name.toLowerCase(),
-          name: liveNew.name,
-          tagline:
-            liveNew.description ||
-            `Newly discovered public repository under @${liveNew.owner}.`,
-          category: "Labs & Arcade",
-          status: "new",
-          stars: liveNew.stars,
-          forks: liveNew.forks,
-          language: liveNew.language || "Code",
-          latestRelease: liveNew.latestRelease || null,
-          pushedAt: liveNew.pushedAt,
-          githubUrl: liveNew.htmlUrl,
-          homepage: liveNew.homepage || null,
-          heroImage: null,
-          logo: null,
-          builders: [{ handle: "anomalyco", name: "Anomaly" }],
-        },
-      });
-    }
     return null;
   }
 
   const builderMatch = pathname.match(/^\/og\/builder\/([^/]+)\.svg$/i);
   if (builderMatch?.[1]) {
-    const handle = decodeURIComponent(builderMatch[1]);
+    const handle = safeDecodeURIComponent(builderMatch[1]);
+    if (!handle) return null;
     const builder = findBuilder(handle);
     if (!builder) return null;
     const productNames = builder.productSlugs

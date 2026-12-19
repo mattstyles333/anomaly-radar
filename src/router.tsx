@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ArrowUp } from "lucide-react";
 import {
   createRootRoute,
@@ -9,7 +9,7 @@ import {
   useRouterState,
 } from "@tanstack/react-router";
 import { NuqsAdapter } from "nuqs/adapters/tanstack-router";
-import { useQueryState } from "nuqs";
+import { useQueryStates } from "nuqs";
 import { CommandPalette } from "./components/CommandPalette";
 import { Footer } from "./components/Footer";
 import { Navbar } from "./components/Navbar";
@@ -17,6 +17,10 @@ import { ProductDrawer } from "./components/ProductDrawer";
 import { ShortcutsModal } from "./components/ShortcutsModal";
 import { useAnomalyDataset } from "./data/anomalyQuery";
 import type { BuilderProfile } from "./data/types";
+import {
+  ProductNavProvider,
+  safeDecodeURIComponent,
+} from "./lib/productNavContext";
 import { itemParser } from "./lib/urlState";
 import { FeedPage } from "./routes/FeedPage";
 import { GraphPage } from "./routes/GraphPage";
@@ -37,32 +41,55 @@ function RootShell() {
   const navigate = useNavigate();
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const { dataset, isLiveSynced, syncedAgo } = useAnomalyDataset();
-  const [selectedSlug, setSelectedSlug] = useQueryState("item", itemParser);
-  const [productQuerySlug, setProductQuerySlug] = useQueryState(
-    "product",
-    itemParser,
-  );
+  const [{ item: selectedSlug, product: productQuerySlug }, setProductParams] =
+    useQueryStates({
+      item: itemParser,
+      product: itemParser,
+    });
 
   // Sync /p/<slug> or /?product=<slug> seamlessly into the ProductDrawer
   const pathProductSlug = useMemo(() => {
     const m = pathname.match(/^\/p\/([^/]+)$/i);
-    return m?.[1] ? decodeURIComponent(m[1]) : null;
+    return m?.[1] ? safeDecodeURIComponent(m[1]) : null;
   }, [pathname]);
 
   const effectiveSlug = selectedSlug || productQuerySlug || pathProductSlug;
 
-  const openProduct = (slug: string) => {
-    if (productQuerySlug) setProductQuerySlug(null);
-    setSelectedSlug(slug);
-  };
+  const openProduct = useCallback(
+    (slug: string) => {
+      if (pathProductSlug !== null) {
+        navigate({
+          to: "/p/$slug",
+          params: { slug },
+          search: (prev: Record<string, unknown>) => ({
+            ...prev,
+            item: undefined,
+            product: undefined,
+          }),
+          replace: true,
+        });
+        return;
+      }
+      setProductParams({ item: slug, product: null });
+    },
+    [pathProductSlug, navigate, setProductParams],
+  );
 
-  const closeProduct = () => {
-    setSelectedSlug(null);
-    if (productQuerySlug) setProductQuerySlug(null);
-    if (pathProductSlug) {
-      navigate({ to: "/", replace: true });
+  const closeProduct = useCallback(() => {
+    if (pathProductSlug !== null) {
+      navigate({
+        to: "/",
+        search: (prev: Record<string, unknown>) => ({
+          ...prev,
+          item: undefined,
+          product: undefined,
+        }),
+        replace: true,
+      });
+      return;
     }
-  };
+    setProductParams({ item: null, product: null });
+  }, [pathProductSlug, navigate, setProductParams]);
 
   const builderMap = useMemo(() => {
     const map = new Map<string, BuilderProfile>();
@@ -161,70 +188,85 @@ function RootShell() {
       window.removeEventListener("keydown", onKey);
       clearChord();
     };
-  }, [commandOpen, shortcutsOpen, selectedProduct, navigate]);
+  }, [commandOpen, shortcutsOpen, selectedProduct, navigate, closeProduct]);
+
+  const isOverlayOpen = Boolean(selectedProduct || commandOpen || shortcutsOpen);
+  const productNavValue = useMemo(
+    () => ({
+      effectiveSlug,
+      isOverlayOpen,
+      openProduct,
+      closeProduct,
+    }),
+    [effectiveSlug, isOverlayOpen, openProduct, closeProduct],
+  );
 
   return (
-    <div className="flex min-h-screen flex-col bg-black text-white">
-      <Navbar
-        totalProducts={dataset.stats.indexedProducts}
-        totalDispatches={dataset.stats.dispatchesCount}
-        isLiveSynced={isLiveSynced}
-        syncedAgo={syncedAgo}
-        onOpenCommand={() => setCommandOpen(true)}
-        onOpenShortcuts={() => setShortcutsOpen(true)}
-      />
-      <main className="flex-1">
-        <Outlet />
-      </main>
-      <Footer />
+    <ProductNavProvider value={productNavValue}>
+      <div className="flex min-h-screen flex-col bg-black text-white">
+        <Navbar
+          totalProducts={dataset.stats.indexedProducts}
+          totalDispatches={dataset.stats.dispatchesCount}
+          isLiveSynced={isLiveSynced}
+          syncedAgo={syncedAgo}
+          onOpenCommand={() => setCommandOpen(true)}
+          onOpenShortcuts={() => setShortcutsOpen(true)}
+        />
+        <main className="flex-1">
+          <Outlet />
+        </main>
+        <Footer />
 
-      {/* Subtle chord indicator when `g` is pressed */}
-      {gChordActive && (
-        <div
-          aria-live="polite"
-          className="fixed bottom-5 left-5 z-40 border border-white/25 bg-[#08080a]/95 px-3 py-2 font-mono-tech text-[11px] text-white/80 shadow-xl backdrop-blur-md sm:bottom-7 sm:left-7"
+        {/* Subtle chord indicator when `g` is pressed */}
+        {gChordActive && (
+          <div
+            aria-live="polite"
+            className="fixed bottom-5 left-5 z-40 border border-white/25 bg-[#08080a]/95 px-3 py-2 font-mono-tech text-[11px] text-white/80 shadow-xl backdrop-blur-md sm:bottom-7 sm:left-7"
+          >
+            <span className="mr-2 border border-white/30 px-1 py-0.5 text-white">
+              g
+            </span>
+            <span className="text-white/50">
+              i Index · f Feed · t Team · m Films · s Stack · g Graph
+            </span>
+          </div>
+        )}
+
+        <button
+          type="button"
+          onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+          aria-label="Back to top"
+          className={`fixed right-5 bottom-5 z-30 flex h-9 w-9 cursor-pointer items-center justify-center border border-white/[0.16] bg-black/85 text-white/65 backdrop-blur-md transition-all duration-200 hover:border-white/50 hover:text-white sm:right-7 sm:bottom-7 ${
+            showTop && !selectedProduct && !commandOpen && !shortcutsOpen
+              ? "translate-y-0 opacity-100"
+              : "pointer-events-none translate-y-2 opacity-0"
+          }`}
         >
-          <span className="mr-2 border border-white/30 px-1 py-0.5 text-white">
-            g
-          </span>
-          <span className="text-white/50">
-            i Index · f Feed · t Team · m Films · s Stack · g Graph
-          </span>
-        </div>
-      )}
+          <ArrowUp className="h-3.5 w-3.5" />
+        </button>
 
-      <button
-        type="button"
-        onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-        aria-label="Back to top"
-        className={`fixed right-5 bottom-5 z-30 flex h-9 w-9 cursor-pointer items-center justify-center border border-white/[0.16] bg-black/85 text-white/65 backdrop-blur-md transition-all duration-200 hover:border-white/50 hover:text-white sm:right-7 sm:bottom-7 ${
-          showTop && !selectedProduct && !commandOpen && !shortcutsOpen
-            ? "translate-y-0 opacity-100"
-            : "pointer-events-none translate-y-2 opacity-0"
-        }`}
-      >
-        <ArrowUp className="h-3.5 w-3.5" />
-      </button>
-
-      <CommandPalette
-        open={commandOpen}
-        dataset={dataset}
-        onSelectProduct={(slug) => openProduct(slug)}
-        onClose={() => setCommandOpen(false)}
-      />
-      <ShortcutsModal
-        open={shortcutsOpen}
-        onClose={() => setShortcutsOpen(false)}
-      />
-      <ProductDrawer
-        product={selectedProduct}
-        allProducts={dataset.products}
-        builderMap={builderMap}
-        dispatches={dataset.dispatches}
-        onSelectSlug={(slug) => openProduct(slug)}
-        onClose={closeProduct}
-      />
-    </div>
+        <ProductDrawer
+          product={selectedProduct}
+          allProducts={dataset.products}
+          builderMap={builderMap}
+          dispatches={dataset.dispatches}
+          isTopMost={!commandOpen && !shortcutsOpen}
+          onSelectSlug={openProduct}
+          onClose={closeProduct}
+        />
+        <CommandPalette
+          open={commandOpen}
+          dataset={dataset}
+          onSelectProduct={openProduct}
+          onClose={() => setCommandOpen(false)}
+        />
+        <ShortcutsModal
+          open={shortcutsOpen}
+          isTopMost={!commandOpen}
+          onClose={() => setShortcutsOpen(false)}
+        />
+      </div>
+    </ProductNavProvider>
   );
 }
 

@@ -16,6 +16,8 @@ export const STATUS_OPTIONS = [
   "flagship",
   "active",
   "experimental",
+  "shipped",
+  "archived",
 ] as const;
 export type StatusFilter = (typeof STATUS_OPTIONS)[number];
 
@@ -40,6 +42,7 @@ export const catalogParsers = {
   sort: parseAsStringLiteral(SORT_OPTIONS).withDefault("featured"),
   view: parseAsStringLiteral(VIEW_OPTIONS).withDefault("grid"),
   videoOnly: parseAsBoolean.withDefault(false),
+  liveOnly: parseAsBoolean.withDefault(false),
 };
 
 export const feedParsers = {

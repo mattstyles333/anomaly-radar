@@ -3,7 +3,7 @@ import { parseAsString, useQueryState } from "nuqs";
 import { useNavigate } from "@tanstack/react-router";
 import type { AnomalyDataset, ProductItem } from "../data/types";
 import { formatNumber } from "../lib/format";
-import { itemParser } from "../lib/urlState";
+import { useProductNav } from "../lib/productNavContext";
 
 interface TeamPageProps {
   dataset: AnomalyDataset;
@@ -11,7 +11,7 @@ interface TeamPageProps {
 
 export function TeamPage({ dataset }: TeamPageProps) {
   const navigate = useNavigate();
-  const [selectedItem, setItem] = useQueryState("item", itemParser);
+  const { isOverlayOpen, openProduct } = useProductNav();
   const [focusedBuilder, setFocusedBuilder] = useQueryState(
     "builder",
     parseAsString,
@@ -52,7 +52,7 @@ export function TeamPage({ dataset }: TeamPageProps) {
   // j/k + Enter navigation across builder cards
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (selectedItem) return;
+      if (isOverlayOpen) return;
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       const tag = document.activeElement?.tagName;
       if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
@@ -93,7 +93,7 @@ export function TeamPage({ dataset }: TeamPageProps) {
 
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [humanBuilders, activeHandle, selectedItem, navigate]);
+  }, [humanBuilders, activeHandle, isOverlayOpen, navigate]);
 
   return (
     <div className="animate-view-enter mx-auto max-w-[1380px] px-5 sm:px-8">
@@ -186,7 +186,7 @@ export function TeamPage({ dataset }: TeamPageProps) {
                         <button
                           key={slug}
                           type="button"
-                          onClick={() => setItem(slug)}
+                          onClick={() => openProduct(slug)}
                           className="cursor-pointer border-b border-white/[0.16] pb-0.5 text-white/75 transition-colors hover:border-white hover:text-white"
                         >
                           {prod?.name || slug}

@@ -1,16 +1,15 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { useQueryState } from "nuqs";
 import { ProductBrandTitle } from "../components/ProductBrandTitle";
 import type { AnomalyDataset, ProductItem } from "../data/types";
 import { formatNumber } from "../lib/format";
-import { itemParser } from "../lib/urlState";
+import { useProductNav } from "../lib/productNavContext";
 
 interface StackPageProps {
   dataset: AnomalyDataset;
 }
 
 export function StackPage({ dataset }: StackPageProps) {
-  const [selectedItem, setItem] = useQueryState("item", itemParser);
+  const { isOverlayOpen, openProduct } = useProductNav();
   const rowRefs = useRef<Map<string, HTMLButtonElement>>(new Map());
   const [activeSlug, setActiveSlug] = useState<string | null>(null);
 
@@ -32,7 +31,7 @@ export function StackPage({ dataset }: StackPageProps) {
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (selectedItem) return;
+      if (isOverlayOpen) return;
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       const tag = document.activeElement?.tagName;
       if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
@@ -62,12 +61,12 @@ export function StackPage({ dataset }: StackPageProps) {
         const activeTag = document.activeElement?.tagName;
         if (activeTag === "A" || activeTag === "BUTTON") return;
         e.preventDefault();
-        setItem(activeSlug);
+        openProduct(activeSlug);
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [flatSlugs, activeSlug, selectedItem, setItem]);
+  }, [flatSlugs, activeSlug, isOverlayOpen, openProduct]);
 
   return (
     <div className="animate-view-enter mx-auto max-w-[1380px] px-5 sm:px-8">
@@ -125,7 +124,7 @@ export function StackPage({ dataset }: StackPageProps) {
                       type="button"
                       data-active={isActive ? "true" : "false"}
                       onMouseEnter={() => setActiveSlug(p.slug)}
-                      onClick={() => setItem(p.slug)}
+                      onClick={() => openProduct(p.slug)}
                       className="ledger-row group flex w-full cursor-pointer items-start justify-between gap-4 py-4 pr-3 pl-3 text-left"
                     >
                       <div className="min-w-0">

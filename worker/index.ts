@@ -1,6 +1,7 @@
 import {
   buildBaselineSnapshot,
   getLiveSnapshot,
+  readCachedRecord,
   readCachedSnapshot,
   runLiveSync,
   workerCatalog,
@@ -14,7 +15,7 @@ import {
 
 const LIVE_EDGE_CACHE_TTL = 300; // 5 minutes at Cloudflare edge
 
-function isHtmlPageRequest(request: Request, pathname: string): boolean {
+export function isHtmlPageRequest(request: Request, pathname: string): boolean {
   if (request.method !== "GET" && request.method !== "HEAD") return false;
   if (
     pathname.startsWith("/api/") ||
@@ -23,6 +24,10 @@ function isHtmlPageRequest(request: Request, pathname: string): boolean {
     pathname.startsWith("/chunks/")
   ) {
     return false;
+  }
+  // Product deep-links (e.g. /p/models.dev) are always SPA HTML pages even when slugs contain dots
+  if (pathname.startsWith("/p/")) {
+    return true;
   }
   // Skip requests for explicit static file extensions
   if (/\.[a-z0-9]{2,6}$/i.test(pathname) && !pathname.endsWith(".html")) {
@@ -61,6 +66,7 @@ async function handleApiLive(
 
   let snapshot;
   let cacheState: "HIT" | "MISS" | "STALE" = "MISS";
+  let usedErrorFallback = false;
   try {
     const result = await getLiveSnapshot(env, ctx, forceRefresh);
     snapshot = result.snapshot;
@@ -68,19 +74,27 @@ async function handleApiLive(
   } catch {
     snapshot = buildBaselineSnapshot();
     cacheState = "STALE";
+    usedErrorFallback = true;
   }
+
+  const isEdgeCacheable =
+    !usedErrorFallback && snapshot.sources?.github?.state !== "degraded";
 
   const response = new Response(JSON.stringify(snapshot), {
     status: 200,
     headers: {
       "Content-Type": "application/json; charset=utf-8",
-      "Cache-Control": `public, max-age=${LIVE_EDGE_CACHE_TTL}, stale-while-revalidate=1800`,
+      "Cache-Control": isEdgeCacheable
+        ? `public, max-age=${LIVE_EDGE_CACHE_TTL}, stale-while-revalidate=1800`
+        : "no-store",
       "Access-Control-Allow-Origin": "*",
       "X-Anomaly-Cache": `KV-${cacheState}`,
     },
   });
 
-  if (!forceRefresh) {
+  // Update Edge Cache on both normal reads and successful manual ?refresh=1
+  // so subsequent normal /api/live requests immediately see refreshed data.
+  if (isEdgeCacheable) {
     try {
       ctx.waitUntil(cache.put(cacheKey, response.clone()));
     } catch {
@@ -210,8 +224,8 @@ export default {
   ): Promise<void> {
     ctx.waitUntil(
       (async () => {
-        const prev = await readCachedSnapshot(env);
-        await runLiveSync(env, prev);
+        const prev = await readCachedRecord(env);
+        await runLiveSync(env, prev?.snapshot ?? null, prev?.etags ?? null);
       })(),
     );
   },

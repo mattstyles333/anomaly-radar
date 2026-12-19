@@ -8,6 +8,29 @@ import type {
 
 const RECENT_PUSH_WINDOW_MS = 1000 * 60 * 60 * 36; // 36 hours
 
+export function isLaterIso(
+  candidate: string | null | undefined,
+  current: string | null | undefined,
+): boolean {
+  if (!candidate) return false;
+  if (!current) return true;
+  const aMs = Date.parse(candidate);
+  const bMs = Date.parse(current);
+  if (!Number.isNaN(aMs) && !Number.isNaN(bMs)) {
+    return aMs > bMs;
+  }
+  return candidate > current;
+}
+
+function normalizeTweetUrl(url: string): string {
+  return url.trim().toLowerCase().replace(/\/+$/, "");
+}
+
+function extractStatusId(url: string): string | null {
+  const m = url.match(/\/status\/(\d+)/i);
+  return m?.[1] ?? null;
+}
+
 function extractRepoKey(p: ProductItem): string | null {
   if (p.githubUrl) {
     const m = p.githubUrl.match(/github\.com\/[^/]+\/([^/#?]+)/i);
@@ -76,12 +99,29 @@ export function mergeLiveSnapshot(
   const syncedMs = Date.parse(live.syncedAt) || Date.now();
   let liveChangeCount = 0;
 
+  const baselineSlugs = new Set(
+    baseline.products.map((p) => p.slug.toLowerCase()),
+  );
+  const claimedFallbackRepoKeys = new Set<string>();
   const existingSlugs = new Set<string>();
   const mergedProducts: ProductItem[] = baseline.products.map((p) => {
-    existingSlugs.add(p.slug.toLowerCase());
-    const bySlug = live.repos[p.slug.toLowerCase()];
+    const slugLower = p.slug.toLowerCase();
+    existingSlugs.add(slugLower);
+    const bySlug = live.repos[slugLower];
     const repoKey = extractRepoKey(p);
-    const liveRepo = bySlug || (repoKey ? live.repos[repoKey] : undefined);
+    let liveRepo = bySlug;
+    if (
+      !liveRepo &&
+      repoKey &&
+      repoKey !== slugLower &&
+      !baselineSlugs.has(repoKey) &&
+      !claimedFallbackRepoKeys.has(repoKey)
+    ) {
+      liveRepo = live.repos[repoKey];
+      if (liveRepo) {
+        claimedFallbackRepoKeys.add(repoKey);
+      }
+    }
     if (!liveRepo) return p;
 
     const starDelta = Math.max(0, liveRepo.stars - p.stars);
@@ -91,16 +131,16 @@ export function mergeLiveSnapshot(
       liveRepo.latestRelease &&
         liveRepo.latestRelease !== p.latestRelease,
     );
-    const nextPushedAt =
-      liveRepo.pushedAt > p.pushedAt ? liveRepo.pushedAt : p.pushedAt;
+    const hasNewerPush = isLaterIso(liveRepo.pushedAt, p.pushedAt);
+    const nextPushedAt = hasNewerPush ? liveRepo.pushedAt : p.pushedAt;
     const pushedDiff = syncedMs - Date.parse(nextPushedAt);
     const recentlyPushed =
-      liveRepo.pushedAt > p.pushedAt ||
+      hasNewerPush ||
       (!Number.isNaN(pushedDiff) &&
         pushedDiff >= 0 &&
         pushedDiff <= RECENT_PUSH_WINDOW_MS);
 
-    if (starDelta > 0 || hasNewRelease || liveRepo.pushedAt > p.pushedAt) {
+    if (starDelta > 0 || hasNewRelease || hasNewerPush) {
       liveChangeCount++;
     }
 
@@ -129,12 +169,28 @@ export function mergeLiveSnapshot(
     liveChangeCount++;
   }
 
-  // Merge any freshly fetched X posts into dispatches without duplicates
-  const existingUrls = new Set(baseline.dispatches.map((d) => d.tweetUrl));
+  // Merge any freshly fetched X posts into dispatches without duplicates (case-insensitive URL + status ID)
+  const existingUrls = new Set(
+    baseline.dispatches.map((d) => normalizeTweetUrl(d.tweetUrl)),
+  );
+  const existingStatusIds = new Set<string>();
+  for (const d of baseline.dispatches) {
+    const sid = extractStatusId(d.tweetUrl);
+    if (sid) existingStatusIds.add(sid);
+  }
+
   const extraDispatches: DispatchItem[] = [];
   for (const xp of live.xPosts || []) {
-    if (existingUrls.has(xp.url)) continue;
-    existingUrls.add(xp.url);
+    const normalizedUrl = normalizeTweetUrl(xp.url);
+    const statusId = extractStatusId(xp.url) || xp.id;
+    if (
+      existingUrls.has(normalizedUrl) ||
+      (statusId && existingStatusIds.has(statusId))
+    ) {
+      continue;
+    }
+    existingUrls.add(normalizedUrl);
+    if (statusId) existingStatusIds.add(statusId);
     const builder = baseline.builders.find(
       (b) => b.handle.toLowerCase() === xp.handle.toLowerCase(),
     );
@@ -157,7 +213,9 @@ export function mergeLiveSnapshot(
 
   const dispatches =
     extraDispatches.length > 0
-      ? [...extraDispatches, ...baseline.dispatches]
+      ? [...extraDispatches, ...baseline.dispatches].sort((a, b) =>
+          b.date > a.date ? 1 : b.date < a.date ? -1 : 0,
+        )
       : baseline.dispatches;
 
   const totalStars = Math.max(

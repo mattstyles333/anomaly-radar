@@ -70,13 +70,21 @@ function resolveProductStackLayer(
   }
   const bySlug = stackLayers.find((l) => l.productSlugs.includes(product.slug));
   if (bySlug) return bySlug.id;
-  if (product.category === "Flagship") return "flagship";
-  if (product.category === "Core Stack") return "ui";
-  if (product.category === "Systems & Blood") return "foundation";
-  if (product.category === "Agent Tools") return "runtime";
-  if (product.category === "Native Apps" || product.category === "Creative & Media")
-    return "apps";
-  return "infra";
+  let preferred = "infra";
+  if (product.category === "Flagship") preferred = "flagship";
+  else if (product.category === "Core Stack") preferred = "ui";
+  else if (product.category === "Systems & Blood") preferred = "foundation";
+  else if (product.category === "Agent Tools") preferred = "runtime";
+  else if (
+    product.category === "Native Apps" ||
+    product.category === "Creative & Media"
+  ) {
+    preferred = "apps";
+  }
+  const matchedPreferred = stackLayers.find((l) => l.id === preferred);
+  if (matchedPreferred) return matchedPreferred.id;
+  if (stackLayers.length > 0) return stackLayers[stackLayers.length - 1].id;
+  return preferred;
 }
 
 export function buildConstellationGraph(
@@ -128,26 +136,43 @@ export function buildConstellationGraph(
   });
 
   // Group products by stack layer for Orbit layout
-  const layerOrder = dataset.stackLayers.map((l) => l.id);
+  const effectiveLayers: StackLayer[] = [...dataset.stackLayers];
+  const knownLayerIds = new Set(effectiveLayers.map((l) => l.id));
   const productsByLayer = new Map<string, ProductItem[]>();
-  for (const id of layerOrder) productsByLayer.set(id, []);
+  for (const l of effectiveLayers) productsByLayer.set(l.id, []);
 
   for (const p of dataset.products) {
-    const layerId = resolveProductStackLayer(p, dataset.stackLayers);
-    if (!productsByLayer.has(layerId)) productsByLayer.set(layerId, []);
+    const layerId = resolveProductStackLayer(p, effectiveLayers);
+    if (!knownLayerIds.has(layerId)) {
+      knownLayerIds.add(layerId);
+      effectiveLayers.push({
+        id: layerId,
+        index: String(effectiveLayers.length + 1).padStart(2, "0"),
+        name: layerId.charAt(0).toUpperCase() + layerId.slice(1),
+        subtitle: "",
+        description: "",
+        productSlugs: [],
+      });
+      productsByLayer.set(layerId, []);
+    }
     productsByLayer.get(layerId)!.push(p);
   }
 
-  // Compute radial sectors for Orbit layout
+  // Compute radial sectors for Orbit layout (guaranteed total sweep <= 2π)
   const totalProducts = Math.max(1, dataset.products.length);
   const stackRings: ConstellationGraphData["stackRings"] = [];
   let cursorAngle = -Math.PI / 2;
-  const sectorGap = 0.14;
-  const availableAngle = Math.PI * 2 - sectorGap * dataset.stackLayers.length;
+  const layerCount = effectiveLayers.length;
+  const sectorGap =
+    layerCount > 1 ? Math.min(0.14, (Math.PI * 2 * 0.25) / layerCount) : 0;
+  const availableAngle = Math.max(0.1, Math.PI * 2 - sectorGap * layerCount);
+  const minSpan =
+    layerCount > 0 ? Math.min(0.28, availableAngle / layerCount) : 0;
+  const remainingAngle = Math.max(0, availableAngle - minSpan * layerCount);
 
-  for (const layer of dataset.stackLayers) {
+  for (const layer of effectiveLayers) {
     const list = productsByLayer.get(layer.id) || [];
-    const span = Math.max(0.28, (list.length / totalProducts) * availableAngle);
+    const span = minSpan + (list.length / totalProducts) * remainingAngle;
     const startAngle = cursorAngle;
     const endAngle = startAngle + span;
     const midAngle = (startAngle + endAngle) / 2;
@@ -163,7 +188,8 @@ export function buildConstellationGraph(
 
     list.forEach((p, i) => {
       const t = list.length === 1 ? 0.5 : i / (list.length - 1);
-      const a = startAngle + 0.06 + t * Math.max(0.05, span - 0.12);
+      const pad = Math.min(0.06, span * 0.2);
+      const a = startAngle + pad + t * Math.max(0, span - pad * 2);
       const stagger = i % 2 === 0 ? 355 : 418;
       const orbitX = Math.cos(a) * stagger;
       const orbitY = Math.sin(a) * stagger;

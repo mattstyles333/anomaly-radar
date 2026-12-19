@@ -12,6 +12,7 @@ import { formatNumber } from "../lib/format";
 import {
   matchesDispatchFacets,
   matchesProductFacets,
+  normalizeStatusFilter,
   parseSearchFacets,
 } from "../lib/searchFacets";
 
@@ -105,10 +106,11 @@ export function CommandPalette({
     // 1. Contextual Quick Filter Action when shorthand facets are entered
     if (hasFacets) {
       const matchedBuilder = parsed.by
-        ? humanBuilders.find(
+        ? humanBuilders.find((b) => b.handle.toLowerCase() === parsed.by) ||
+          humanBuilders.find(
             (b) =>
-              b.handle.toLowerCase() === parsed.by ||
-              b.handle.toLowerCase().includes(parsed.by!),
+              b.handle.toLowerCase().includes(parsed.by!) ||
+              b.name.toLowerCase().includes(parsed.by!),
           )
         : null;
 
@@ -116,14 +118,13 @@ export function CommandPalette({
       if (parsed.text) indexSearch.q = parsed.text;
       if (parsed.cat) indexSearch.cat = parsed.cat;
       if (matchedBuilder) indexSearch.builder = matchedBuilder.handle;
+      else if (parsed.by) indexSearch.builder = parsed.by;
+      if (parsed.lang) indexSearch.lang = parsed.lang;
       if (parsed.hasVideo) indexSearch.videoOnly = true;
-      if (
-        parsed.status === "new" ||
-        parsed.status === "flagship" ||
-        parsed.status === "active" ||
-        parsed.status === "experimental"
-      ) {
-        indexSearch.status = parsed.status;
+      if (parsed.isLive) indexSearch.liveOnly = true;
+      const normalizedStatus = normalizeStatusFilter(parsed.status);
+      if (normalizedStatus) {
+        indexSearch.status = normalizedStatus;
       }
 
       out.push({
@@ -210,13 +211,16 @@ export function CommandPalette({
     return out;
   }, [query, parsed, dataset.products, dataset.dispatches, humanBuilders, navigate]);
 
+  const safeCursor =
+    results.length > 0 ? Math.min(cursor, results.length - 1) : 0;
+
   useEffect(() => {
     setCursor(0);
   }, [query]);
 
   useEffect(() => {
-    itemRefs.current[cursor]?.scrollIntoView({ block: "nearest" });
-  }, [cursor]);
+    itemRefs.current[safeCursor]?.scrollIntoView({ block: "nearest" });
+  }, [safeCursor]);
 
   const execute = (item: ResultItem) => {
     onClose();
@@ -257,14 +261,14 @@ export function CommandPalette({
         setCursor((c) =>
           results.length ? (c - 1 + results.length) % results.length : 0,
         );
-      } else if (e.key === "Enter" && results[cursor]) {
+      } else if (e.key === "Enter" && results[safeCursor]) {
         e.preventDefault();
-        execute(results[cursor]);
+        execute(results[safeCursor]);
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [open, results, cursor]);
+  }, [open, results, safeCursor]);
 
   if (!mounted) return null;
 
@@ -276,7 +280,7 @@ export function CommandPalette({
 
   return (
     <div
-      className={`fixed inset-0 z-50 flex items-start justify-center px-4 pt-[8vh] sm:pt-[11vh] transition-all duration-180 ease-out ${
+      className={`fixed inset-0 z-[60] flex items-start justify-center px-4 pt-[8vh] sm:pt-[11vh] transition-all duration-180 ease-out ${
         visible
           ? "bg-black/75 backdrop-blur-sm opacity-100"
           : "pointer-events-none bg-black/0 opacity-0"
@@ -363,7 +367,7 @@ export function CommandPalette({
             </div>
           ) : (
             results.map((item, idx) => {
-              const active = idx === cursor;
+              const active = idx === safeCursor;
               const prevKind = idx > 0 ? results[idx - 1].kind : null;
               const showGroupLabel = prevKind !== item.kind;
               const groupLabel =

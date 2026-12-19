@@ -7,7 +7,7 @@ import {
   useRef,
   useState,
 } from "react";
-import { useQueryState, useQueryStates } from "nuqs";
+import { useQueryStates } from "nuqs";
 import { Play, Search, X } from "lucide-react";
 import { CinemaPlayer } from "../components/CinemaPlayer";
 import { MinimalSelect } from "../components/MinimalSelect";
@@ -20,7 +20,14 @@ import {
   formatReleaseTag,
   formatShortDate,
 } from "../lib/format";
-import { catalogParsers, itemParser } from "../lib/urlState";
+import { useProductNav } from "../lib/productNavContext";
+import {
+  isProductLive,
+  matchesFreeTextWords,
+  matchesLanguageFacet,
+  matchesStatusFacet,
+} from "../lib/searchFacets";
+import { catalogParsers } from "../lib/urlState";
 
 const ProductTable = lazy(() =>
   import("../components/ProductTable").then((m) => ({
@@ -123,7 +130,7 @@ export function IndexPage({
   liveChangeCount = 0,
 }: IndexPageProps) {
   const [filters, setFilters] = useQueryStates(catalogParsers);
-  const [selectedItem, setItem] = useQueryState("item", itemParser);
+  const { isOverlayOpen, openProduct } = useProductNav();
   const searchInputRef = useRef<HTMLInputElement | null>(null);
   const rowRefs = useRef<Map<string, HTMLButtonElement>>(new Map());
   const suppressScrollSyncUntil = useRef<number>(0);
@@ -132,30 +139,46 @@ export function IndexPage({
   const [playingInline, setPlayingInline] = useState(false);
   const [plateFrameIdx, setPlateFrameIdx] = useState(0);
 
-  useEffect(() => {
-    setPlayingInline(false);
-    setPlateFrameIdx(0);
-  }, [activeSlug]);
-
   const humanBuilders = useMemo(
     () => dataset.builders.filter((b) => !b.isOrg && b.productSlugs.length > 0),
     [dataset.builders],
   );
 
+  const knownBuilderHandles = useMemo(
+    () => new Set(humanBuilders.map((b) => b.handle.toLowerCase())),
+    [humanBuilders],
+  );
+
   const filteredProducts = useMemo(() => {
     const q = filters.q.trim().toLowerCase();
+    const builderFilter = filters.builder.trim().toLowerCase();
+    const exactBuilderMatch =
+      builderFilter !== "all" && knownBuilderHandles.has(builderFilter);
+
     const list = dataset.products.filter((p) => {
       if (filters.cat !== "all" && p.category !== filters.cat) return false;
-      if (filters.status !== "all" && p.status !== filters.status) return false;
-      if (filters.lang !== "all" && p.language !== filters.lang) return false;
-      if (filters.videoOnly && !p.video) return false;
       if (
-        filters.builder !== "all" &&
-        !p.builders.some(
-          (b) => b.handle.toLowerCase() === filters.builder.toLowerCase(),
-        )
+        filters.status !== "all" &&
+        !matchesStatusFacet(p.status, filters.status)
       ) {
         return false;
+      }
+      if (
+        filters.lang !== "all" &&
+        !matchesLanguageFacet(p.language, filters.lang)
+      ) {
+        return false;
+      }
+      if (filters.videoOnly && !p.video) return false;
+      if (filters.liveOnly && !isProductLive(p)) return false;
+      if (builderFilter !== "all") {
+        const matched = p.builders.some((b) =>
+          exactBuilderMatch
+            ? b.handle.toLowerCase() === builderFilter
+            : b.handle.toLowerCase().includes(builderFilter) ||
+              b.name.toLowerCase().includes(builderFilter),
+        );
+        if (!matched) return false;
       }
       if (q) {
         const hay = [
@@ -170,7 +193,7 @@ export function IndexPage({
         ]
           .join(" ")
           .toLowerCase();
-        if (!hay.includes(q)) return false;
+        if (!matchesFreeTextWords(hay, q)) return false;
       }
       return true;
     });
@@ -184,7 +207,7 @@ export function IndexPage({
       sorted.sort((a, b) => a.name.localeCompare(b.name));
     }
     return sorted;
-  }, [dataset.products, filters]);
+  }, [dataset.products, filters, knownBuilderHandles]);
 
   const hasActiveFilters =
     filters.q !== "" ||
@@ -193,6 +216,7 @@ export function IndexPage({
     filters.lang !== "all" ||
     filters.status !== "all" ||
     filters.videoOnly ||
+    filters.liveOnly ||
     filters.sort !== "featured";
 
   // Keep active preview synced to visible list
@@ -200,6 +224,13 @@ export function IndexPage({
     const found = filteredProducts.find((p) => p.slug === activeSlug);
     return found || filteredProducts[0] || dataset.products[0];
   }, [filteredProducts, activeSlug, dataset.products]);
+
+  // Reset inline playback & scrubber frame whenever the *displayed* product changes
+  // (including when filtering falls back from activeSlug to filteredProducts[0])
+  useEffect(() => {
+    setPlayingInline(false);
+    setPlateFrameIdx(0);
+  }, [activeProduct?.slug]);
 
   // Grouped ledger sections when viewing unfiltered default ledger
   const groupedSections = useMemo(() => {
@@ -328,7 +359,7 @@ export function IndexPage({
   // Keyboard shortcuts: `/` focuses search, ArrowUp/Down (or j/k) glides through ledger + scrolls row into view
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (selectedItem) return; // Let ProductDrawer own arrow/esc keys while open
+      if (isOverlayOpen) return; // Let ProductDrawer / modals own arrow/enter/esc keys while open
       const tag = document.activeElement?.tagName;
       const typing = tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT";
       if (e.key === "/" && !typing) {
@@ -375,13 +406,13 @@ export function IndexPage({
         const activeTag = document.activeElement?.tagName;
         if (activeTag !== "A" && activeTag !== "BUTTON") {
           e.preventDefault();
-          setItem(activeProduct.slug);
+          openProduct(activeProduct.slug);
         }
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [flatOrder, activeProduct, filters.view, filters.q, selectedItem, setFilters, setItem]);
+  }, [flatOrder, activeProduct, filters.view, filters.q, isOverlayOpen, setFilters, openProduct]);
 
   const resetAll = () => {
     setFilters({
@@ -391,6 +422,7 @@ export function IndexPage({
       lang: "all",
       status: "all",
       videoOnly: false,
+      liveOnly: false,
       sort: "featured",
     });
   };
@@ -641,7 +673,7 @@ export function IndexPage({
             <ProductTable
               products={filteredProducts}
               builderMap={builderMap}
-              onSelect={(slug) => setItem(slug)}
+              onSelect={(slug) => openProduct(slug)}
             />
           </Suspense>
         </div>
@@ -677,7 +709,7 @@ export function IndexPage({
                         onFocus={() => setActiveSlug(product.slug)}
                         onClick={() => {
                           setActiveSlug(product.slug);
-                          setItem(product.slug);
+                          openProduct(product.slug);
                         }}
                         className="ledger-row group flex w-full cursor-pointer items-start justify-between gap-4 py-[18px] pr-3 pl-3 text-left"
                       >
@@ -779,7 +811,10 @@ export function IndexPage({
                 ),
               ),
             ).slice(0, 6);
-            const currentStill = frames[plateFrameIdx] || activeProduct.heroImage;
+            const safePlateFrameIdx =
+              frames.length > 0 ? Math.min(plateFrameIdx, frames.length - 1) : 0;
+            const currentStill =
+              frames[safePlateFrameIdx] || activeProduct.heroImage;
             const invertLightCard = currentStill?.endsWith("/opentui.png");
 
             return (
@@ -860,7 +895,8 @@ export function IndexPage({
                           </button>
                         )}
                         {frames.map((frameUrl, fIdx) => {
-                          const selected = !playingInline && plateFrameIdx === fIdx;
+                          const selected =
+                            !playingInline && safePlateFrameIdx === fIdx;
                           return (
                             <button
                               key={frameUrl}
@@ -969,7 +1005,7 @@ export function IndexPage({
                     <div className="flex flex-wrap items-center gap-5">
                       <button
                         type="button"
-                        onClick={() => setItem(activeProduct.slug)}
+                        onClick={() => openProduct(activeProduct.slug)}
                         className="cursor-pointer border-b border-white/45 pb-0.5 text-white transition-colors hover:border-white"
                       >
                         Open full file

@@ -3,6 +3,7 @@ import { X } from "lucide-react";
 
 interface ShortcutsModalProps {
   open: boolean;
+  isTopMost?: boolean;
   onClose: () => void;
 }
 
@@ -44,9 +45,13 @@ const GROUPS: Array<{
   },
 ];
 
-export function ShortcutsModal({ open, onClose }: ShortcutsModalProps) {
+export function ShortcutsModal({
+  open,
+  isTopMost = true,
+  onClose,
+}: ShortcutsModalProps) {
   useEffect(() => {
-    if (!open) return;
+    if (!open || !isTopMost) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
         e.preventDefault();
@@ -55,13 +60,13 @@ export function ShortcutsModal({ open, onClose }: ShortcutsModalProps) {
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [open, onClose]);
+  }, [open, isTopMost, onClose]);
 
   if (!open) return null;
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 px-4 backdrop-blur-sm"
+      className="fixed inset-0 z-[60] flex items-center justify-center bg-black/80 px-4 backdrop-blur-sm"
       onClick={onClose}
     >
       <div

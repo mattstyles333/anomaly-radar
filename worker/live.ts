@@ -15,10 +15,30 @@ export interface WorkerEnv {
 }
 
 const KV_SNAPSHOT_KEY = "live:snapshot:v1";
-const KV_ETAGS_KEY = "live:etags:v1";
 const SNAPSHOT_TTL_SECONDS = 60 * 60 * 24 * 14; // 14 days retention
 const STALE_AFTER_MS = 1000 * 60 * 60 * 6; // 6 hours
+const DEGRADED_STALE_AFTER_MS = 1000 * 60 * 5; // 5 minutes for degraded snapshots
 const MANUAL_REFRESH_COOLDOWN_MS = 1000 * 60 * 5; // 5 minutes
+
+interface StoredLiveRecord {
+  version: 2;
+  snapshot: LiveSnapshot;
+  etags: ETagMap;
+}
+
+function isLaterIso(
+  a: string | null | undefined,
+  b: string | null | undefined,
+): boolean {
+  if (!a) return false;
+  if (!b) return true;
+  const ta = Date.parse(a);
+  const tb = Date.parse(b);
+  if (!Number.isNaN(ta) && !Number.isNaN(tb)) return ta > tb;
+  return a > b;
+}
+
+let inFlightSync: Promise<LiveSnapshot> | null = null;
 
 const RELEASE_WATCH_REPOS: Array<{ owner: string; repo: string }> = [
   { owner: "anomalyco", repo: "opencode" },
@@ -308,6 +328,22 @@ export function buildBaselineSnapshot(): LiveSnapshot {
 export async function runLiveSync(
   env: WorkerEnv,
   previous?: LiveSnapshot | null,
+  previousEtags?: ETagMap | null,
+): Promise<LiveSnapshot> {
+  if (inFlightSync) {
+    return inFlightSync;
+  }
+  const run = executeLiveSync(env, previous, previousEtags).finally(() => {
+    inFlightSync = null;
+  });
+  inFlightSync = run;
+  return run;
+}
+
+async function executeLiveSync(
+  env: WorkerEnv,
+  previous?: LiveSnapshot | null,
+  previousEtags?: ETagMap | null,
 ): Promise<LiveSnapshot> {
   const nowIso = new Date().toISOString();
   const base = previous || buildBaselineSnapshot();
@@ -316,21 +352,19 @@ export async function runLiveSync(
     ...base.builderActivity,
   };
 
-  let etags: ETagMap = {};
-  if (env.LIVE_KV) {
-    try {
-      const saved = await env.LIVE_KV.get<ETagMap>(KV_ETAGS_KEY, "json");
-      if (saved && typeof saved === "object") etags = saved;
-    } catch {
-      etags = {};
-    }
-  }
+  // Only reuse ETags that were co-located with `previous` snapshot so a 304
+  // can never pair a newer ETag with a stale or missing base snapshot.
+  const etags: ETagMap =
+    previous && previousEtags && typeof previousEtags === "object"
+      ? { ...previousEtags }
+      : {};
 
   let githubOkCount = 0;
   let githubCachedCount = 0;
   let githubErrorNote: string | undefined;
   let latestRateLimit: number | null = null;
   const discoveredNew: LiveRepoSnapshot[] = [];
+  const droppedNewKeys = new Set<string>();
 
   // 1. Fetch @anomalyco org repos (page 1 & page 2 if 100 returned)
   const orgPage1Url =
@@ -371,17 +405,22 @@ export async function runLiveSync(
   }
 
   for (const r of allOrgRepos) {
-    if (r.private) continue;
     const key = r.name.toLowerCase();
+    if (r.private) {
+      droppedNewKeys.add(key);
+      continue;
+    }
     const mapped = toLiveRepo(r, repos[key]);
     repos[key] = mapped;
+
+    if (r.fork || r.archived || r.name.startsWith(".")) {
+      droppedNewKeys.add(key);
+      continue;
+    }
 
     // Detect newly shipped public repos not in baseline catalog
     if (
       !KNOWN_SLUGS.has(key) &&
-      !r.fork &&
-      !r.archived &&
-      !r.name.startsWith(".") &&
       (r.stargazers_count >= 5 ||
         Date.parse(r.created_at || "") >= Date.parse(workerCatalog.generatedAt) - 1000 * 60 * 60 * 24 * 3)
     ) {
@@ -471,7 +510,8 @@ export async function runLiveSync(
                 latestRelease: tag,
                 latestReleaseAt: updatedTag?.[1] || repos[key].latestReleaseAt,
                 pushedAt:
-                  updatedTag?.[1] && updatedTag[1] > repos[key].pushedAt
+                  updatedTag?.[1] &&
+                  isLaterIso(updatedTag[1], repos[key].pushedAt)
                     ? updatedTag[1]
                     : repos[key].pushedAt,
               };
@@ -514,18 +554,22 @@ export async function runLiveSync(
   // 5. Best-effort public X feed check
   const xResult = await fetchBestEffortXPosts(base.xPosts || []);
 
-  // Merge newly discovered repos (prefer freshly fetched, keep previous if 304)
+  // Merge newly discovered repos (prefer freshly fetched, prune archived/forked/private)
   const newReposMap = new Map<string, LiveRepoSnapshot>();
   for (const prevNew of base.newRepos || []) {
-    if (!KNOWN_SLUGS.has(prevNew.name.toLowerCase())) {
-      newReposMap.set(prevNew.name.toLowerCase(), repos[prevNew.name.toLowerCase()] || prevNew);
-    }
+    const key = prevNew.name.toLowerCase();
+    if (KNOWN_SLUGS.has(key) || droppedNewKeys.has(key)) continue;
+    const latest = repos[key] || prevNew;
+    if (latest.archived) continue;
+    newReposMap.set(key, latest);
   }
   for (const fresh of discoveredNew) {
-    newReposMap.set(fresh.name.toLowerCase(), fresh);
+    if (!fresh.archived) {
+      newReposMap.set(fresh.name.toLowerCase(), fresh);
+    }
   }
   const newRepos = Array.from(newReposMap.values())
-    .sort((a, b) => b.pushedAt.localeCompare(a.pushedAt))
+    .sort((a, b) => (isLaterIso(b.pushedAt, a.pushedAt) ? 1 : isLaterIso(a.pushedAt, b.pushedAt) ? -1 : 0))
     .slice(0, 12);
 
   const githubState: LiveSnapshot["sources"]["github"]["state"] =
@@ -565,31 +609,92 @@ export async function runLiveSync(
     },
   };
 
-  if (env.LIVE_KV) {
-    await Promise.allSettled([
-      env.LIVE_KV.put(KV_SNAPSHOT_KEY, JSON.stringify(snapshot), {
-        expirationTtl: SNAPSHOT_TTL_SECONDS,
-      }),
-      env.LIVE_KV.put(KV_ETAGS_KEY, JSON.stringify(etags), {
-        expirationTtl: SNAPSHOT_TTL_SECONDS,
-      }),
-    ]);
+  // Never pin a cold-start degraded fallback into KV — allow immediate retry once upstream recovers
+  const isColdStartDegraded = !previous && githubState === "degraded";
+
+  if (env.LIVE_KV && !isColdStartDegraded) {
+    // Re-check latest KV record right before writing to prevent concurrent regression
+    const latestRecord = await readCachedRecord(env);
+    if (
+      latestRecord &&
+      isLaterIso(latestRecord.snapshot.syncedAt, base.syncedAt)
+    ) {
+      // Another worker committed a newer snapshot since we read `base`.
+      // If we didn't fetch fresh 200 data, never overwrite the newer snapshot.
+      if (githubOkCount === 0) {
+        return latestRecord.snapshot;
+      }
+      // Monotonically preserve any newer stars/forks/pushedAt from the concurrent winner
+      for (const [k, latestRepo] of Object.entries(latestRecord.snapshot.repos)) {
+        const cur = snapshot.repos[k];
+        if (!cur) {
+          snapshot.repos[k] = latestRepo;
+        } else {
+          snapshot.repos[k] = {
+            ...cur,
+            stars: Math.max(cur.stars, latestRepo.stars),
+            forks: Math.max(cur.forks, latestRepo.forks),
+            pushedAt: isLaterIso(latestRepo.pushedAt, cur.pushedAt)
+              ? latestRepo.pushedAt
+              : cur.pushedAt,
+            latestRelease: cur.latestRelease || latestRepo.latestRelease,
+            latestReleaseAt: cur.latestReleaseAt || latestRepo.latestReleaseAt,
+          };
+        }
+      }
+    }
+
+    const record: StoredLiveRecord = {
+      version: 2,
+      snapshot,
+      etags,
+    };
+    await env.LIVE_KV.put(KV_SNAPSHOT_KEY, JSON.stringify(record), {
+      expirationTtl: SNAPSHOT_TTL_SECONDS,
+    });
   }
 
   return snapshot;
 }
 
-export async function readCachedSnapshot(
+export async function readCachedRecord(
   env: WorkerEnv,
-): Promise<LiveSnapshot | null> {
+): Promise<{ snapshot: LiveSnapshot; etags: ETagMap } | null> {
   if (!env.LIVE_KV) return null;
   try {
-    const raw = await env.LIVE_KV.get<LiveSnapshot>(KV_SNAPSHOT_KEY, "json");
-    if (raw && raw.version === 1 && raw.repos) return raw;
+    const raw = await env.LIVE_KV.get<StoredLiveRecord | LiveSnapshot>(
+      KV_SNAPSHOT_KEY,
+      "json",
+    );
+    if (!raw) return null;
+    if (
+      raw.version === 2 &&
+      "snapshot" in raw &&
+      raw.snapshot &&
+      raw.snapshot.version === 1 &&
+      raw.snapshot.repos
+    ) {
+      return {
+        snapshot: raw.snapshot,
+        etags:
+          raw.etags && typeof raw.etags === "object" ? raw.etags : {},
+      };
+    }
+    if (raw.version === 1 && "repos" in raw && raw.repos) {
+      // Legacy unbundled v1 KV entry: safely start with empty ETags
+      return { snapshot: raw, etags: {} };
+    }
   } catch {
     return null;
   }
   return null;
+}
+
+export async function readCachedSnapshot(
+  env: WorkerEnv,
+): Promise<LiveSnapshot | null> {
+  const record = await readCachedRecord(env);
+  return record?.snapshot ?? null;
 }
 
 export async function getLiveSnapshot(
@@ -597,28 +702,34 @@ export async function getLiveSnapshot(
   ctx?: ExecutionContext,
   forceRefresh = false,
 ): Promise<{ snapshot: LiveSnapshot; cacheState: "HIT" | "MISS" | "STALE" }> {
-  const cached = await readCachedSnapshot(env);
+  const cachedRecord = await readCachedRecord(env);
 
-  if (!cached) {
-    const fresh = await runLiveSync(env, null);
+  if (!cachedRecord) {
+    const fresh = await runLiveSync(env, null, null);
     return { snapshot: fresh, cacheState: "MISS" };
   }
 
+  const { snapshot: cached, etags: cachedEtags } = cachedRecord;
   const ageMs = Date.now() - Date.parse(cached.syncedAt);
   const canManualRefresh =
     forceRefresh && (Number.isNaN(ageMs) || ageMs > MANUAL_REFRESH_COOLDOWN_MS);
 
   if (canManualRefresh) {
-    const fresh = await runLiveSync(env, cached);
+    const fresh = await runLiveSync(env, cached, cachedEtags);
     return { snapshot: fresh, cacheState: "MISS" };
   }
 
-  if (Number.isNaN(ageMs) || ageMs > STALE_AFTER_MS) {
+  const effectiveStaleMs =
+    cached.sources?.github?.state === "degraded"
+      ? DEGRADED_STALE_AFTER_MS
+      : STALE_AFTER_MS;
+
+  if (Number.isNaN(ageMs) || ageMs > effectiveStaleMs) {
     if (ctx) {
-      ctx.waitUntil(runLiveSync(env, cached));
+      ctx.waitUntil(runLiveSync(env, cached, cachedEtags));
       return { snapshot: cached, cacheState: "STALE" };
     }
-    const fresh = await runLiveSync(env, cached);
+    const fresh = await runLiveSync(env, cached, cachedEtags);
     return { snapshot: fresh, cacheState: "MISS" };
   }
 
