@@ -6,6 +6,7 @@ import {
   createRouter,
   Outlet,
   useNavigate,
+  useRouter,
   useRouterState,
 } from "@tanstack/react-router";
 import { NuqsAdapter } from "nuqs/adapters/tanstack-router";
@@ -17,6 +18,11 @@ import { ProductDrawer } from "./components/ProductDrawer";
 import { ShortcutsModal } from "./components/ShortcutsModal";
 import { useAnomalyDataset } from "./data/anomalyQuery";
 import type { BuilderProfile } from "./data/types";
+import {
+  canPopTrackedDrawerEntry,
+  decideProductCloseMode,
+  decideProductOpenMode,
+} from "./lib/productHistory";
 import {
   ProductNavProvider,
   safeDecodeURIComponent,
@@ -38,6 +44,7 @@ function isTypingTarget(el: Element | null): boolean {
 }
 
 function RootShell() {
+  const router = useRouter();
   const navigate = useNavigate();
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const { dataset, isLiveSynced, syncedAgo } = useAnomalyDataset();
@@ -54,13 +61,29 @@ function RootShell() {
   }, [pathname]);
 
   const effectiveSlug = selectedSlug || productQuerySlug || pathProductSlug;
+  const pushedDrawerOriginRef = useRef<{
+    index: number;
+    pathname: string;
+  } | null>(null);
+
+  useEffect(() => {
+    if (!effectiveSlug) {
+      pushedDrawerOriginRef.current = null;
+    }
+  }, [effectiveSlug]);
 
   const openProduct = useCallback(
     (slug: string) => {
-      if (pathProductSlug !== null) {
+      const mode = decideProductOpenMode({
+        slug,
+        currentPathSlug: pathProductSlug,
+        currentEffectiveSlug: effectiveSlug,
+      });
+
+      if (mode.kind === "path-replace") {
         navigate({
           to: "/p/$slug",
-          params: { slug },
+          params: { slug: mode.slug },
           search: (prev: Record<string, unknown>) => ({
             ...prev,
             item: undefined,
@@ -70,13 +93,45 @@ function RootShell() {
         });
         return;
       }
-      setProductParams({ item: slug, product: null });
+
+      if (mode.kind === "query-push") {
+        const currentIndex = router.history.location.state.__TSR_index ?? 0;
+        pushedDrawerOriginRef.current = {
+          index: currentIndex,
+          pathname,
+        };
+        setProductParams(
+          { item: mode.slug, product: null },
+          { history: "push", scroll: false },
+        );
+        return;
+      }
+
+      setProductParams(
+        { item: mode.slug, product: null },
+        { history: "replace", scroll: false },
+      );
     },
-    [pathProductSlug, navigate, setProductParams],
+    [pathProductSlug, effectiveSlug, pathname, router, navigate, setProductParams],
   );
 
   const closeProduct = useCallback(() => {
-    if (pathProductSlug !== null) {
+    const origin = pushedDrawerOriginRef.current;
+    const currentIndex = router.history.location.state.__TSR_index ?? null;
+    const canPop = canPopTrackedDrawerEntry({
+      pushedFromIndex: origin?.index ?? null,
+      currentHistoryIndex: currentIndex,
+      pushedPathname: origin?.pathname ?? null,
+      currentPathname: pathname,
+    });
+    const mode = decideProductCloseMode({
+      currentPathSlug: pathProductSlug,
+      canPopDrawerHistory: canPop,
+    });
+
+    pushedDrawerOriginRef.current = null;
+
+    if (mode.kind === "path-to-index") {
       navigate({
         to: "/",
         search: (prev: Record<string, unknown>) => ({
@@ -88,8 +143,17 @@ function RootShell() {
       });
       return;
     }
-    setProductParams({ item: null, product: null });
-  }, [pathProductSlug, navigate, setProductParams]);
+
+    if (mode.kind === "history-back") {
+      router.history.back();
+      return;
+    }
+
+    setProductParams(
+      { item: null, product: null },
+      { history: "replace", scroll: false },
+    );
+  }, [pathProductSlug, pathname, router, navigate, setProductParams]);
 
   const builderMap = useMemo(() => {
     const map = new Map<string, BuilderProfile>();
@@ -166,8 +230,15 @@ function RootShell() {
         if (map[k]) {
           e.preventDefault();
           clearChord();
-          if (selectedProduct) closeProduct();
-          navigate({ to: map[k] });
+          pushedDrawerOriginRef.current = null;
+          navigate({
+            to: map[k],
+            search: (prev: Record<string, unknown>) => ({
+              ...prev,
+              item: undefined,
+              product: undefined,
+            }),
+          });
           return;
         }
         clearChord();

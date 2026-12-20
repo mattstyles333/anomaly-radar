@@ -15,9 +15,12 @@ const dataset = rawDataset as AnomalyDataset;
 describe("v1.1 live delta merge", () => {
   test("overlays stars, new releases, new repos, and deduplicated X posts", () => {
     const opencode = dataset.products.find((p) => p.slug === "opencode")!;
+    const laterPush = new Date(
+      Math.max(Date.parse(opencode.pushedAt), Date.now()) + 3_600_000,
+    ).toISOString();
     const mockLive: LiveSnapshot = {
       version: 1,
-      syncedAt: "2026-12-19T12:00:00.000Z",
+      syncedAt: laterPush,
       baselineGeneratedAt: dataset.generatedAt,
       repos: {
         opencode: {
@@ -26,7 +29,7 @@ describe("v1.1 live delta merge", () => {
           owner: "anomalyco",
           stars: opencode.stars + 420,
           forks: opencode.forks + 15,
-          pushedAt: "2026-12-19T11:30:00.000Z",
+          pushedAt: laterPush,
           htmlUrl: "https://github.com/anomalyco/opencode",
           latestRelease: "v9.9.9-live",
         },

@@ -405,7 +405,6 @@ export function ProductDrawer({
                       key={b.handle}
                       type="button"
                       onClick={() => {
-                        onClose();
                         navigate({
                           to: "/",
                           search: (prev: Record<string, unknown>) => ({
