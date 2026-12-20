@@ -14,11 +14,26 @@ export interface Release {
 
 const noise = /^(?:chore(?:\([^)]*\))?!?:|(?:build\()?deps\b|bump\b|(?:update|upgrade)[ds]? (?:@|dependencies|deps\b|version\b|\S+ (?:from |to )v?\d)|version bump|v?\d+\.\d+\.\d+$)|\b(?:dependabot|renovate)\[bot\]/i;
 
+const genericSections = new Set([
+  "whats changed", "changes", "changelog", "improvements", "enhancements", "features",
+  "new features", "fixes", "bug fixes", "bugfixes", "performance", "other", "misc",
+  "miscellaneous", "chores", "maintenance", "dependencies", "documentation", "docs",
+  "breaking changes", "new contributors", "full changelog", "contributors", "highlights",
+  "notes", "release notes", "summary", "install", "installation", "downloads", "assets",
+]);
+
+function sectionName(text: string) {
+  return text.toLowerCase().replace(/:[\w+-]+:/g, " ").replace(/['’]/g, "")
+    .replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+}
+
 function children(parent: SignalEvent, body: string, repo: Repo, handles: Map<string, string>) {
   const events: SignalEvent[] = [];
   let section = "";
+  let skipContributors = false;
   let position = 0;
   function emit(raw: string, heading: boolean) {
+    // Count even folded lines: curation references the original Markdown positions.
     position++;
     const refs = new Set<string>();
     const people = new Set<string>();
@@ -32,7 +47,13 @@ function children(parent: SignalEvent, body: string, repo: Repo, handles: Map<st
       .replace(/\s+in\s*$/, "")
       .replace(/\(\s*[, ]*\)/g, "")
       .replace(/\s+/g, " ").trim();
-    if (heading) section = text;
+    if (heading) {
+      section = text;
+      const name = sectionName(text);
+      skipContributors = name === "new contributors" || name === "contributors";
+      if (genericSections.has(name)) return "";
+    } else if (skipContributors) return "";
+    if (/^full changelog(?:\s*:|$|\s+https?:)/i.test(text)) return "";
     // Earlier numbers may refer to issues; GitHub appends the merge PR last.
     const trailing = text.match(/\(#(\d+)\)$/);
     if (!refs.size && trailing) refs.add(`${repo.html_url}/pull/${trailing[1]}`);
