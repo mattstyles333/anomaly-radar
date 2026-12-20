@@ -1,39 +1,33 @@
 {
   "handle": "brendonovich",
   "name": "Brendan Allan",
-  "oneLine": "Across the loading window, progress display and server move, Allan gives the desktop app a way to follow database upgrades during startup.",
+  "oneLine": "Allan’s desktop work separates two decisions: what survives a crash and what shuts down when the user quits.",
   "principles": [
     {
-      "id": "startup-progress",
-      "claim": "Let the opening screen report what the background service is actually doing during a long upgrade.",
-      "quote": "Adds logic for tracking sqlite migration progress in Desktop by reading stdout (works by intercepting the CommandEvent stream and emitting Tauri events)",
-      "topic": "design",
-      "whenThen": "When startup depends on a slow upgrade, have the app listen for progress from the service doing the work.",
+      "id": "crash-and-quit",
+      "claim": "Let a helper crash without taking down the app, but make it quit when the app closes.",
+      "quote": "Server crashes won't bring down the entire app",
+      "topic": "quality",
+      "whenThen": "When a desktop app starts a private helper, run it separately but give the app responsibility for stopping it.",
       "sources": [
-        {
-          "url": "https://github.com/anomalyco/opencode/pull/13294",
-          "title": "desktop: sqlite migration progress bar",
-          "date": "2026-02-12",
-          "kind": "github"
-        },
-        {
-          "url": "https://github.com/anomalyco/opencode/pull/12176",
-          "title": "desktop: add loading window and restructure rust",
-          "date": "2026-02-04",
-          "kind": "github"
-        },
         {
           "url": "https://github.com/anomalyco/opencode/pull/25962",
           "title": "feat(desktop): move server to utilityProcess",
           "date": "2026-05-06",
+          "kind": "github"
+        },
+        {
+          "url": "https://github.com/anomalyco/opencode/pull/8153",
+          "title": "feat(desktop): Tie desktop & CLI to the same Windows JobObject",
+          "date": "2026-01-13",
           "kind": "github"
         }
       ]
     }
   ],
   "antiPatterns": [
-    "Leaving the opening screen to guess how far a background upgrade has got."
+    "Treating a helper that can run separately as one that should outlive the app."
   ],
-  "tryThis": "Start the app with an old database copy. Match each change on the loading screen to a progress message from the service.",
+  "tryThis": "In a development build, stop the helper and check the window stays open. Relaunch, quit normally and check the helper is gone.",
   "updatedAt": "2026-12-20"
 }
