@@ -461,7 +461,7 @@ export function CommandPalette({
                             </span>
                           )}
                           <span className="hidden sm:inline truncate text-xs text-white/40">
-                            {item.product.tagline}
+                            {item.product.why || item.product.tagline}
                           </span>
                         </div>
                         <span className="font-mono-tech shrink-0 text-[11px] text-white/38">

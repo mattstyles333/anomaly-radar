@@ -216,17 +216,38 @@ export function ProductDrawer({
         <div className="space-y-8 p-5 pb-12 sm:p-8">
           {/* Title & essence */}
           <div className="space-y-3.5">
-            <h2 className="flex items-center">
+            <h2 className="flex items-center gap-3">
               <ProductBrandTitle
                 product={renderedProduct}
                 size="lg"
                 active
                 eager
               />
+              {renderedProduct.academyRank != null && (
+                <span className="font-mono-tech border border-[var(--rule)] px-1.5 py-0.5 text-xs text-[var(--ink-secondary)]">
+                  #{renderedProduct.academyRank}
+                </span>
+              )}
             </h2>
             <p className="text-[15px] leading-relaxed text-white/68">
               {renderedProduct.tagline}
             </p>
+            {(renderedProduct.why || renderedProduct.steal) && (
+              <div className="grid gap-4 border-t border-[var(--rule)] pt-4 text-sm leading-relaxed text-[var(--ink-secondary)]">
+                {renderedProduct.why && (
+                  <div className="grid gap-1">
+                    <h3 className="anomaly-eyebrow">Why it matters</h3>
+                    <p>{renderedProduct.why}</p>
+                  </div>
+                )}
+                {renderedProduct.steal && (
+                  <div className="grid gap-1">
+                    <h3 className="anomaly-eyebrow">Steal this</h3>
+                    <p>{renderedProduct.steal}</p>
+                  </div>
+                )}
+              </div>
+            )}
           </div>
 
           {/* Quiet inline facts (no KPI boxes) */}

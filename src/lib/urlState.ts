@@ -4,7 +4,7 @@ import {
   parseAsStringLiteral,
 } from "nuqs";
 
-export const SORT_OPTIONS = ["featured", "stars", "recent", "name"] as const;
+export const SORT_OPTIONS = ["featured", "stars", "recent", "name", "rank"] as const;
 export type SortOption = (typeof SORT_OPTIONS)[number];
 
 export const VIEW_OPTIONS = ["grid", "table"] as const;
