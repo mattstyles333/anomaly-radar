@@ -35,10 +35,10 @@
     },
     {
       "id": "library-first",
-      "claim": "Build the tool as a library. The command people type is just one way to use it.",
+      "claim": "Build the tool so other apps can use it directly. The command people type is just one way in.",
       "quote": "everything is structured as a library with a thin cli around it",
       "topic": "tools",
-      "whenThen": "When building a command, make its main action callable from another app without running the command or reading its printed output.",
+      "whenThen": "When adding a command, let another app do the same job without having to type the command or interpret the text it prints.",
       "sources": [
         { "url": "https://x.com/thdxr/status/2133237900926140579", "title": "Dax on making every command embeddable", "date": "2026-12-16", "kind": "x" }
       ]
