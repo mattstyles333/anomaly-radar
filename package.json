@@ -11,6 +11,7 @@
     "compile-data": "bun run scripts/compile-data.ts",
     "generate-og": "bun run scripts/generate-og.ts",
     "sync": "bun run scripts/sync-live.ts",
+    "sync-signal": "bun run scripts/sync-signal.ts",
     "test": "bun test"
   },
   "dependencies": {
