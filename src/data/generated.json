@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-20T12:07:22.152Z",
+  "generatedAt": "2026-12-20T12:25:01.973Z",
   "asOfDate": "2026-12-20",
   "stats": {
     "totalOrgRepos": 110,
-    "indexedProducts": 84,
+    "indexedProducts": 66,
     "totalStars": 345014,
     "buildersCount": 20,
-    "dispatchesCount": 187,
-    "localAssetsCount": 157,
+    "dispatchesCount": 189,
+    "localAssetsCount": 151,
     "videosCount": 11
   },
   "products": [
@@ -49,6 +49,10 @@
           "handle": "thdxr",
           "name": "Dax Raad",
           "commits": 3226
+        },
+        {
+          "handle": "arvsrn",
+          "name": "Aarav Sareen"
         }
       ],
       "wordmark": "/assets/wordmarks/opencode.svg",
@@ -233,6 +237,10 @@
           "handle": "LukeParkerDev",
           "name": "Luke Parker",
           "commits": 74
+        },
+        {
+          "handle": "Neriousy",
+          "name": "Filip Hejmowski"
         }
       ],
       "wordmark": null,
@@ -267,47 +275,6 @@
         "whisper"
       ],
       "stackLayer": "apps"
-    },
-    {
-      "slug": "opencode-dynamic-context-pruning",
-      "name": "OpenCode DCP",
-      "tagline": "Dynamic context pruning plugin for OpenCode (4.6k+ stars) that cuts token burn automatically.",
-      "description": "Created by Dan Smolsky (@DanielSmolsky / Tarquinen), OpenCode Dynamic Context Pruning (DCP) intelligently manages and prunes stale tool outputs and conversation context inside OpenCode to dramatically reduce token usage and latency.",
-      "category": "Agent Tools",
-      "status": "active",
-      "featured": true,
-      "stars": 4619,
-      "forks": 297,
-      "language": "TypeScript",
-      "license": "AGPL-3.0",
-      "latestRelease": null,
-      "pushedAt": "2026-12-03T00:14:26Z",
-      "createdAt": "2025-11-20T01:51:43Z",
-      "homepage": "https://www.npmjs.com/package/@tarquinen/opencode-dcp",
-      "githubUrl": "https://github.com/Tarquinen/opencode-dynamic-context-pruning",
-      "xUrl": "https://x.com/DanielSmolsky",
-      "builders": [
-        {
-          "handle": "Tarquinen",
-          "name": "Dan Smolsky"
-        }
-      ],
-      "wordmark": null,
-      "logo": "/assets/logos/opencode.png",
-      "heroImage": null,
-      "gallery": [],
-      "video": null,
-      "highlights": [
-        "4,619+ GitHub stars — one of the most widely adopted OpenCode plugins in the ecosystem",
-        "Automatically prunes redundant conversation history to lower token cost and keep context sharp"
-      ],
-      "topics": [
-        "opencode",
-        "plugin",
-        "context",
-        "tokens"
-      ],
-      "stackLayer": "runtime"
     },
     {
       "slug": "blood",
@@ -517,50 +484,6 @@
       "stackLayer": "ui"
     },
     {
-      "slug": "scrawl",
-      "name": "Scrawl",
-      "tagline": "Show a coding agent a problem: record screen, voice, and live drawing markup into one compact bundle.",
-      "description": "Built in Rust by Kit Langton (@kitlangton), Scrawl lets you draw directly on your screen while speaking and recording, packaging annotated frames and transcript into a compact agent-ready bundle for OpenCode or any coding agent.",
-      "category": "Agent Tools",
-      "status": "active",
-      "featured": true,
-      "stars": 1053,
-      "forks": 109,
-      "language": "Rust",
-      "license": "MIT",
-      "latestRelease": null,
-      "pushedAt": "2026-12-12T03:12:59Z",
-      "createdAt": "2026-10-14T23:21:44Z",
-      "homepage": "https://scrawl.kitlangton.com",
-      "githubUrl": "https://github.com/kitlangton/scrawl",
-      "xUrl": "https://x.com/kitlangton",
-      "builders": [
-        {
-          "handle": "kitlangton",
-          "name": "Kit Langton"
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": "/assets/products/scrawl.png",
-      "gallery": [
-        "/assets/products/scrawl.png"
-      ],
-      "video": null,
-      "highlights": [
-        "1,053+ GitHub stars · native Rust macOS app for visually explaining bugs to coding agents",
-        "Combines screen recording, live freehand markup, and voice into a single agent prompt bundle"
-      ],
-      "topics": [
-        "rust",
-        "macos",
-        "opencode",
-        "screen-recording",
-        "ai-agents"
-      ],
-      "stackLayer": "apps"
-    },
-    {
       "slug": "darkline",
       "name": "Darkline",
       "tagline": "100% free, open-source native PDF viewer & editor across macOS, Linux, Windows, Web & MCP.",
@@ -660,51 +583,6 @@
       ],
       "topics": [],
       "stackLayer": "runtime"
-    },
-    {
-      "slug": "sidetone",
-      "name": "Sidetone (formerly Hark)",
-      "tagline": "Free iPhone notifications, Apple Critical Alerts paging, agent approvals, Live Activities & mini apps via CLI + MCP.",
-      "description": "Built by Ryan Vogel (@ryanvogel), Sidetone (formerly Hark) gives developers and AI agents instant iPhone notifications, bypass-DND Apple Critical Alerts on-call paging, one-tap agent approvals, Lock Screen Live Activities, and private signed-in mini apps.",
-      "category": "Native Apps",
-      "status": "active",
-      "featured": true,
-      "stars": 262,
-      "forks": 30,
-      "language": "TypeScript",
-      "license": "MIT",
-      "latestRelease": "App Store",
-      "pushedAt": "2026-12-17T04:02:56Z",
-      "createdAt": "2026-07-23T22:45:56Z",
-      "homepage": "https://sidetone.page",
-      "githubUrl": "https://github.com/R44VC0RP/sidetone",
-      "xUrl": "https://x.com/ryanvogel/status/2129738632080625754",
-      "builders": [
-        {
-          "handle": "ryanvogel",
-          "name": "Ryan Vogel"
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": "/assets/products/sidetone.png",
-      "gallery": [
-        "/assets/products/sidetone.png"
-      ],
-      "video": null,
-      "highlights": [
-        "262+ stars · free iOS app (formerly Hark; hark.fyi redirects to sidetone.page)",
-        "Supports Apple Critical Alerts on-call paging, Live Activities, and interactive agent approvals",
-        "Ships with webhooks, CLI, and built-in MCP server for OpenCode & coding agents"
-      ],
-      "topics": [
-        "ios",
-        "notifications",
-        "on-call",
-        "mcp",
-        "ai-agents"
-      ],
-      "stackLayer": "apps"
     },
     {
       "slug": "blackout",
@@ -1055,10 +933,11 @@
           "name": "Alan Rice"
         }
       ],
-      "wordmark": "/assets/wordmarks/opencode.svg",
+      "wordmark": null,
       "logo": "/assets/logos/opencode.png",
-      "heroImage": "/assets/demos/opencode-go.jpg",
+      "heroImage": "/assets/products/opencode-console.png",
       "gallery": [
+        "/assets/products/opencode-console.png",
         "/assets/demos/opencode-go.jpg"
       ],
       "video": null,
@@ -1276,6 +1155,10 @@
           "handle": "adamhearn",
           "name": "Adam Hearn",
           "commits": 57
+        },
+        {
+          "handle": "arvsrn",
+          "name": "Aarav Sareen"
         }
       ],
       "wordmark": null,
@@ -1508,46 +1391,6 @@
       ],
       "topics": [],
       "stackLayer": "infra"
-    },
-    {
-      "slug": "dashsplat",
-      "name": "DashSplat",
-      "tagline": "Turn Tesla 6-camera dashcam footage into a drivable 3D Gaussian splat world with a 1 cm road atlas.",
-      "description": "Built by Ryan Vogel (@ryanvogel), DashSplat reconstructs multi-camera vehicle dashcam footage into an orbitable, drivable 3D Gaussian splat environment complete with a 1 cm road atlas, tracked vehicles, and diffusion-repaired chase camera views.",
-      "category": "Labs & Arcade",
-      "status": "active",
-      "stars": 459,
-      "forks": 77,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "latestRelease": null,
-      "pushedAt": "2026-11-22T21:13:32Z",
-      "createdAt": "2026-11-22T21:13:18Z",
-      "homepage": null,
-      "githubUrl": "https://github.com/R44VC0RP/dashsplat",
-      "xUrl": "https://x.com/ryanvogel",
-      "builders": [
-        {
-          "handle": "ryanvogel",
-          "name": "Ryan Vogel"
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": null,
-      "gallery": [],
-      "video": null,
-      "highlights": [
-        "459+ GitHub stars · converts 6-camera Tesla dashcam clips into interactive 3D Gaussian splats",
-        "Generates a 1 cm precision road atlas, tracked vehicle trajectories, and repaired chase views"
-      ],
-      "topics": [
-        "gaussian-splatting",
-        "3d",
-        "computer-vision",
-        "dashcam"
-      ],
-      "stackLayer": "labs"
     },
     {
       "slug": "terminal-control",
@@ -2051,48 +1894,6 @@
       "stackLayer": "infra"
     },
     {
-      "slug": "opencode-native-preview",
-      "name": "OpenCode Native CLI",
-      "tagline": "Native Rust terminal client preview builds for OpenCode with instant startup and tiny memory footprint.",
-      "description": "Preview distribution of Simon Klee's (@simonklee) 1:1 native Rust CLI/TUI rewrite for OpenCode — delivering instant startup times and minimal RAM usage alongside OpenTUI.",
-      "category": "Native Apps",
-      "status": "active",
-      "stars": 116,
-      "forks": 5,
-      "language": "Rust",
-      "license": null,
-      "latestRelease": "Preview",
-      "pushedAt": "2026-12-07T11:15:48Z",
-      "createdAt": "2026-11-12T08:50:58Z",
-      "homepage": null,
-      "githubUrl": "https://github.com/simonklee/opencode-native-preview",
-      "xUrl": "https://x.com/simonklee",
-      "builders": [
-        {
-          "handle": "simonklee",
-          "name": "Simon Klee"
-        }
-      ],
-      "wordmark": null,
-      "logo": "/assets/logos/opencode.png",
-      "heroImage": "/assets/products/opencode-terminal.webp",
-      "gallery": [
-        "/assets/products/opencode-terminal.webp"
-      ],
-      "video": "/assets/videos/opencode-native-tui.mp4",
-      "highlights": [
-        "116+ stars · native Rust OpenCode CLI/TUI preview builds by OpenTUI lead @simonklee",
-        "Instant startup and fraction-of-the-memory runtime compared to JS CLI builds"
-      ],
-      "topics": [
-        "opencode",
-        "rust",
-        "tui",
-        "cli"
-      ],
-      "stackLayer": "flagship"
-    },
-    {
       "slug": "opencode-mobile",
       "name": "OpenCode Mobile",
       "tagline": "Native iOS & Android apps for approving and driving OpenCode sessions from your pocket.",
@@ -2185,49 +1986,6 @@
       "stackLayer": "ui"
     },
     {
-      "slug": "sceneify",
-      "name": "Sceneify",
-      "tagline": "Configure and control OBS Studio from type-safe, Effect-native TypeScript — with a CLI to export existing scenes.",
-      "description": "Built by Brendan Allan (@brendonovich), Sceneify lets developers declare OBS Studio scenes and sources in type-safe Effect-native TypeScript, sync configurations cleanly with OBS, control sources via typed runtime handles, and export existing OBS setups directly into code.",
-      "category": "Creative & Media",
-      "status": "new",
-      "stars": 95,
-      "forks": 4,
-      "language": "TypeScript",
-      "license": "MIT",
-      "latestRelease": null,
-      "pushedAt": "2026-12-18T17:55:32Z",
-      "createdAt": "2021-09-11T16:34:34Z",
-      "homepage": "https://sceneify.brendonovich.dev",
-      "githubUrl": "https://github.com/Brendonovich/sceneify",
-      "xUrl": "https://x.com/brendonovich/status/2133985238867190082",
-      "builders": [
-        {
-          "handle": "brendonovich",
-          "name": "Brendan Allan"
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": "/assets/products/sceneify.jpg",
-      "gallery": [
-        "/assets/products/sceneify.jpg"
-      ],
-      "video": null,
-      "highlights": [
-        "95+ stars · rebuilt with a type-safe, Effect-native TypeScript API (Dec 18, 2026)",
-        "Syncs declarative TS scene configs with OBS Studio and exposes live runtime handles",
-        "Includes CLI to export existing OBS Studio scenes straight to TypeScript code"
-      ],
-      "topics": [
-        "obs",
-        "typescript",
-        "effect",
-        "streaming"
-      ],
-      "stackLayer": "apps"
-    },
-    {
       "slug": "thorn",
       "name": "Thorn",
       "tagline": "A package manager and build system with JavaScript recipes, written in Blood.",
@@ -2262,48 +2020,6 @@
       ],
       "topics": [],
       "stackLayer": "foundation"
-    },
-    {
-      "slug": "openeval",
-      "name": "OpenEval",
-      "tagline": "Typed prompt-and-judge SDK, CLI, and visual evidence viewer for AI agent evaluations.",
-      "description": "Created by Luke Parker (@LukeParkerDev), OpenEval provides a strongly-typed TypeScript SDK, CLI runner, and visual evidence viewer for systematically grading coding agents and LLM workflows.",
-      "category": "Agent Tools",
-      "status": "active",
-      "stars": 79,
-      "forks": 1,
-      "language": "TypeScript",
-      "license": "MIT",
-      "latestRelease": null,
-      "pushedAt": "2026-10-05T01:21:33Z",
-      "createdAt": "2026-09-11T10:03:31Z",
-      "homepage": "https://openev.al",
-      "githubUrl": "https://github.com/Hona/openeval",
-      "xUrl": "https://x.com/LukeParkerDev",
-      "builders": [
-        {
-          "handle": "LukeParkerDev",
-          "name": "Luke Parker"
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": "/assets/products/openeval.png",
-      "gallery": [
-        "/assets/products/openeval.png"
-      ],
-      "video": null,
-      "highlights": [
-        "79+ stars · typed prompt-and-judge eval harness with CLI and interactive evidence viewer",
-        "Built by Rune & OpenCode Desktop architect Luke Parker (@LukeParkerDev)"
-      ],
-      "topics": [
-        "evals",
-        "agents",
-        "typescript",
-        "testing"
-      ],
-      "stackLayer": "runtime"
     },
     {
       "slug": "opencode-drive",
@@ -2446,88 +2162,6 @@
       "stackLayer": "ui"
     },
     {
-      "slug": "skulk",
-      "name": "Skulk",
-      "tagline": "Your agent sleeps. The event wakes it — durable timers and event triggers for OpenCode sessions.",
-      "description": "Built by Kit Langton (@kitlangton), Skulk schedules durable launchd-backed timers and event triggers that automatically wake up paused OpenCode sessions when a condition or deadline fires.",
-      "category": "Agent Tools",
-      "status": "active",
-      "stars": 31,
-      "forks": 3,
-      "language": "TypeScript",
-      "license": "MIT",
-      "latestRelease": null,
-      "pushedAt": "2026-10-13T23:39:31Z",
-      "createdAt": "2026-10-11T04:16:30Z",
-      "homepage": "https://skulk.kitlangton.com",
-      "githubUrl": "https://github.com/kitlangton/skulk",
-      "xUrl": "https://x.com/kitlangton",
-      "builders": [
-        {
-          "handle": "kitlangton",
-          "name": "Kit Langton"
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": "/assets/products/skulk.png",
-      "gallery": [
-        "/assets/products/skulk.png"
-      ],
-      "video": null,
-      "highlights": [
-        "Durable OS-level timers and event triggers that resume OpenCode sessions automatically",
-        "Designed for long-running async workflows without polling loops"
-      ],
-      "topics": [
-        "opencode",
-        "agents",
-        "cli",
-        "launchd"
-      ],
-      "stackLayer": "runtime"
-    },
-    {
-      "slug": "opencode-browser",
-      "name": "opencode-browser",
-      "tagline": "Embedded Chromium browser workspace rendered directly inside OpenCode TUI & OpenTUI.",
-      "description": "Built by Filip Hejmowski (@Neriousy), opencode-browser (with opentui-browser) embeds a live interactive Chromium browser directly inside terminal sessions powered by OpenTUI and OpenCode.",
-      "category": "Agent Tools",
-      "status": "active",
-      "stars": 30,
-      "forks": 0,
-      "language": "TypeScript",
-      "license": "MIT",
-      "latestRelease": null,
-      "pushedAt": "2026-08-01T18:21:38Z",
-      "createdAt": "2026-07-31T19:20:42Z",
-      "homepage": null,
-      "githubUrl": "https://github.com/neriousy/opencode-browser",
-      "xUrl": "https://x.com/Neriousy",
-      "builders": [
-        {
-          "handle": "Neriousy",
-          "name": "Filip Hejmowski"
-        }
-      ],
-      "wordmark": null,
-      "logo": "/assets/logos/opentui.svg",
-      "heroImage": null,
-      "gallery": [],
-      "video": null,
-      "highlights": [
-        "30+ stars · renders an interactive Chromium browser directly inside OpenCode TUI & OpenTUI",
-        "Enables terminal-native web inspection alongside coding agent sessions"
-      ],
-      "topics": [
-        "opencode",
-        "opentui",
-        "browser",
-        "tui"
-      ],
-      "stackLayer": "runtime"
-    },
-    {
       "slug": "clip",
       "name": "Clip",
       "tagline": "Double-tap ⌃ to record your macOS screen, trim, crop and paste instantly — a native Rune app.",
@@ -2570,47 +2204,6 @@
       ],
       "topics": [],
       "stackLayer": "apps"
-    },
-    {
-      "slug": "opencode-github-panel",
-      "name": "opencode-github-panel",
-      "tagline": "Git & GitHub side panel for OpenCode Desktop with commit graph, PR reviews, CI, issues & agent approval queue.",
-      "description": "Built by Filip Hejmowski (@Neriousy), opencode-github-panel embeds a full GitLens-style Git and GitHub workspace inside OpenCode Desktop — complete with branch graphs, PR review threads, CI status, issue triage, and an approval queue for agent actions.",
-      "category": "Agent Tools",
-      "status": "active",
-      "stars": 27,
-      "forks": 5,
-      "language": "TypeScript",
-      "license": "MIT",
-      "latestRelease": null,
-      "pushedAt": "2026-12-14T07:09:16Z",
-      "createdAt": "2026-10-28T16:12:13Z",
-      "homepage": null,
-      "githubUrl": "https://github.com/neriousy/opencode-github-panel",
-      "xUrl": "https://x.com/Neriousy",
-      "builders": [
-        {
-          "handle": "Neriousy",
-          "name": "Filip Hejmowski"
-        }
-      ],
-      "wordmark": null,
-      "logo": "/assets/logos/opencode.png",
-      "heroImage": null,
-      "gallery": [],
-      "video": null,
-      "highlights": [
-        "27+ stars · brings Git graphs, PR reviews, CI logs, and issue triage into OpenCode Desktop",
-        "Includes a built-in agent tool approval queue for safe GitHub automation"
-      ],
-      "topics": [
-        "opencode",
-        "github",
-        "git",
-        "plugin",
-        "code-review"
-      ],
-      "stackLayer": "flagship"
     },
     {
       "slug": "flicks",
@@ -2678,7 +2271,7 @@
           "name": "Simon Klee"
         }
       ],
-      "wordmark": "/assets/wordmarks/opentui.svg",
+      "wordmark": null,
       "logo": "/assets/logos/opentui.svg",
       "heroImage": "/assets/products/opentui.png",
       "gallery": [
@@ -3081,48 +2674,6 @@
       "stackLayer": "labs"
     },
     {
-      "slug": "rune-recipes",
-      "name": "rune.recipes (Howl, Glam & Ronin)",
-      "tagline": "Open-source Rune native app monorepo, live WebGPU showcase & signed macOS apps (Howl, Glam, Ronin).",
-      "description": "Created by Ryan Vogel (@ryanvogel), rune.recipes showcases real-world native Rust desktop apps built with Anomaly's Rune framework — shipping full source, WebGPU browser demos, and signed/notarized macOS releases for Howl, Glam, and Ronin.",
-      "category": "Native Apps",
-      "status": "new",
-      "stars": 16,
-      "forks": 2,
-      "language": "Rust",
-      "license": "MIT",
-      "latestRelease": null,
-      "pushedAt": "2026-12-05T16:07:29Z",
-      "createdAt": "2026-12-04T16:06:28Z",
-      "homepage": "https://rune.recipes",
-      "githubUrl": "https://github.com/R44VC0RP/rune.recipes",
-      "xUrl": "https://x.com/ryanvogel",
-      "builders": [
-        {
-          "handle": "ryanvogel",
-          "name": "Ryan Vogel"
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": "/assets/products/rune-recipes.png",
-      "gallery": [
-        "/assets/products/rune-recipes.png"
-      ],
-      "video": null,
-      "highlights": [
-        "Ships three open-source Rune native apps: Howl, Glam, and Ronin",
-        "Demonstrates both WebGPU browser builds and signed/notarized macOS distribution for Rune"
-      ],
-      "topics": [
-        "rune",
-        "rust",
-        "macos",
-        "webgpu"
-      ],
-      "stackLayer": "ui"
-    },
-    {
       "slug": "opencode-console-cli",
       "name": "OpenCode Console CLI",
       "tagline": "Connect Claude Code, Codex, Pi, DeepSeek Harness & Hermes Agent into one OpenCode Console workspace.",
@@ -3250,46 +2801,6 @@
       "stackLayer": "apps"
     },
     {
-      "slug": "splice",
-      "name": "Splice",
-      "tagline": "Local video editor for humans and coding agents: edit via CLI, review on a shared timeline, render with Metal + fframes.",
-      "description": "Built by Ryan Vogel (@ryanvogel), Splice bridges human video editing and agent automation — letting coding agents cut and assemble edits via CLI while humans review and tweak on a live local timeline rendered with Metal and fframes.",
-      "category": "Creative & Media",
-      "status": "new",
-      "stars": 10,
-      "forks": 0,
-      "language": "TypeScript",
-      "license": null,
-      "latestRelease": null,
-      "pushedAt": "2026-12-12T14:54:39Z",
-      "createdAt": "2026-12-12T14:44:14Z",
-      "homepage": null,
-      "githubUrl": "https://github.com/R44VC0RP/splice",
-      "xUrl": "https://x.com/ryanvogel",
-      "builders": [
-        {
-          "handle": "ryanvogel",
-          "name": "Ryan Vogel"
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": null,
-      "gallery": [],
-      "video": null,
-      "highlights": [
-        "Agent-editable timeline via CLI paired with a shared visual review interface",
-        "Hardware-accelerated local rendering via Metal and fframes"
-      ],
-      "topics": [
-        "video",
-        "metal",
-        "agents",
-        "cli"
-      ],
-      "stackLayer": "apps"
-    },
-    {
       "slug": "casket",
       "name": "Casket",
       "tagline": "Native build isolation for Linux and macOS, written in Blood.",
@@ -3326,142 +2837,21 @@
       "stackLayer": "foundation"
     },
     {
-      "slug": "opencode-boxes",
-      "name": "opencode-boxes",
-      "tagline": "OpenCode plugin & Rune desktop panel to lease fleets of worker boxes to agents with worktree GC.",
-      "description": "Built by James Long (@jlongster), opencode-boxes lets OpenCode agents pick, claim, and release remote worker boxes with load monitoring, automatic worktree garbage collection, and a native Rune desktop panel.",
-      "category": "Agent Tools",
-      "status": "new",
-      "stars": 3,
-      "forks": 0,
-      "language": "TypeScript",
-      "license": "MIT",
-      "latestRelease": null,
-      "pushedAt": "2026-12-14T16:02:41Z",
-      "createdAt": "2026-12-14T15:13:00Z",
-      "homepage": null,
-      "githubUrl": "https://github.com/jlongster/opencode-boxes",
-      "xUrl": "https://x.com/jlongster",
-      "builders": [
-        {
-          "handle": "jlongster",
-          "name": "James Long"
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": null,
-      "gallery": [],
-      "video": null,
-      "highlights": [
-        "Leases fleets of remote worker machines to parallel OpenCode agents with automatic worktree GC",
-        "Includes a native Rune desktop side panel for monitoring active claims and box load"
-      ],
-      "topics": [
-        "opencode",
-        "plugin",
-        "rune",
-        "distributed"
-      ],
-      "stackLayer": "runtime"
-    },
-    {
-      "slug": "five-cleanroom",
-      "name": "Five",
-      "tagline": "Clean-room, black-box-measured Prophet-5-style polyphonic synthesizer in Rust with Rune UI & MCP server.",
-      "description": "Built by James Long (@jlongster), Five is a clean-room polyphonic analog-modeled synthesizer written in Rust, featuring a native Rune GPU interface and an MCP server so AI agents can design patches and play notes programmatically.",
-      "category": "Creative & Media",
-      "status": "new",
-      "stars": 1,
-      "forks": 0,
-      "language": "Rust",
-      "license": null,
-      "latestRelease": null,
-      "pushedAt": "2026-12-08T19:21:49Z",
-      "createdAt": "2026-12-08T19:21:41Z",
-      "homepage": null,
-      "githubUrl": "https://github.com/jlongster/five-cleanroom",
-      "xUrl": "https://x.com/jlongster",
-      "builders": [
-        {
-          "handle": "jlongster",
-          "name": "James Long"
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": null,
-      "gallery": [],
-      "video": null,
-      "highlights": [
-        "Black-box-measured Prophet-5-inspired DSP engine written cleanly in Rust",
-        "Pairs a native Rune desktop UI with an MCP server for agent-driven sound design"
-      ],
-      "topics": [
-        "synth",
-        "audio",
-        "rust",
-        "rune",
-        "mcp"
-      ],
-      "stackLayer": "apps"
-    },
-    {
-      "slug": "agent-canvas",
-      "name": "agent-canvas",
-      "tagline": "Shared WebGPU image canvas and MCP server where AI agents post visuals and humans leave pin comments.",
-      "description": "Built by Aarav (@arvsrn), agent-canvas pairs a fast WebGPU infinite canvas with an MCP server so coding and design agents can place rendered visuals on a shared board and iterate directly on human pin/area annotations.",
-      "category": "Agent Tools",
-      "status": "new",
-      "stars": 1,
-      "forks": 0,
-      "language": "TypeScript",
-      "license": "MIT",
-      "latestRelease": null,
-      "pushedAt": "2026-12-02T11:31:08Z",
-      "createdAt": "2026-11-27T14:35:20Z",
-      "homepage": null,
-      "githubUrl": "https://github.com/arvsrn/agent-canvas",
-      "xUrl": "https://x.com/arvsrn",
-      "builders": [
-        {
-          "handle": "arvsrn",
-          "name": "Aarav"
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": null,
-      "gallery": [],
-      "video": null,
-      "highlights": [
-        "WebGPU visual feedback canvas with built-in MCP server for agent-human design loops",
-        "Supports direct pin and region comments fed straight back into agent sessions"
-      ],
-      "topics": [
-        "webgpu",
-        "mcp",
-        "design",
-        "agents"
-      ],
-      "stackLayer": "runtime"
-    },
-    {
       "slug": "blood-cli-suite",
-      "name": "Blood CLI Suite (bgrep / bdu / bfd)",
-      "tagline": "Blazing-fast core CLI tools (bgrep, bdu, bfd, bawk, bjq) written in Blood to benchmark the self-hosting compiler.",
-      "description": "Kit Langton's real-world benchmark suite of Unix power tools written in Anomaly's Blood language, proving zero-unsafe systems performance and ergonomics.",
+      "name": "Blood CLI Suite & blood-tools",
+      "tagline": "Zero-unsafe Blood drop-in Unix tools (bgrep, bdu, bfd, bawk, bjq, bcsv, bdiff, bsort, btoml) + PATH-shim switcher.",
+      "description": "Kit Langton's suite of pure-Blood Unix power tools distributed via anomalyco/homebrew-tap and blood-lang.org, proving zero-unsafe systems performance with SHA-256 verified native binaries and the `blood-tools` PATH-shim switcher.",
       "category": "Systems & Blood",
       "status": "new",
       "stars": 0,
       "forks": 0,
       "language": "Blood",
-      "license": null,
-      "latestRelease": "v0.1",
+      "license": "MIT",
+      "latestRelease": "v0.2.1",
       "pushedAt": "2026-12-17T18:00:00Z",
       "createdAt": "2026-12-11T00:00:00Z",
       "homepage": "https://blood-lang.org/bgrep",
-      "githubUrl": "https://github.com/anomalyco/blood",
+      "githubUrl": "https://github.com/anomalyco/homebrew-tap",
       "xUrl": "https://x.com/kitlangton",
       "builders": [
         {
@@ -3477,12 +2867,13 @@
       ],
       "video": null,
       "highlights": [
-        "Includes bgrep, bdu, bfd, bawk, and bjq",
-        "Real-world systems showcase for Blood's value semantics and typed effects"
+        "Ships bgrep, bdu, bfd, bawk, bjq, bcsv, bdiff, bsort & btoml in pure zero-unsafe Blood",
+        "Includes `blood-tools` v0.2.1 PATH-shim switcher (`brew install anomalyco/tap/blood-tools`)"
       ],
       "topics": [
         "blood",
         "cli",
+        "homebrew",
         "systems",
         "benchmarks"
       ],
@@ -3708,20 +3099,20 @@
     },
     {
       "slug": "bpm",
-      "name": "bpm & blood-tools",
-      "tagline": "Safe-Blood interactive process manager (bpm) plus bcsv, bdiff, bsort, btoml & PATH switcher via anomalyco/homebrew-tap.",
-      "description": "Shipped as prebuilt binaries in Anomaly's official Homebrew tap, bpm provides an interactive terminal process manager you can sort, filter, navigate, and signal in pure safe Blood — alongside blood-tools (PATH-shim switcher), bcsv, bdiff, bsort, and btoml.",
+      "name": "bpm",
+      "tagline": "Interactive terminal process manager (sort, filter, navigate & signal) written in pure safe Blood via anomalyco/homebrew-tap.",
+      "description": "Shipped as prebuilt MIT-licensed binaries at anoma.ly/release/bpm via Anomaly's official Homebrew tap, bpm provides a fast interactive terminal process manager you can sort, filter, move through, and signal in pure safe Blood.",
       "category": "Systems & Blood",
       "status": "new",
       "stars": 0,
       "forks": 0,
       "language": "Blood",
       "license": "MIT",
-      "latestRelease": "v0.2.1",
+      "latestRelease": "v0.1.3",
       "pushedAt": "2026-12-16T00:00:00Z",
       "createdAt": "2026-12-16T00:00:00Z",
       "homepage": "https://blood-lang.org",
-      "githubUrl": "https://github.com/anomalyco/homebrew-tap",
+      "githubUrl": "https://github.com/anomalyco/homebrew-tap/blob/master/bpm.rb",
       "xUrl": "https://x.com/kitlangton",
       "builders": [
         {
@@ -3742,8 +3133,8 @@
       "video": null,
       "highlights": [
         "bpm v0.1.3: interactive safe-Blood process list for sorting, filtering, and signaling processes",
-        "blood-tools v0.2.1 PATH-shim switcher plus bcsv, bdiff, bsort, and btoml drop-in Unix utilities",
-        "Distributed directly via `brew install anomalyco/tap/...`"
+        "Prebuilt MIT binaries hosted on anoma.ly/release/bpm for macOS arm64 & Linux arm64/x64",
+        "Distributed directly via `brew install anomalyco/tap/bpm`"
       ],
       "topics": [
         "blood",
@@ -3752,128 +3143,6 @@
         "systems"
       ],
       "stackLayer": "foundation"
-    },
-    {
-      "slug": "tooey",
-      "name": "Tooey",
-      "tagline": "Multiplayer terminal UI (TUI) design tool built while designing OpenCode.",
-      "description": "Built by Anomaly design engineer Aarav (@arvsrn) while designing OpenCode's terminal interface, Tooey is a browser-based collaborative design canvas tailored specifically for crafting terminal layouts, box-drawing UIs, and ANSI color systems.",
-      "category": "Creative & Media",
-      "status": "active",
-      "stars": 0,
-      "forks": 0,
-      "language": "TypeScript",
-      "license": null,
-      "latestRelease": "Live",
-      "pushedAt": "2026-11-15T00:00:00Z",
-      "createdAt": "2026-08-25T00:00:00Z",
-      "homepage": "https://tooey.design",
-      "githubUrl": null,
-      "xUrl": "https://x.com/arvsrn",
-      "builders": [
-        {
-          "handle": "arvsrn",
-          "name": "Aarav"
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": "/assets/products/tooey.png",
-      "gallery": [
-        "/assets/products/tooey.png"
-      ],
-      "video": null,
-      "highlights": [
-        "Collaborative multiplayer canvas purpose-built for terminal UI design",
-        "Created inside Anomaly while crafting OpenCode's TUI design language"
-      ],
-      "topics": [
-        "tui",
-        "design",
-        "multiplayer",
-        "opencode"
-      ],
-      "stackLayer": "ui"
-    },
-    {
-      "slug": "dev-stack",
-      "name": "dev-stack",
-      "tagline": "macOS menu bar manager and CLI for dev servers across every project and agent worktree.",
-      "description": "Built in Swift by Aarav (@arvsrn), dev-stack consolidates local dev servers across all projects and parallel agent git worktrees into one macOS menu bar item — agents run `dev-stack up` and idle servers stop automatically when no longer needed.",
-      "category": "Dev & Infra",
-      "status": "new",
-      "stars": 0,
-      "forks": 0,
-      "language": "Swift",
-      "license": "MIT",
-      "latestRelease": null,
-      "pushedAt": "2026-12-08T16:09:10Z",
-      "createdAt": "2026-12-08T15:53:03Z",
-      "homepage": null,
-      "githubUrl": "https://github.com/arvsrn/dev-stack",
-      "xUrl": "https://x.com/arvsrn",
-      "builders": [
-        {
-          "handle": "arvsrn",
-          "name": "Aarav"
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": null,
-      "gallery": [],
-      "video": null,
-      "highlights": [
-        "Native Swift macOS menu bar app + CLI for multi-worktree agent development",
-        "Automatically stops idle dev servers once agents and browsers finish with them"
-      ],
-      "topics": [
-        "macos",
-        "swift",
-        "worktrees",
-        "devtools"
-      ],
-      "stackLayer": "infra"
-    },
-    {
-      "slug": "ramka-rune",
-      "name": "ramka-rune",
-      "tagline": "Native Rust/Rune GPU UI port of the Ramka lightbox with morph, swipe, zoom & pull-to-dismiss.",
-      "description": "Built by Gianmarco Simone (@Gsimone), ramka-rune brings fluid spring-animated image lightbox interactions (morph transitions, swipe, pinch zoom, pull-to-dismiss) natively to Anomaly's GPU-accelerated Rune UI framework.",
-      "category": "Core Stack",
-      "status": "new",
-      "stars": 0,
-      "forks": 0,
-      "language": "Rust",
-      "license": "MIT",
-      "latestRelease": null,
-      "pushedAt": "2026-12-05T07:47:03Z",
-      "createdAt": "2026-12-04T15:56:51Z",
-      "homepage": null,
-      "githubUrl": "https://github.com/gsimone/ramka-rune",
-      "xUrl": "https://x.com/Gsimone",
-      "builders": [
-        {
-          "handle": "Gsimone",
-          "name": "gsimone"
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": null,
-      "gallery": [],
-      "video": null,
-      "highlights": [
-        "Fluid GPU-rendered lightbox primitives (morph, swipe, zoom, pull-to-dismiss) for Rune",
-        "Demonstrates high-craft gesture motion inside Anomaly's Rust UI stack"
-      ],
-      "topics": [
-        "rune",
-        "rust",
-        "ui",
-        "lightbox"
-      ],
-      "stackLayer": "ui"
     }
   ],
   "builders": [
@@ -4064,7 +3333,6 @@
         "rune",
         "hex",
         "blood",
-        "scrawl",
         "blood-motion",
         "bpsx",
         "blood-boy",
@@ -4076,7 +3344,6 @@
         "hokum",
         "justice",
         "opencode-drive",
-        "skulk",
         "anomaly-rune-ui",
         "knobs",
         "blood-cli-suite",
@@ -4098,11 +3365,9 @@
       "githubUrl": "https://github.com/R44VC0RP",
       "productSlugs": [
         "hex",
-        "sidetone",
         "blood-motion",
         "browse",
         "deadbolt",
-        "dashsplat",
         "isocast",
         "nightmail",
         "crypt",
@@ -4113,12 +3378,10 @@
         "phonecall",
         "jobmail",
         "graft",
-        "rune-recipes",
         "bellhop",
-        "splice",
         "blood-gpu"
       ],
-      "postCount": 9
+      "postCount": 10
     },
     {
       "handle": "kmdrfx",
@@ -4140,7 +3403,7 @@
         "psychoscript",
         "bon-voyage"
       ],
-      "postCount": 8
+      "postCount": 9
     },
     {
       "handle": "jlongster",
@@ -4160,9 +3423,7 @@
         "terminal-control",
         "grim",
         "opencode-drive",
-        "opencode-plugin-lane",
-        "opencode-boxes",
-        "five-cleanroom"
+        "opencode-plugin-lane"
       ],
       "postCount": 8
     },
@@ -4187,7 +3448,6 @@
         "crypt",
         "strobe",
         "wrath",
-        "openeval",
         "ghostty-web"
       ],
       "postCount": 12
@@ -4225,10 +3485,9 @@
       "xUrl": "https://x.com/brendonovich",
       "githubUrl": "https://github.com/Brendonovich",
       "productSlugs": [
-        "sceneify",
         "furiten"
       ],
-      "postCount": 8
+      "postCount": 7
     },
     {
       "handle": "Neriousy",
@@ -4243,8 +3502,7 @@
       "xUrl": "https://x.com/Neriousy",
       "githubUrl": "https://github.com/neriousy",
       "productSlugs": [
-        "opencode-browser",
-        "opencode-github-panel"
+        "hex"
       ],
       "postCount": 12
     },
@@ -4262,7 +3520,6 @@
       "githubUrl": "https://github.com/simonklee",
       "productSlugs": [
         "opentui",
-        "opencode-native-preview",
         "opentui-index"
       ],
       "postCount": 13
@@ -4284,7 +3541,7 @@
         "wrath",
         "opencode-mobile"
       ],
-      "postCount": 3
+      "postCount": 4
     },
     {
       "handle": "Gsimone",
@@ -4301,8 +3558,7 @@
       "productSlugs": [
         "blood-motion",
         "parabox",
-        "blood-gpu",
-        "ramka-rune"
+        "blood-gpu"
       ],
       "postCount": 5
     },
@@ -4327,8 +3583,8 @@
       "handle": "Tarquinen",
       "githubLogin": "Tarquinen",
       "name": "Dan Smolsky",
-      "role": "Mobile Engineer · OpenCode iOS, Android & DCP",
-      "bio": "Mobile Engineer · OpenCode iOS, Android & DCP",
+      "role": "Core & Mobile Engineer · OpenCode, iOS & Android",
+      "bio": "Core & mobile engineer @opencode @anomalyco",
       "avatar": "/assets/avatars/Tarquinen.jpg",
       "followers": null,
       "website": null,
@@ -4336,7 +3592,6 @@
       "xUrl": "https://x.com/DanielSmolsky",
       "githubUrl": "https://github.com/Tarquinen",
       "productSlugs": [
-        "opencode-dynamic-context-pruning",
         "spaceman",
         "crypt",
         "opencode-mobile"
@@ -4363,9 +3618,9 @@
     {
       "handle": "arvsrn",
       "githubLogin": "arvsrn",
-      "name": "Aarav",
-      "role": "Design Engineer · OpenCode TUI & Desktop, Tooey",
-      "bio": "Design Engineer · OpenCode TUI & Desktop, Tooey",
+      "name": "Aarav Sareen",
+      "role": "Design Engineer · OpenCode UI & Browse",
+      "bio": "Design engineer @opencode @anomalyco",
       "avatar": "/assets/avatars/arvsrn.jpg",
       "followers": null,
       "website": null,
@@ -4373,9 +3628,8 @@
       "xUrl": "https://x.com/arvsrn",
       "githubUrl": "https://github.com/arvsrn",
       "productSlugs": [
-        "agent-canvas",
-        "tooey",
-        "dev-stack"
+        "opencode",
+        "browse"
       ],
       "postCount": 0
     }
@@ -4394,7 +3648,7 @@
         "https://opencode.ai/console/go"
       ],
       "mediaType": "image",
-      "thumbnail": "/assets/demos/opencode-go.jpg",
+      "thumbnail": "/assets/products/opencode-console.png",
       "video": null,
       "id": "disp-11"
     },
@@ -4403,7 +3657,7 @@
       "builderHandle": "opencode",
       "builderName": "OpenCode",
       "builderAvatar": "/assets/avatars/opencode.jpg",
-      "productSlug": "rune",
+      "productSlug": "opencode",
       "productName": "OpenCode v2.6.6",
       "summary": "OpenCode v2.6.6 released with a redesigned sidebar (collapsible Pinned/Projects headers), experimental GUI plugins on Web and remote servers, infinite scroll in the Media panel, and major Rune desktop performance/idle optimizations.",
       "tweetUrl": "https://x.com/opencode/status/2134520605877604531",
@@ -4412,7 +3666,7 @@
         "https://github.com/anomalyco/opencode/releases/tag/v2.6.6"
       ],
       "mediaType": "video",
-      "thumbnail": "/assets/products/rune.png",
+      "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
       "id": "disp-12"
     },
@@ -4423,7 +3677,7 @@
       "builderAvatar": "/assets/avatars/thdxr.jpg",
       "productSlug": "blood",
       "productName": "OpenCode (Blood Server Rewrite)",
-      "summary": "Dax revealed the team rewrote the entire OpenCode server in Blood; even unoptimized, the full server powering the live desktop client uses only 10 MB of RAM.",
+      "summary": "Dax revealed the team rewrote the entire OpenCode server in Blood; even unoptimized, the full server powering a live desktop client uses only 10 MB of RAM.",
       "tweetUrl": "https://x.com/thdxr/status/2134550365203030028",
       "externalLinks": [],
       "mediaType": "video",
@@ -4439,13 +3693,13 @@
       "productSlug": "darkline",
       "productName": "Darkline",
       "summary": "Darkline v1.2.0 shipped with vertical tabs (collapsible rail, hover-to-expand, RTL support) and named coloured collapsible tab groups.",
-      "tweetUrl": "https://x.com/kmdrfx/status/2134525802591502561",
+      "tweetUrl": "https://x.com/kmdrfx/status/2134466938830983624",
       "externalLinks": [
         "https://github.com/anomalyco/darkline"
       ],
       "mediaType": "video",
       "thumbnail": "/assets/products/darkline.png",
-      "video": null,
+      "video": "/assets/videos/darkline-launch.mp4",
       "id": "disp-19"
     },
     {
@@ -4461,7 +3715,7 @@
         "https://opencode.ai/console/models"
       ],
       "mediaType": "image",
-      "thumbnail": "/assets/demos/opencode-go.jpg",
+      "thumbnail": "/assets/products/opencode-console.png",
       "video": null,
       "id": "disp-13"
     },
@@ -4522,14 +3776,31 @@
       "productSlug": "darkline",
       "productName": "Darkline",
       "summary": "Launched Darkline Web Mobile — mobile-browser PDF viewing and editing ahead of native iOS and Android releases.",
-      "tweetUrl": "https://x.com/kmdrfx/status/2134301875185340548",
+      "tweetUrl": "https://x.com/kmdrfx/status/2134412270595621198",
       "externalLinks": [
-        "https://anoma.ly/darkline/app/"
+        "https://anoma.ly/darkline/"
       ],
       "mediaType": "video",
       "thumbnail": "/assets/products/darkline.png",
-      "video": null,
+      "video": "/assets/videos/darkline-launch.mp4",
       "id": "disp-20"
+    },
+    {
+      "date": "2026-12-19",
+      "builderHandle": "kmdrfx",
+      "builderName": "Sebastian Herrlinger",
+      "builderAvatar": "/assets/avatars/kmdrfx.jpg",
+      "productSlug": "blood",
+      "productName": "Blood",
+      "summary": "Pinned Blood teaser video noting Kit Langton said Blood is almost ready for public release.",
+      "tweetUrl": "https://x.com/kmdrfx/status/2134277837678850233",
+      "externalLinks": [
+        "https://blood-lang.org"
+      ],
+      "mediaType": "video",
+      "thumbnail": "/assets/products/blood.png",
+      "video": "/assets/videos/blood-motion-demo.mp4",
+      "id": "disp-21"
     },
     {
       "date": "2026-12-19",
@@ -4539,30 +3810,13 @@
       "productSlug": "baku",
       "productName": "Baku",
       "summary": "Demoed a new Baku Render Farm monitoring UI written in Blood — actively rendering a Blood promotional video while agents drive headless Blender.",
-      "tweetUrl": "https://x.com/kmdrfx/status/2134176285745201440",
+      "tweetUrl": "https://x.com/kmdrfx/status/2134144397058916495",
       "externalLinks": [
         "https://anoma.ly/baku"
       ],
       "mediaType": "video",
       "thumbnail": "/assets/demos/baku-demo.jpg",
-      "video": null,
-      "id": "disp-21"
-    },
-    {
-      "date": "2026-12-19",
-      "builderHandle": "ryanvogel",
-      "builderName": "Ryan Vogel",
-      "builderAvatar": "/assets/avatars/ryanvogel.jpg",
-      "productSlug": "blood",
-      "productName": "Crypt",
-      "summary": "Rewriting Crypt (anoma.ly/crypt) in Blood + Rune reached 96% completion, shrinking app size by more than 11x with instant startup ahead of launch.",
-      "tweetUrl": "https://x.com/ryanvogel/status/2134333425834410338",
-      "externalLinks": [
-        "https://anoma.ly/crypt"
-      ],
-      "mediaType": "video",
-      "thumbnail": "/assets/products/blood.png",
-      "video": null,
+      "video": "/assets/videos/baku-launch.mp4",
       "id": "disp-22"
     },
     {
@@ -4572,12 +3826,12 @@
       "builderAvatar": "/assets/avatars/ryanvogel.jpg",
       "productSlug": "nightmail",
       "productName": "Nightmail",
-      "summary": "Shipped Subtenants in Nightmail alongside Nightmail's own inbound mail infrastructure and realtime collaborative campaign editor.",
-      "tweetUrl": "https://x.com/ryanvogel/status/2134294722852000018",
+      "summary": "Shipped Subtenants in Nightmail alongside Nightmail's own inbound mail infrastructure (20k received + 5k free sends/mo).",
+      "tweetUrl": "https://x.com/ryanvogel/status/2134365938619388413",
       "externalLinks": [
         "https://nightmail.dev"
       ],
-      "mediaType": "image",
+      "mediaType": "video",
       "thumbnail": "/assets/products/nightmail-dashboard.png",
       "video": null,
       "id": "disp-23"
@@ -4587,17 +3841,49 @@
       "builderHandle": "ryanvogel",
       "builderName": "Ryan Vogel",
       "builderAvatar": "/assets/avatars/ryanvogel.jpg",
-      "productSlug": "blood-motion",
-      "productName": "IsoCast",
-      "summary": "Shipped IsoCast v0.0.11 with Studio Mode, FLIP layout animations, custom WGSL filters/transitions, GPU frame history ring buffer, and Blood Motion integration.",
-      "tweetUrl": "https://x.com/ryanvogel/status/2134150213485732224",
+      "productSlug": "crypt",
+      "productName": "Crypt",
+      "summary": "Rewriting Crypt (anoma.ly/crypt) in Blood + Rune reached 96% completion, shrinking app size by more than 11x with instant startup ahead of launch.",
+      "tweetUrl": "https://x.com/ryanvogel/status/2134333425834410338",
       "externalLinks": [
-        "https://github.com/anomalyco/isocast"
+        "https://anoma.ly/crypt"
+      ],
+      "mediaType": "image",
+      "thumbnail": "/assets/demos/crypt-demo.jpg",
+      "video": null,
+      "id": "disp-24"
+    },
+    {
+      "date": "2026-12-19",
+      "builderHandle": "ryanvogel",
+      "builderName": "Ryan Vogel",
+      "builderAvatar": "/assets/avatars/ryanvogel.jpg",
+      "productSlug": "isocast",
+      "productName": "IsoCast",
+      "summary": "Previewed beyond-OBS features coming to IsoCast alongside v0.0.11 (Studio Mode, FLIP layout animations, custom WGSL filters/transitions, GPU frame history ring buffer, and Blood Motion integration).",
+      "tweetUrl": "https://x.com/ryanvogel/status/2134100429298364910",
+      "externalLinks": [
+        "https://isocast.com"
       ],
       "mediaType": "video",
-      "thumbnail": "/assets/demos/blood-motion.jpg",
-      "video": "/assets/videos/blood-motion-demo.mp4",
-      "id": "disp-24"
+      "thumbnail": "/assets/products/isocast-app.png",
+      "video": null,
+      "id": "disp-25"
+    },
+    {
+      "date": "2026-12-19",
+      "builderHandle": "adamhearn",
+      "builderName": "Adam Hearn",
+      "builderAvatar": "/assets/avatars/adamhearn.jpg",
+      "productSlug": "blood",
+      "productName": "Blood",
+      "summary": "Shared internal engine previews teasing Blood's next-gen engine work: 'we will have the best reality engine if i have any say in it'.",
+      "tweetUrl": "https://x.com/adamhearn/status/2134422770796888167",
+      "externalLinks": [],
+      "mediaType": "video",
+      "thumbnail": "/assets/products/blood.png",
+      "video": null,
+      "id": "disp-27"
     },
     {
       "date": "2026-12-18",
@@ -4631,21 +3917,20 @@
     },
     {
       "date": "2026-12-18",
-      "builderHandle": "brendonovich",
-      "builderName": "Brendan Allan",
-      "builderAvatar": "/assets/avatars/brendonovich.jpg",
-      "productSlug": "sceneify",
-      "productName": "Sceneify",
-      "summary": "Released Sceneify (https://sceneify.brendonovich.dev): type-safe, Effect-native TypeScript library and CLI for configuring OBS Studio scenes in code and exporting existing OBS setups.",
-      "tweetUrl": "https://x.com/brendonovich/status/2133985238867190082",
+      "builderHandle": "ryanvogel",
+      "builderName": "Ryan Vogel",
+      "builderAvatar": "/assets/avatars/ryanvogel.jpg",
+      "productSlug": "nightmail",
+      "productName": "Nightmail",
+      "summary": "Launched realtime collaborative Nightmail campaign editor that live-updates as teammates or AI agents edit.",
+      "tweetUrl": "https://x.com/ryanvogel/status/2134068826564174054",
       "externalLinks": [
-        "https://sceneify.brendonovich.dev",
-        "https://github.com/Brendonovich/sceneify"
+        "https://nightmail.dev"
       ],
-      "mediaType": "image",
-      "thumbnail": "/assets/products/sceneify.jpg",
+      "mediaType": "video",
+      "thumbnail": "/assets/products/nightmail-dashboard.png",
       "video": null,
-      "id": "disp-25"
+      "id": "disp-26"
     },
     {
       "date": "2026-12-18",
@@ -4662,7 +3947,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/demos/baku-demo.jpg",
       "video": null,
-      "id": "disp-26"
+      "id": "disp-28"
     },
     {
       "date": "2026-12-18",
@@ -4671,15 +3956,15 @@
       "builderAvatar": "/assets/avatars/jlongster.jpg",
       "productSlug": "tear",
       "productName": "Tear",
-      "summary": "Tear crossed 2,000+ GitHub stars in its first week; James Long published a walkthrough explaining deterministic simulation and fault injection for agent-written code.",
-      "tweetUrl": "https://x.com/jlongster/status/2133989742312149123",
+      "summary": "Tear crossed 2,000+ GitHub stars in its first week; James Long published a walkthrough video explaining deterministic simulation testing (DST) for agent-written code.",
+      "tweetUrl": "https://x.com/jlongster/status/2134006485415866524",
       "externalLinks": [
         "https://github.com/anomalyco/tear"
       ],
       "mediaType": "video",
       "thumbnail": "/assets/products/tear.png",
       "video": "/assets/videos/tear-launch.mp4",
-      "id": "disp-27"
+      "id": "disp-29"
     },
     {
       "date": "2026-12-18",
@@ -4696,7 +3981,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/darkline.png",
       "video": null,
-      "id": "disp-28"
+      "id": "disp-30"
     },
     {
       "date": "2026-12-18",
@@ -4711,7 +3996,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/demos/blood-motion.jpg",
       "video": "/assets/videos/blood-motion-demo.mp4",
-      "id": "disp-29"
+      "id": "disp-31"
     },
     {
       "date": "2026-12-18",
@@ -4726,7 +4011,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-120"
+      "id": "disp-122"
     },
     {
       "date": "2026-12-18",
@@ -4741,7 +4026,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-143"
+      "id": "disp-145"
     },
     {
       "date": "2026-12-18",
@@ -4756,7 +4041,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/darkline.png",
       "video": null,
-      "id": "disp-155"
+      "id": "disp-157"
     },
     {
       "date": "2026-12-17",
@@ -4801,7 +4086,7 @@
       "mediaType": "video",
       "thumbnail": null,
       "video": null,
-      "id": "disp-30"
+      "id": "disp-32"
     },
     {
       "date": "2026-12-17",
@@ -4816,7 +4101,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/demos/baku-demo.jpg",
       "video": "/assets/videos/baku-launch.mp4",
-      "id": "disp-31"
+      "id": "disp-33"
     },
     {
       "date": "2026-12-17",
@@ -4831,7 +4116,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/blood.png",
       "video": null,
-      "id": "disp-32"
+      "id": "disp-34"
     },
     {
       "date": "2026-12-17",
@@ -4846,7 +4131,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/clip.png",
       "video": null,
-      "id": "disp-33"
+      "id": "disp-35"
     },
     {
       "date": "2026-12-17",
@@ -4861,7 +4146,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/blood.png",
       "video": null,
-      "id": "disp-39"
+      "id": "disp-41"
     },
     {
       "date": "2026-12-17",
@@ -4876,7 +4161,7 @@
       "mediaType": "image",
       "thumbnail": null,
       "video": null,
-      "id": "disp-40"
+      "id": "disp-42"
     },
     {
       "date": "2026-12-17",
@@ -4891,7 +4176,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": "/assets/videos/opencode-native-tui.mp4",
-      "id": "disp-64"
+      "id": "disp-66"
     },
     {
       "date": "2026-12-17",
@@ -4906,7 +4191,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-65"
+      "id": "disp-67"
     },
     {
       "date": "2026-12-17",
@@ -4921,7 +4206,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-66"
+      "id": "disp-68"
     },
     {
       "date": "2026-12-17",
@@ -4936,7 +4221,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-71"
+      "id": "disp-73"
     },
     {
       "date": "2026-12-17",
@@ -4951,7 +4236,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": "/assets/videos/opencode-native-tui.mp4",
-      "id": "disp-108"
+      "id": "disp-110"
     },
     {
       "date": "2026-12-17",
@@ -4966,7 +4251,7 @@
       "mediaType": "video",
       "thumbnail": null,
       "video": null,
-      "id": "disp-109"
+      "id": "disp-111"
     },
     {
       "date": "2026-12-17",
@@ -4981,14 +4266,14 @@
       "mediaType": "image",
       "thumbnail": "/assets/products/wrath.png",
       "video": null,
-      "id": "disp-113"
+      "id": "disp-115"
     },
     {
       "date": "2026-12-17",
       "builderHandle": "Gsimone",
       "builderName": "gsimone",
       "builderAvatar": "/assets/avatars/Gsimone.jpg",
-      "productSlug": "blood-gpu",
+      "productSlug": "parabox",
       "productName": "Parabox",
       "summary": "Small Sokoban puzzle game (max 10 mechanics, 4 environments so far) built in blood-gpu, planned for PC and mobile.",
       "tweetUrl": "https://x.com/Gsimone/status/2133654525068357653",
@@ -4996,7 +4281,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/demos/parabox.jpg",
       "video": null,
-      "id": "disp-115"
+      "id": "disp-117"
     },
     {
       "date": "2026-12-17",
@@ -5011,7 +4296,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/demos/baku-demo.jpg",
       "video": "/assets/videos/baku-launch.mp4",
-      "id": "disp-116"
+      "id": "disp-118"
     },
     {
       "date": "2026-12-17",
@@ -5026,7 +4311,7 @@
       "mediaType": "none",
       "thumbnail": null,
       "video": null,
-      "id": "disp-118"
+      "id": "disp-120"
     },
     {
       "date": "2026-12-17",
@@ -5041,7 +4326,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-144"
+      "id": "disp-146"
     },
     {
       "date": "2026-12-17",
@@ -5056,7 +4341,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/rune.png",
       "video": "/assets/videos/rune-updater.mp4",
-      "id": "disp-145"
+      "id": "disp-147"
     },
     {
       "date": "2026-12-17",
@@ -5071,7 +4356,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-180"
+      "id": "disp-182"
     },
     {
       "date": "2026-12-17",
@@ -5086,7 +4371,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/demos/baku-demo.jpg",
       "video": null,
-      "id": "disp-181"
+      "id": "disp-183"
     },
     {
       "date": "2026-12-16",
@@ -5101,7 +4386,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/blood.png",
       "video": null,
-      "id": "disp-34"
+      "id": "disp-36"
     },
     {
       "date": "2026-12-16",
@@ -5116,7 +4401,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/blood.png",
       "video": null,
-      "id": "disp-35"
+      "id": "disp-37"
     },
     {
       "date": "2026-12-16",
@@ -5131,7 +4416,7 @@
       "mediaType": "none",
       "thumbnail": null,
       "video": null,
-      "id": "disp-36"
+      "id": "disp-38"
     },
     {
       "date": "2026-12-16",
@@ -5146,7 +4431,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-41"
+      "id": "disp-43"
     },
     {
       "date": "2026-12-16",
@@ -5161,7 +4446,7 @@
       "mediaType": "image",
       "thumbnail": null,
       "video": null,
-      "id": "disp-42"
+      "id": "disp-44"
     },
     {
       "date": "2026-12-16",
@@ -5176,7 +4461,7 @@
       "mediaType": "video",
       "thumbnail": null,
       "video": null,
-      "id": "disp-43"
+      "id": "disp-45"
     },
     {
       "date": "2026-12-16",
@@ -5191,7 +4476,7 @@
       "mediaType": "image",
       "thumbnail": null,
       "video": null,
-      "id": "disp-44"
+      "id": "disp-46"
     },
     {
       "date": "2026-12-16",
@@ -5206,7 +4491,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-48"
+      "id": "disp-50"
     },
     {
       "date": "2026-12-16",
@@ -5221,7 +4506,7 @@
       "mediaType": "image",
       "thumbnail": "/assets/products/psychoscript.jpg",
       "video": null,
-      "id": "disp-49"
+      "id": "disp-51"
     },
     {
       "date": "2026-12-16",
@@ -5236,7 +4521,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-67"
+      "id": "disp-69"
     },
     {
       "date": "2026-12-16",
@@ -5251,7 +4536,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-68"
+      "id": "disp-70"
     },
     {
       "date": "2026-12-16",
@@ -5266,7 +4551,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/blood.png",
       "video": null,
-      "id": "disp-114"
+      "id": "disp-116"
     },
     {
       "date": "2026-12-16",
@@ -5281,7 +4566,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/blood.png",
       "video": null,
-      "id": "disp-117"
+      "id": "disp-119"
     },
     {
       "date": "2026-12-16",
@@ -5294,9 +4579,9 @@
       "tweetUrl": "https://x.com/Neriousy/status/2133223448541585684",
       "externalLinks": [],
       "mediaType": "image",
-      "thumbnail": "/assets/demos/opencode-go.jpg",
+      "thumbnail": "/assets/products/opencode-console.png",
       "video": null,
-      "id": "disp-156"
+      "id": "disp-158"
     },
     {
       "date": "2026-12-16",
@@ -5311,7 +4596,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": "/assets/videos/opencode-native-tui.mp4",
-      "id": "disp-167"
+      "id": "disp-169"
     },
     {
       "date": "2026-12-16",
@@ -5324,9 +4609,9 @@
       "tweetUrl": "https://x.com/alan__rice/status/2133219836776104086",
       "externalLinks": [],
       "mediaType": "image",
-      "thumbnail": "/assets/demos/opencode-go.jpg",
+      "thumbnail": "/assets/products/opencode-console.png",
       "video": null,
-      "id": "disp-182"
+      "id": "disp-184"
     },
     {
       "date": "2026-12-15",
@@ -5343,7 +4628,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/blood.png",
       "video": "/assets/videos/blood-motion-demo.mp4",
-      "id": "disp-37"
+      "id": "disp-39"
     },
     {
       "date": "2026-12-15",
@@ -5358,7 +4643,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": "/assets/videos/opencode-native-tui.mp4",
-      "id": "disp-45"
+      "id": "disp-47"
     },
     {
       "date": "2026-12-15",
@@ -5373,7 +4658,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-60"
+      "id": "disp-62"
     },
     {
       "date": "2026-12-15",
@@ -5386,9 +4671,9 @@
       "tweetUrl": "https://x.com/opencode/status/2132967743993352201",
       "externalLinks": [],
       "mediaType": "image",
-      "thumbnail": "/assets/demos/opencode-go.jpg",
+      "thumbnail": "/assets/products/opencode-console.png",
       "video": null,
-      "id": "disp-72"
+      "id": "disp-74"
     },
     {
       "date": "2026-12-15",
@@ -5401,9 +4686,9 @@
       "tweetUrl": "https://x.com/opencode/status/2132813611437314179",
       "externalLinks": [],
       "mediaType": "image",
-      "thumbnail": "/assets/demos/opencode-go.jpg",
+      "thumbnail": "/assets/products/opencode-console.png",
       "video": null,
-      "id": "disp-73"
+      "id": "disp-75"
     },
     {
       "date": "2026-12-15",
@@ -5418,7 +4703,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/demos/blood-motion.jpg",
       "video": "/assets/videos/blood-motion-demo.mp4",
-      "id": "disp-88"
+      "id": "disp-90"
     },
     {
       "date": "2026-12-15",
@@ -5433,7 +4718,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/blood.png",
       "video": null,
-      "id": "disp-89"
+      "id": "disp-91"
     },
     {
       "date": "2026-12-15",
@@ -5448,7 +4733,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/demos/blood-motion.jpg",
       "video": "/assets/videos/blood-motion-demo.mp4",
-      "id": "disp-96"
+      "id": "disp-98"
     },
     {
       "date": "2026-12-14",
@@ -5478,7 +4763,7 @@
       "mediaType": "none",
       "thumbnail": null,
       "video": null,
-      "id": "disp-46"
+      "id": "disp-48"
     },
     {
       "date": "2026-12-14",
@@ -5493,7 +4778,7 @@
       "mediaType": "image",
       "thumbnail": null,
       "video": null,
-      "id": "disp-47"
+      "id": "disp-49"
     },
     {
       "date": "2026-12-14",
@@ -5510,7 +4795,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-50"
+      "id": "disp-52"
     },
     {
       "date": "2026-12-14",
@@ -5527,7 +4812,7 @@
       "mediaType": "video",
       "thumbnail": null,
       "video": null,
-      "id": "disp-51"
+      "id": "disp-53"
     },
     {
       "date": "2026-12-14",
@@ -5542,7 +4827,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/blood.png",
       "video": null,
-      "id": "disp-69"
+      "id": "disp-71"
     },
     {
       "date": "2026-12-14",
@@ -5557,7 +4842,7 @@
       "mediaType": "image",
       "thumbnail": "/assets/demos/parabox.jpg",
       "video": null,
-      "id": "disp-90"
+      "id": "disp-92"
     },
     {
       "date": "2026-12-14",
@@ -5572,7 +4857,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/blood.png",
       "video": null,
-      "id": "disp-91"
+      "id": "disp-93"
     },
     {
       "date": "2026-12-13",
@@ -5587,7 +4872,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/demos/baku-demo.jpg",
       "video": "/assets/videos/baku-launch.mp4",
-      "id": "disp-52"
+      "id": "disp-54"
     },
     {
       "date": "2026-12-13",
@@ -5602,7 +4887,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/rune.png",
       "video": "/assets/videos/rune-updater.mp4",
-      "id": "disp-146"
+      "id": "disp-148"
     },
     {
       "date": "2026-12-13",
@@ -5617,14 +4902,14 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-168"
+      "id": "disp-170"
     },
     {
       "date": "2026-12-13",
       "builderHandle": "simonklee",
       "builderName": "Simon Klee",
       "builderAvatar": "/assets/avatars/simonklee.jpg",
-      "productSlug": "opentui",
+      "productSlug": "opencode",
       "productName": "OpenCode Native Terminal (opencode-native)",
       "summary": "Built and published preview builds of the native Rust 1:1 port of the OpenCode CLI/TUI built on new OpenTUI C-ABI bindings (talking to the same TypeScript server), featuring self-updating `opencode-native update`.",
       "tweetUrl": "https://x.com/simonklee/status/2132062103934804366",
@@ -5632,9 +4917,9 @@
         "https://t.co/gKnrIuKAA4"
       ],
       "mediaType": "video",
-      "thumbnail": "/assets/products/opentui.png",
-      "video": null,
-      "id": "disp-169"
+      "thumbnail": "/assets/products/opencode-desktop.webp",
+      "video": "/assets/videos/opencode-native-tui.mp4",
+      "id": "disp-171"
     },
     {
       "date": "2026-12-12",
@@ -5664,7 +4949,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/openmono-cover.png",
       "video": null,
-      "id": "disp-70"
+      "id": "disp-72"
     },
     {
       "date": "2026-12-12",
@@ -5681,7 +4966,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/demos/baku-demo.jpg",
       "video": "/assets/videos/baku-launch.mp4",
-      "id": "disp-100"
+      "id": "disp-102"
     },
     {
       "date": "2026-12-12",
@@ -5698,7 +4983,7 @@
       "mediaType": "video",
       "thumbnail": null,
       "video": null,
-      "id": "disp-110"
+      "id": "disp-112"
     },
     {
       "date": "2026-12-12",
@@ -5713,7 +4998,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/demos/baku-demo.jpg",
       "video": null,
-      "id": "disp-121"
+      "id": "disp-123"
     },
     {
       "date": "2026-12-12",
@@ -5728,7 +5013,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/rune.png",
       "video": null,
-      "id": "disp-147"
+      "id": "disp-149"
     },
     {
       "date": "2026-12-11",
@@ -5771,9 +5056,9 @@
       "tweetUrl": "https://x.com/opencode/status/2131442151129018728",
       "externalLinks": [],
       "mediaType": "video",
-      "thumbnail": "/assets/demos/opencode-go.jpg",
+      "thumbnail": "/assets/products/opencode-console.png",
       "video": null,
-      "id": "disp-74"
+      "id": "disp-76"
     },
     {
       "date": "2026-12-11",
@@ -5791,24 +5076,24 @@
       "mediaType": "image",
       "thumbnail": "/assets/products/blood.png",
       "video": null,
-      "id": "disp-87"
+      "id": "disp-89"
     },
     {
       "date": "2026-12-11",
       "builderHandle": "ryanvogel",
       "builderName": "Ryan Vogel",
       "builderAvatar": "/assets/avatars/ryanvogel.jpg",
-      "productSlug": "blood",
+      "productSlug": "crypt",
       "productName": "Crypt",
       "summary": "Local-first, agent-first mail client ('Crypt: your mail, on your machines') shipping with IMAP by default for Gmail (checking every minute) plus iCloud/generic IMAP, automatic action notes on emails requiring follow-up, currently being rewritten in Blood Rune.",
       "tweetUrl": "https://x.com/ryanvogel/status/2131460791195070615",
       "externalLinks": [
         "https://anoma.ly/crypt"
       ],
-      "mediaType": "video",
-      "thumbnail": "/assets/products/blood.png",
+      "mediaType": "image",
+      "thumbnail": "/assets/demos/crypt-demo.jpg",
       "video": null,
-      "id": "disp-95"
+      "id": "disp-97"
     },
     {
       "date": "2026-12-11",
@@ -5823,7 +5108,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/blood.png",
       "video": "/assets/videos/blood-motion-demo.mp4",
-      "id": "disp-122"
+      "id": "disp-124"
     },
     {
       "date": "2026-12-11",
@@ -5838,7 +5123,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/blood.png",
       "video": null,
-      "id": "disp-123"
+      "id": "disp-125"
     },
     {
       "date": "2026-12-11",
@@ -5853,7 +5138,7 @@
       "mediaType": "image",
       "thumbnail": "/assets/products/psychoscript.jpg",
       "video": null,
-      "id": "disp-124"
+      "id": "disp-126"
     },
     {
       "date": "2026-12-11",
@@ -5868,7 +5153,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/rune.png",
       "video": null,
-      "id": "disp-148"
+      "id": "disp-150"
     },
     {
       "date": "2026-12-11",
@@ -5883,7 +5168,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/rune.png",
       "video": null,
-      "id": "disp-149"
+      "id": "disp-151"
     },
     {
       "date": "2026-12-11",
@@ -5898,7 +5183,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": "/assets/videos/opencode-native-tui.mp4",
-      "id": "disp-170"
+      "id": "disp-172"
     },
     {
       "date": "2026-12-11",
@@ -5911,9 +5196,9 @@
       "tweetUrl": "https://x.com/alan__rice/status/2131443341183324362",
       "externalLinks": [],
       "mediaType": "video",
-      "thumbnail": "/assets/demos/opencode-go.jpg",
+      "thumbnail": "/assets/products/opencode-console.png",
       "video": null,
-      "id": "disp-183"
+      "id": "disp-185"
     },
     {
       "date": "2026-12-10",
@@ -5946,7 +5231,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/blood.png",
       "video": null,
-      "id": "disp-92"
+      "id": "disp-94"
     },
     {
       "date": "2026-12-10",
@@ -5963,7 +5248,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/tear.png",
       "video": "/assets/videos/tear-launch.mp4",
-      "id": "disp-105"
+      "id": "disp-107"
     },
     {
       "date": "2026-12-10",
@@ -5978,7 +5263,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": "/assets/videos/opencode-native-tui.mp4",
-      "id": "disp-150"
+      "id": "disp-152"
     },
     {
       "date": "2026-12-10",
@@ -5993,7 +5278,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/tear.png",
       "video": null,
-      "id": "disp-157"
+      "id": "disp-159"
     },
     {
       "date": "2026-12-10",
@@ -6008,7 +5293,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/tear.png",
       "video": null,
-      "id": "disp-184"
+      "id": "disp-186"
     },
     {
       "date": "2026-12-09",
@@ -6038,7 +5323,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-75"
+      "id": "disp-77"
     },
     {
       "date": "2026-12-09",
@@ -6051,9 +5336,9 @@
       "tweetUrl": "https://x.com/opencode/status/2130716914465042700",
       "externalLinks": [],
       "mediaType": "image",
-      "thumbnail": "/assets/demos/opencode-go.jpg",
+      "thumbnail": "/assets/products/opencode-console.png",
       "video": null,
-      "id": "disp-76"
+      "id": "disp-78"
     },
     {
       "date": "2026-12-09",
@@ -6066,9 +5351,9 @@
       "tweetUrl": "https://x.com/alan__rice/status/2130734152597336158",
       "externalLinks": [],
       "mediaType": "image",
-      "thumbnail": "/assets/demos/opencode-go.jpg",
+      "thumbnail": "/assets/products/opencode-console.png",
       "video": null,
-      "id": "disp-185"
+      "id": "disp-187"
     },
     {
       "date": "2026-12-08",
@@ -6083,7 +5368,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-77"
+      "id": "disp-79"
     },
     {
       "date": "2026-12-08",
@@ -6098,7 +5383,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/rune.png",
       "video": null,
-      "id": "disp-151"
+      "id": "disp-153"
     },
     {
       "date": "2026-12-08",
@@ -6113,7 +5398,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": "/assets/videos/opencode-native-tui.mp4",
-      "id": "disp-171"
+      "id": "disp-173"
     },
     {
       "date": "2026-12-08",
@@ -6126,9 +5411,9 @@
       "tweetUrl": "https://x.com/alan__rice/status/2130157379740377522",
       "externalLinks": [],
       "mediaType": "video",
-      "thumbnail": "/assets/demos/opencode-go.jpg",
+      "thumbnail": "/assets/products/opencode-console.png",
       "video": null,
-      "id": "disp-186"
+      "id": "disp-188"
     },
     {
       "date": "2026-12-07",
@@ -6141,24 +5426,24 @@
       "tweetUrl": "https://x.com/opencode/status/2129969714910884194",
       "externalLinks": [],
       "mediaType": "image",
-      "thumbnail": "/assets/demos/opencode-go.jpg",
+      "thumbnail": "/assets/products/opencode-console.png",
       "video": null,
-      "id": "disp-78"
+      "id": "disp-80"
     },
     {
       "date": "2026-12-07",
       "builderHandle": "ryanvogel",
       "builderName": "Ryan Vogel",
       "builderAvatar": "/assets/avatars/ryanvogel.jpg",
-      "productSlug": "sidetone",
+      "productSlug": "nightmail",
       "productName": "Hark (paging setup for Nightmail)",
       "summary": "Critical infrastructure/email alerting using Hark paging with Apple Critical Alerts to wake Ryan up for Nightmail incidents.",
       "tweetUrl": "https://x.com/ryanvogel/status/2129738632080625754",
       "externalLinks": [],
       "mediaType": "image",
-      "thumbnail": "/assets/products/sidetone.png",
+      "thumbnail": "/assets/products/nightmail-dashboard.png",
       "video": null,
-      "id": "disp-99"
+      "id": "disp-101"
     },
     {
       "date": "2026-12-07",
@@ -6173,22 +5458,22 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-125"
+      "id": "disp-127"
     },
     {
       "date": "2026-12-07",
       "builderHandle": "simonklee",
       "builderName": "Simon Klee",
       "builderAvatar": "/assets/avatars/simonklee.jpg",
-      "productSlug": "opentui",
+      "productSlug": "opencode",
       "productName": "OpenCode TUI Inline Video & Picture-in-Picture Player",
       "summary": "Shipped experimental opt-in inline video and picture-in-picture video playback directly inside the OpenCode terminal UI (decoding frames via ffmpeg and rendering via OpenTUI Kitty graphics synced to audio).",
       "tweetUrl": "https://x.com/simonklee/status/2129969035055903000",
       "externalLinks": [],
       "mediaType": "video",
-      "thumbnail": "/assets/products/opentui.png",
-      "video": null,
-      "id": "disp-172"
+      "thumbnail": "/assets/products/opencode-desktop.webp",
+      "video": "/assets/videos/opencode-native-tui.mp4",
+      "id": "disp-174"
     },
     {
       "date": "2026-12-05",
@@ -6203,7 +5488,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-152"
+      "id": "disp-154"
     },
     {
       "date": "2026-12-05",
@@ -6218,7 +5503,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-153"
+      "id": "disp-155"
     },
     {
       "date": "2026-12-03",
@@ -6231,9 +5516,9 @@
       "tweetUrl": "https://x.com/fanjie/status/2128576826515607970",
       "externalLinks": [],
       "mediaType": "image",
-      "thumbnail": "/assets/demos/opencode-go.jpg",
+      "thumbnail": "/assets/products/opencode-console.png",
       "video": null,
-      "id": "disp-53"
+      "id": "disp-55"
     },
     {
       "date": "2026-12-03",
@@ -6246,9 +5531,9 @@
       "tweetUrl": "https://x.com/fanjie/status/2128571842768310558",
       "externalLinks": [],
       "mediaType": "image",
-      "thumbnail": "/assets/demos/opencode-go.jpg",
+      "thumbnail": "/assets/products/opencode-console.png",
       "video": null,
-      "id": "disp-54"
+      "id": "disp-56"
     },
     {
       "date": "2026-12-03",
@@ -6266,7 +5551,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/nightmail-dashboard.png",
       "video": null,
-      "id": "disp-94"
+      "id": "disp-96"
     },
     {
       "date": "2026-12-02",
@@ -6283,7 +5568,7 @@
       "mediaType": "image",
       "thumbnail": null,
       "video": null,
-      "id": "disp-97"
+      "id": "disp-99"
     },
     {
       "date": "2026-12-02",
@@ -6298,7 +5583,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/openmono-cover.png",
       "video": null,
-      "id": "disp-187"
+      "id": "disp-189"
     },
     {
       "date": "2026-12-01",
@@ -6328,7 +5613,7 @@
       "mediaType": "none",
       "thumbnail": null,
       "video": null,
-      "id": "disp-111"
+      "id": "disp-113"
     },
     {
       "date": "2026-11-30",
@@ -6345,7 +5630,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/demos/opencode-mobile.jpg",
       "video": null,
-      "id": "disp-79"
+      "id": "disp-81"
     },
     {
       "date": "2026-11-30",
@@ -6362,22 +5647,22 @@
       "mediaType": "image",
       "thumbnail": "/assets/products/opencode-data.jpg",
       "video": null,
-      "id": "disp-80"
+      "id": "disp-82"
     },
     {
       "date": "2026-11-30",
       "builderHandle": "adamhearn",
       "builderName": "Adam Hearn",
       "builderAvatar": "/assets/avatars/adamhearn.jpg",
-      "productSlug": "psychoscript",
+      "productSlug": "opencode",
       "productName": "OpenCode",
       "summary": "Core product Adam joined Anomaly to build; highlighted DeepSeek 4.1 Flash token efficiency on opencode free/go/api, full codemode, and `opencode serve` handling multiple agents in one server process.",
       "tweetUrl": "https://x.com/adamhearn/status/2127460874495656359",
       "externalLinks": [],
       "mediaType": "video",
-      "thumbnail": "/assets/products/psychoscript.jpg",
-      "video": null,
-      "id": "disp-112"
+      "thumbnail": "/assets/products/opencode-desktop.webp",
+      "video": "/assets/videos/opencode-native-tui.mp4",
+      "id": "disp-114"
     },
     {
       "date": "2026-11-30",
@@ -6392,22 +5677,22 @@
       "mediaType": "image",
       "thumbnail": "/assets/products/psychoscript.jpg",
       "video": null,
-      "id": "disp-126"
+      "id": "disp-128"
     },
     {
       "date": "2026-11-29",
       "builderHandle": "opencode",
       "builderName": "OpenCode",
       "builderAvatar": "/assets/avatars/opencode.jpg",
-      "productSlug": "psychoscript",
+      "productSlug": "opencode",
       "productName": "OpenCode Automations (OpenCode 2.4.0)",
       "summary": "Launches Automations in OpenCode 2.4.0 (Nov 23) + video showcase (Nov 29): agents create scheduled or MCP-event-triggered automations running prompts, shell commands, or codemode scripts.",
       "tweetUrl": "https://x.com/opencode/status/2127112496519528559",
       "externalLinks": [],
       "mediaType": "video",
-      "thumbnail": "/assets/products/psychoscript.jpg",
-      "video": null,
-      "id": "disp-81"
+      "thumbnail": "/assets/products/opencode-desktop.webp",
+      "video": "/assets/videos/opencode-native-tui.mp4",
+      "id": "disp-83"
     },
     {
       "date": "2026-11-29",
@@ -6422,7 +5707,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-158"
+      "id": "disp-160"
     },
     {
       "date": "2026-11-28",
@@ -6439,7 +5724,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-55"
+      "id": "disp-57"
     },
     {
       "date": "2026-11-27",
@@ -6454,7 +5739,7 @@
       "mediaType": "none",
       "thumbnail": null,
       "video": null,
-      "id": "disp-56"
+      "id": "disp-58"
     },
     {
       "date": "2026-11-27",
@@ -6471,7 +5756,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/rune.png",
       "video": null,
-      "id": "disp-82"
+      "id": "disp-84"
     },
     {
       "date": "2026-11-27",
@@ -6489,7 +5774,7 @@
       "mediaType": "image",
       "thumbnail": null,
       "video": null,
-      "id": "disp-136"
+      "id": "disp-138"
     },
     {
       "date": "2026-11-26",
@@ -6504,7 +5789,7 @@
       "mediaType": "video",
       "thumbnail": null,
       "video": null,
-      "id": "disp-173"
+      "id": "disp-175"
     },
     {
       "date": "2026-11-25",
@@ -6517,24 +5802,24 @@
       "tweetUrl": "https://x.com/fanjie/status/2125474357522620544",
       "externalLinks": [],
       "mediaType": "image",
-      "thumbnail": "/assets/demos/opencode-go.jpg",
+      "thumbnail": "/assets/products/opencode-console.png",
       "video": null,
-      "id": "disp-57"
+      "id": "disp-59"
     },
     {
       "date": "2026-11-25",
       "builderHandle": "opencode",
       "builderName": "OpenCode",
       "builderAvatar": "/assets/avatars/opencode.jpg",
-      "productSlug": "opencode-console",
+      "productSlug": "opencode",
       "productName": "OpenCode Video Generation Tool",
       "summary": "Adds native video generation tool to OpenCode with Grok Imagine and Gemini Omni via OpenCode Console.",
       "tweetUrl": "https://x.com/opencode/status/2125737965871681587",
       "externalLinks": [],
       "mediaType": "video",
-      "thumbnail": "/assets/demos/opencode-go.jpg",
-      "video": null,
-      "id": "disp-83"
+      "thumbnail": "/assets/products/opencode-desktop.webp",
+      "video": "/assets/videos/opencode-native-tui.mp4",
+      "id": "disp-85"
     },
     {
       "date": "2026-11-25",
@@ -6551,14 +5836,14 @@
       "mediaType": "image",
       "thumbnail": "/assets/products/psychoscript.jpg",
       "video": null,
-      "id": "disp-84"
+      "id": "disp-86"
     },
     {
       "date": "2026-11-25",
       "builderHandle": "jlongster",
       "builderName": "James Long",
       "builderAvatar": "/assets/avatars/jlongster.jpg",
-      "productSlug": "baku",
+      "productSlug": "psychoscript",
       "productName": "PsychoScript",
       "summary": "Confined, lightweight JavaScript runtime & bytecode VM (no WebAssembly) extracted from OpenCode's codemode that can pause and resume mid-execution, plus a Rust port for embedding JS scripting in native apps (also adopted by kmdr's Baku).",
       "tweetUrl": "https://x.com/jlongster/status/2125705548020543902",
@@ -6566,10 +5851,10 @@
         "https://psychoscript.com",
         "https://jamesbox.exe.xyz/vmblog/"
       ],
-      "mediaType": "video",
-      "thumbnail": "/assets/demos/baku-demo.jpg",
+      "mediaType": "image",
+      "thumbnail": "/assets/products/psychoscript.jpg",
       "video": null,
-      "id": "disp-106"
+      "id": "disp-108"
     },
     {
       "date": "2026-11-25",
@@ -6584,7 +5869,7 @@
       "mediaType": "image",
       "thumbnail": "/assets/products/psychoscript.jpg",
       "video": null,
-      "id": "disp-127"
+      "id": "disp-129"
     },
     {
       "date": "2026-11-25",
@@ -6599,7 +5884,7 @@
       "mediaType": "image",
       "thumbnail": null,
       "video": null,
-      "id": "disp-128"
+      "id": "disp-130"
     },
     {
       "date": "2026-11-25",
@@ -6614,7 +5899,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-129"
+      "id": "disp-131"
     },
     {
       "date": "2026-11-25",
@@ -6627,9 +5912,9 @@
       "tweetUrl": "https://x.com/rekram11/status/2125434225859887138",
       "externalLinks": [],
       "mediaType": "image",
-      "thumbnail": "/assets/demos/opencode-go.jpg",
+      "thumbnail": "/assets/products/opencode-console.png",
       "video": null,
-      "id": "disp-130"
+      "id": "disp-132"
     },
     {
       "date": "2026-11-25",
@@ -6644,7 +5929,7 @@
       "mediaType": "image",
       "thumbnail": "/assets/products/psychoscript.jpg",
       "video": null,
-      "id": "disp-159"
+      "id": "disp-161"
     },
     {
       "date": "2026-11-23",
@@ -6661,7 +5946,7 @@
       "mediaType": "image",
       "thumbnail": "/assets/products/spaceman-intro.jpg",
       "video": null,
-      "id": "disp-93"
+      "id": "disp-95"
     },
     {
       "date": "2026-11-22",
@@ -6676,7 +5961,7 @@
       "mediaType": "none",
       "thumbnail": null,
       "video": null,
-      "id": "disp-38"
+      "id": "disp-40"
     },
     {
       "date": "2026-11-21",
@@ -6691,9 +5976,9 @@
         "https://t.co/FsyNAciDT1"
       ],
       "mediaType": "image",
-      "thumbnail": "/assets/demos/opencode-go.jpg",
+      "thumbnail": "/assets/products/opencode-console.png",
       "video": null,
-      "id": "disp-85"
+      "id": "disp-87"
     },
     {
       "date": "2026-11-21",
@@ -6706,9 +5991,9 @@
       "tweetUrl": "https://x.com/Neriousy/status/2124194334115254351",
       "externalLinks": [],
       "mediaType": "image",
-      "thumbnail": "/assets/demos/opencode-go.jpg",
+      "thumbnail": "/assets/products/opencode-console.png",
       "video": null,
-      "id": "disp-160"
+      "id": "disp-162"
     },
     {
       "date": "2026-11-18",
@@ -6725,7 +6010,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/brand/og-image.png",
       "video": null,
-      "id": "disp-58"
+      "id": "disp-60"
     },
     {
       "date": "2026-11-17",
@@ -6738,9 +6023,9 @@
       "tweetUrl": "https://x.com/fanjie/status/2122617150997414294",
       "externalLinks": [],
       "mediaType": "image",
-      "thumbnail": "/assets/demos/opencode-go.jpg",
+      "thumbnail": "/assets/products/opencode-console.png",
       "video": null,
-      "id": "disp-59"
+      "id": "disp-61"
     },
     {
       "date": "2026-11-17",
@@ -6755,7 +6040,7 @@
       "mediaType": "image",
       "thumbnail": "/assets/products/opentui.png",
       "video": null,
-      "id": "disp-174"
+      "id": "disp-176"
     },
     {
       "date": "2026-11-12",
@@ -6770,14 +6055,14 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-131"
+      "id": "disp-133"
     },
     {
       "date": "2026-11-12",
       "builderHandle": "simonklee",
       "builderName": "Simon Klee",
       "builderAvatar": "/assets/avatars/simonklee.jpg",
-      "productSlug": "opentui",
+      "productSlug": "opencode",
       "productName": "OpenCode Native TUI Debut",
       "summary": "Unveiled his 1:1 native port of the OpenCode CLI built on new OpenTUI bindings (598 likes) and published initial preview builds.",
       "tweetUrl": "https://x.com/simonklee/status/2120877420089590028",
@@ -6785,9 +6070,9 @@
         "https://t.co/w5H3D5OjFa"
       ],
       "mediaType": "video",
-      "thumbnail": "/assets/products/opentui.png",
-      "video": null,
-      "id": "disp-175"
+      "thumbnail": "/assets/products/opencode-desktop.webp",
+      "video": "/assets/videos/opencode-native-tui.mp4",
+      "id": "disp-177"
     },
     {
       "date": "2026-11-11",
@@ -6804,7 +6089,7 @@
       "mediaType": "video",
       "thumbnail": null,
       "video": null,
-      "id": "disp-102"
+      "id": "disp-104"
     },
     {
       "date": "2026-11-11",
@@ -6822,7 +6107,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-103"
+      "id": "disp-105"
     },
     {
       "date": "2026-11-10",
@@ -6839,7 +6124,7 @@
       "mediaType": "image",
       "thumbnail": null,
       "video": null,
-      "id": "disp-137"
+      "id": "disp-139"
     },
     {
       "date": "2026-11-07",
@@ -6854,7 +6139,7 @@
       "mediaType": "image",
       "thumbnail": "/assets/products/browse.png",
       "video": null,
-      "id": "disp-61"
+      "id": "disp-63"
     },
     {
       "date": "2026-11-07",
@@ -6872,7 +6157,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/blood.png",
       "video": null,
-      "id": "disp-86"
+      "id": "disp-88"
     },
     {
       "date": "2026-11-07",
@@ -6887,7 +6172,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/blood.png",
       "video": null,
-      "id": "disp-132"
+      "id": "disp-134"
     },
     {
       "date": "2026-11-03",
@@ -6905,7 +6190,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/textjs-console.png",
       "video": null,
-      "id": "disp-62"
+      "id": "disp-64"
     },
     {
       "date": "2026-11-02",
@@ -6923,7 +6208,7 @@
       "mediaType": "image",
       "thumbnail": "/assets/products/textjs-console.png",
       "video": null,
-      "id": "disp-63"
+      "id": "disp-65"
     },
     {
       "date": "2026-10-31",
@@ -6940,7 +6225,7 @@
       "mediaType": "image",
       "thumbnail": "/assets/products/grim.png",
       "video": null,
-      "id": "disp-107"
+      "id": "disp-109"
     },
     {
       "date": "2026-10-31",
@@ -6957,7 +6242,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-138"
+      "id": "disp-140"
     },
     {
       "date": "2026-10-31",
@@ -6972,7 +6257,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/hex-hero.webp",
       "video": null,
-      "id": "disp-161"
+      "id": "disp-163"
     },
     {
       "date": "2026-10-30",
@@ -6987,7 +6272,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-133"
+      "id": "disp-135"
     },
     {
       "date": "2026-10-30",
@@ -7002,7 +6287,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-134"
+      "id": "disp-136"
     },
     {
       "date": "2026-10-29",
@@ -7017,7 +6302,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": "/assets/videos/opencode-native-tui.mp4",
-      "id": "disp-162"
+      "id": "disp-164"
     },
     {
       "date": "2026-10-28",
@@ -7032,7 +6317,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": "/assets/videos/opencode-native-tui.mp4",
-      "id": "disp-163"
+      "id": "disp-165"
     },
     {
       "date": "2026-10-27",
@@ -7047,7 +6332,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": "/assets/videos/opencode-native-tui.mp4",
-      "id": "disp-154"
+      "id": "disp-156"
     },
     {
       "date": "2026-10-25",
@@ -7062,7 +6347,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": "/assets/videos/opencode-native-tui.mp4",
-      "id": "disp-164"
+      "id": "disp-166"
     },
     {
       "date": "2026-10-22",
@@ -7079,7 +6364,7 @@
       "mediaType": "image",
       "thumbnail": "/assets/products/isocast-app.png",
       "video": null,
-      "id": "disp-98"
+      "id": "disp-100"
     },
     {
       "date": "2026-10-22",
@@ -7094,22 +6379,22 @@
       "mediaType": "image",
       "thumbnail": "/assets/products/psychoscript.jpg",
       "video": null,
-      "id": "disp-135"
+      "id": "disp-137"
     },
     {
       "date": "2026-10-21",
       "builderHandle": "Neriousy",
       "builderName": "Filip Hejmowski",
       "builderAvatar": "/assets/avatars/Neriousy.jpg",
-      "productSlug": "opencode-mobile",
+      "productSlug": "opencode",
       "productName": "OpenCode Desktop Voice Mode (prototype)",
       "summary": "Forked OpenCode Desktop to add voice mode after getting hooked on voice mode in OpenCode Mobile.",
       "tweetUrl": "https://x.com/Neriousy/status/2112822070866284596",
       "externalLinks": [],
       "mediaType": "video",
-      "thumbnail": "/assets/demos/opencode-mobile.jpg",
-      "video": null,
-      "id": "disp-165"
+      "thumbnail": "/assets/products/opencode-desktop.webp",
+      "video": "/assets/videos/opencode-native-tui.mp4",
+      "id": "disp-167"
     },
     {
       "date": "2026-10-17",
@@ -7124,7 +6409,7 @@
       "mediaType": "video",
       "thumbnail": null,
       "video": null,
-      "id": "disp-119"
+      "id": "disp-121"
     },
     {
       "date": "2026-10-08",
@@ -7139,7 +6424,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opentui.png",
       "video": null,
-      "id": "disp-176"
+      "id": "disp-178"
     },
     {
       "date": "2026-09-22",
@@ -7154,7 +6439,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-139"
+      "id": "disp-141"
     },
     {
       "date": "2026-09-17",
@@ -7171,7 +6456,7 @@
       "mediaType": "video",
       "thumbnail": null,
       "video": null,
-      "id": "disp-177"
+      "id": "disp-179"
     },
     {
       "date": "2026-09-16",
@@ -7188,7 +6473,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-178"
+      "id": "disp-180"
     },
     {
       "date": "2026-09-14",
@@ -7203,7 +6488,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opentui.png",
       "video": null,
-      "id": "disp-104"
+      "id": "disp-106"
     },
     {
       "date": "2026-09-06",
@@ -7218,7 +6503,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-166"
+      "id": "disp-168"
     },
     {
       "date": "2026-08-28",
@@ -7235,7 +6520,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opentui.png",
       "video": null,
-      "id": "disp-179"
+      "id": "disp-181"
     },
     {
       "date": "2026-08-25",
@@ -7254,7 +6539,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opentui.png",
       "video": null,
-      "id": "disp-101"
+      "id": "disp-103"
     },
     {
       "date": "2026-08-24",
@@ -7271,7 +6556,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": null,
-      "id": "disp-140"
+      "id": "disp-142"
     },
     {
       "date": "2026-07-29",
@@ -7288,7 +6573,7 @@
       "mediaType": "video",
       "thumbnail": "/assets/products/opencode-desktop.webp",
       "video": "/assets/videos/opencode-native-tui.mp4",
-      "id": "disp-141"
+      "id": "disp-143"
     },
     {
       "date": "2026-07-27",
@@ -7305,7 +6590,7 @@
       "mediaType": "none",
       "thumbnail": null,
       "video": null,
-      "id": "disp-142"
+      "id": "disp-144"
     }
   ],
   "mediaVault": [
@@ -7654,22 +6939,13 @@
       "id": "media-37"
     },
     {
-      "title": "Scrawl",
-      "subtitle": "Show a coding agent a problem: record screen, voice, and live drawing markup into one compact bundle.",
-      "productSlug": "scrawl",
-      "kind": "screenshot",
-      "src": "/assets/products/scrawl.png",
-      "url": "https://scrawl.kitlangton.com",
-      "id": "media-38"
-    },
-    {
       "title": "Darkline",
       "subtitle": "100% free, open-source native PDF viewer & editor across macOS, Linux, Windows, Web & MCP.",
       "productSlug": "darkline",
       "kind": "screenshot",
       "src": "/assets/products/darkline.png",
       "url": "https://anoma.ly/darkline",
-      "id": "media-39"
+      "id": "media-38"
     },
     {
       "title": "Psychoscript",
@@ -7678,7 +6954,7 @@
       "kind": "screenshot",
       "src": "/assets/products/psychoscript.jpg",
       "url": "https://psychoscript.com",
-      "id": "media-40"
+      "id": "media-39"
     },
     {
       "title": "Psychoscript",
@@ -7687,16 +6963,7 @@
       "kind": "screenshot",
       "src": "/assets/products/psychoscript-tab.webp",
       "url": "https://psychoscript.com",
-      "id": "media-41"
-    },
-    {
-      "title": "Sidetone (formerly Hark)",
-      "subtitle": "Free iPhone notifications, Apple Critical Alerts paging, agent approvals, Live Activities & mini apps via CLI + MCP.",
-      "productSlug": "sidetone",
-      "kind": "screenshot",
-      "src": "/assets/products/sidetone.png",
-      "url": "https://sidetone.page",
-      "id": "media-42"
+      "id": "media-40"
     },
     {
       "title": "BLACKOUT",
@@ -7705,7 +6972,7 @@
       "kind": "screenshot",
       "src": "/assets/products/blackout.png",
       "url": "https://anoma.ly/arcade/blackout/",
-      "id": "media-43"
+      "id": "media-41"
     },
     {
       "title": "BLACKOUT",
@@ -7714,7 +6981,7 @@
       "kind": "screenshot",
       "src": "/assets/products/blackout-env.png",
       "url": "https://anoma.ly/arcade/blackout/",
-      "id": "media-44"
+      "id": "media-42"
     },
     {
       "title": "Blood Motion",
@@ -7723,7 +6990,7 @@
       "kind": "screenshot",
       "src": "/assets/demos/blood-motion.jpg",
       "url": "https://blood-lang.org",
-      "id": "media-45"
+      "id": "media-43"
     },
     {
       "title": "Rebase",
@@ -7732,7 +6999,7 @@
       "kind": "screenshot",
       "src": "/assets/products/rebase.png",
       "url": "https://rebase.tv",
-      "id": "media-46"
+      "id": "media-44"
     },
     {
       "title": "bpsx",
@@ -7741,7 +7008,7 @@
       "kind": "screenshot",
       "src": "/assets/products/bpsx.jpg",
       "url": "https://psx.kitlangton.com/",
-      "id": "media-47"
+      "id": "media-45"
     },
     {
       "title": "Blood Boy (bgba)",
@@ -7750,7 +7017,7 @@
       "kind": "screenshot",
       "src": "/assets/products/blood-boy.jpg",
       "url": "https://gba.kitlangton.com/",
-      "id": "media-48"
+      "id": "media-46"
     },
     {
       "title": "Anomaly Arcade",
@@ -7759,7 +7026,7 @@
       "kind": "screenshot",
       "src": "/assets/products/anomaly-arcade.webp",
       "url": "https://anoma.ly/arcade/",
-      "id": "media-49"
+      "id": "media-47"
     },
     {
       "title": "Anomaly Arcade",
@@ -7768,7 +7035,7 @@
       "kind": "screenshot",
       "src": "/assets/products/anomaly-arcade-carrier.webp",
       "url": "https://anoma.ly/arcade/",
-      "id": "media-50"
+      "id": "media-48"
     },
     {
       "title": "Anomaly Arcade",
@@ -7777,7 +7044,16 @@
       "kind": "screenshot",
       "src": "/assets/products/anomaly-arcade-tank.jpg",
       "url": "https://anoma.ly/arcade/",
-      "id": "media-51"
+      "id": "media-49"
+    },
+    {
+      "title": "OpenCode Console & Go",
+      "subtitle": "Anomaly's AI inference gateway (1Q+ tokens/mo), $10/mo flat-rate OpenCode Go subscriptions & enterprise SSO/SCIM.",
+      "productSlug": "opencode-console",
+      "kind": "screenshot",
+      "src": "/assets/products/opencode-console.png",
+      "url": "https://opencode.ai/console",
+      "id": "media-50"
     },
     {
       "title": "SST",
@@ -7786,7 +7062,7 @@
       "kind": "screenshot",
       "src": "/assets/products/sst.png",
       "url": "https://sst.dev",
-      "id": "media-52"
+      "id": "media-51"
     },
     {
       "title": "models.dev",
@@ -7795,7 +7071,7 @@
       "kind": "screenshot",
       "src": "/assets/products/models-dev.png",
       "url": "https://models.dev",
-      "id": "media-53"
+      "id": "media-52"
     },
     {
       "title": "OpenAuth",
@@ -7804,7 +7080,7 @@
       "kind": "screenshot",
       "src": "/assets/products/openauth.png",
       "url": "https://openauth.js.org",
-      "id": "media-54"
+      "id": "media-53"
     },
     {
       "title": "OpenAuth",
@@ -7813,7 +7089,7 @@
       "kind": "screenshot",
       "src": "/assets/products/openauth-themes.png",
       "url": "https://openauth.js.org",
-      "id": "media-55"
+      "id": "media-54"
     },
     {
       "title": "Browse",
@@ -7822,7 +7098,7 @@
       "kind": "screenshot",
       "src": "/assets/products/browse.png",
       "url": "https://github.com/anomalyco/browse",
-      "id": "media-56"
+      "id": "media-55"
     },
     {
       "title": "Browse",
@@ -7831,7 +7107,7 @@
       "kind": "screenshot",
       "src": "/assets/products/browse-how.png",
       "url": "https://github.com/anomalyco/browse",
-      "id": "media-57"
+      "id": "media-56"
     },
     {
       "title": "Spaceman",
@@ -7840,7 +7116,7 @@
       "kind": "screenshot",
       "src": "/assets/products/spaceman-intro.jpg",
       "url": "https://anoma.ly/spaceman",
-      "id": "media-58"
+      "id": "media-57"
     },
     {
       "title": "Spaceman",
@@ -7849,7 +7125,7 @@
       "kind": "screenshot",
       "src": "/assets/products/spaceman.png",
       "url": "https://anoma.ly/spaceman",
-      "id": "media-59"
+      "id": "media-58"
     },
     {
       "title": "Deadbolt",
@@ -7858,7 +7134,7 @@
       "kind": "screenshot",
       "src": "/assets/products/deadbolt.png",
       "url": "https://github.com/anomalyco/deadbolt",
-      "id": "media-60"
+      "id": "media-59"
     },
     {
       "title": "OpenTunnel",
@@ -7867,7 +7143,7 @@
       "kind": "screenshot",
       "src": "/assets/products/opentunnel.png",
       "url": "https://opentunnel.xyz",
-      "id": "media-61"
+      "id": "media-60"
     },
     {
       "title": "Terminal Control",
@@ -7876,7 +7152,7 @@
       "kind": "screenshot",
       "src": "/assets/products/terminal-control.png",
       "url": "https://github.com/anomalyco/terminal-control",
-      "id": "media-62"
+      "id": "media-61"
     },
     {
       "title": "TextJS",
@@ -7885,7 +7161,7 @@
       "kind": "screenshot",
       "src": "/assets/products/textjs-console.png",
       "url": "https://textjs.org",
-      "id": "media-63"
+      "id": "media-62"
     },
     {
       "title": "TextJS",
@@ -7894,7 +7170,7 @@
       "kind": "screenshot",
       "src": "/assets/products/textjs.png",
       "url": "https://textjs.org",
-      "id": "media-64"
+      "id": "media-63"
     },
     {
       "title": "TextJS",
@@ -7903,7 +7179,7 @@
       "kind": "screenshot",
       "src": "/assets/demos/devtools-opencode.jpg",
       "url": "https://textjs.org",
-      "id": "media-65"
+      "id": "media-64"
     },
     {
       "title": "IsoCast",
@@ -7912,7 +7188,7 @@
       "kind": "screenshot",
       "src": "/assets/products/isocast-app.png",
       "url": "https://isocast.com",
-      "id": "media-66"
+      "id": "media-65"
     },
     {
       "title": "IsoCast",
@@ -7921,7 +7197,7 @@
       "kind": "screenshot",
       "src": "/assets/products/isocast.jpg",
       "url": "https://isocast.com",
-      "id": "media-67"
+      "id": "media-66"
     },
     {
       "title": "Nightmail",
@@ -7930,7 +7206,7 @@
       "kind": "screenshot",
       "src": "/assets/products/nightmail-dashboard.png",
       "url": "https://nightmail.dev",
-      "id": "media-68"
+      "id": "media-67"
     },
     {
       "title": "Nightmail",
@@ -7939,7 +7215,7 @@
       "kind": "screenshot",
       "src": "/assets/products/nightmail-scene.webp",
       "url": "https://nightmail.dev",
-      "id": "media-69"
+      "id": "media-68"
     },
     {
       "title": "Nightmail",
@@ -7948,7 +7224,7 @@
       "kind": "screenshot",
       "src": "/assets/products/nightmail.png",
       "url": "https://nightmail.dev",
-      "id": "media-70"
+      "id": "media-69"
     },
     {
       "title": "Hokum",
@@ -7957,7 +7233,7 @@
       "kind": "screenshot",
       "src": "/assets/products/hokum-settings.webp",
       "url": "https://hokum.app",
-      "id": "media-71"
+      "id": "media-70"
     },
     {
       "title": "Hokum",
@@ -7966,7 +7242,7 @@
       "kind": "screenshot",
       "src": "/assets/products/hokum.png",
       "url": "https://hokum.app",
-      "id": "media-72"
+      "id": "media-71"
     },
     {
       "title": "Crypt",
@@ -7975,7 +7251,7 @@
       "kind": "screenshot",
       "src": "/assets/demos/crypt-demo.jpg",
       "url": "https://anoma.ly/crypt",
-      "id": "media-73"
+      "id": "media-72"
     },
     {
       "title": "Strobe",
@@ -7984,7 +7260,7 @@
       "kind": "screenshot",
       "src": "/assets/products/strobe.png",
       "url": "https://github.com/anomalyco/strobe",
-      "id": "media-74"
+      "id": "media-73"
     },
     {
       "title": "Wrath",
@@ -7993,7 +7269,7 @@
       "kind": "screenshot",
       "src": "/assets/products/wrath.png",
       "url": "https://github.com/anomalyco/wrath",
-      "id": "media-75"
+      "id": "media-74"
     },
     {
       "title": "Grim",
@@ -8002,7 +7278,7 @@
       "kind": "screenshot",
       "src": "/assets/products/grim.png",
       "url": "https://grimnotes.app",
-      "id": "media-76"
+      "id": "media-75"
     },
     {
       "title": "OpenCode Mobile",
@@ -8011,7 +7287,7 @@
       "kind": "screenshot",
       "src": "/assets/demos/opencode-mobile.jpg",
       "url": "https://github.com/anomalyco/opencode-mobile",
-      "id": "media-77"
+      "id": "media-76"
     },
     {
       "title": "Justice",
@@ -8020,25 +7296,7 @@
       "kind": "screenshot",
       "src": "/assets/products/justice.png",
       "url": "https://github.com/anomalyco/justice",
-      "id": "media-78"
-    },
-    {
-      "title": "Sceneify",
-      "subtitle": "Configure and control OBS Studio from type-safe, Effect-native TypeScript — with a CLI to export existing scenes.",
-      "productSlug": "sceneify",
-      "kind": "screenshot",
-      "src": "/assets/products/sceneify.jpg",
-      "url": "https://sceneify.brendonovich.dev",
-      "id": "media-79"
-    },
-    {
-      "title": "OpenEval",
-      "subtitle": "Typed prompt-and-judge SDK, CLI, and visual evidence viewer for AI agent evaluations.",
-      "productSlug": "openeval",
-      "kind": "screenshot",
-      "src": "/assets/products/openeval.png",
-      "url": "https://openev.al",
-      "id": "media-80"
+      "id": "media-77"
     },
     {
       "title": "Ghostty Web",
@@ -8047,16 +7305,7 @@
       "kind": "screenshot",
       "src": "/assets/products/ghostty-web.gif",
       "url": "https://github.com/anomalyco/ghostty-web",
-      "id": "media-81"
-    },
-    {
-      "title": "Skulk",
-      "subtitle": "Your agent sleeps. The event wakes it — durable timers and event triggers for OpenCode sessions.",
-      "productSlug": "skulk",
-      "kind": "screenshot",
-      "src": "/assets/products/skulk.png",
-      "url": "https://skulk.kitlangton.com",
-      "id": "media-82"
+      "id": "media-78"
     },
     {
       "title": "Clip",
@@ -8065,7 +7314,7 @@
       "kind": "screenshot",
       "src": "/assets/products/clip.png",
       "url": "https://github.com/anomalyco/clip",
-      "id": "media-83"
+      "id": "media-79"
     },
     {
       "title": "Clip",
@@ -8074,7 +7323,7 @@
       "kind": "screenshot",
       "src": "/assets/products/clip-review.png",
       "url": "https://github.com/anomalyco/clip",
-      "id": "media-84"
+      "id": "media-80"
     },
     {
       "title": "Flicks",
@@ -8083,7 +7332,7 @@
       "kind": "screenshot",
       "src": "/assets/products/flicks.png",
       "url": "https://github.com/anomalyco/flicks",
-      "id": "media-85"
+      "id": "media-81"
     },
     {
       "title": "Flicks",
@@ -8092,7 +7341,7 @@
       "kind": "screenshot",
       "src": "/assets/products/flicks-detail.png",
       "url": "https://github.com/anomalyco/flicks",
-      "id": "media-86"
+      "id": "media-82"
     },
     {
       "title": "Phonecall",
@@ -8101,7 +7350,7 @@
       "kind": "screenshot",
       "src": "/assets/products/phonecall.png",
       "url": "https://github.com/anomalyco/phonecall",
-      "id": "media-87"
+      "id": "media-83"
     },
     {
       "title": "Jobmail",
@@ -8110,7 +7359,7 @@
       "kind": "screenshot",
       "src": "/assets/products/jobmail.png",
       "url": "https://github.com/anomalyco/jobmail",
-      "id": "media-88"
+      "id": "media-84"
     },
     {
       "title": "Bank",
@@ -8119,16 +7368,7 @@
       "kind": "screenshot",
       "src": "/assets/products/bank.jpg",
       "url": "https://anoma.ly/labs/bank",
-      "id": "media-89"
-    },
-    {
-      "title": "rune.recipes (Howl, Glam & Ronin)",
-      "subtitle": "Open-source Rune native app monorepo, live WebGPU showcase & signed macOS apps (Howl, Glam, Ronin).",
-      "productSlug": "rune-recipes",
-      "kind": "screenshot",
-      "src": "/assets/products/rune-recipes.png",
-      "url": "https://rune.recipes",
-      "id": "media-90"
+      "id": "media-85"
     },
     {
       "title": "Knobs",
@@ -8137,7 +7377,7 @@
       "kind": "screenshot",
       "src": "/assets/products/knobs.jpg",
       "url": "https://github.com/anomalyco/knobs",
-      "id": "media-91"
+      "id": "media-86"
     },
     {
       "title": "Bellhop",
@@ -8146,7 +7386,7 @@
       "kind": "screenshot",
       "src": "/assets/products/bellhop.png",
       "url": "https://blhp.app",
-      "id": "media-92"
+      "id": "media-87"
     },
     {
       "title": "Parabox (blood-gpu)",
@@ -8155,7 +7395,7 @@
       "kind": "screenshot",
       "src": "/assets/demos/parabox.jpg",
       "url": "https://github.com/gsimone",
-      "id": "media-93"
+      "id": "media-88"
     },
     {
       "title": "OpenCode Data",
@@ -8164,16 +7404,7 @@
       "kind": "screenshot",
       "src": "/assets/products/opencode-data.jpg",
       "url": "https://opencode.ai/data",
-      "id": "media-94"
-    },
-    {
-      "title": "Tooey",
-      "subtitle": "Multiplayer terminal UI (TUI) design tool built while designing OpenCode.",
-      "productSlug": "tooey",
-      "kind": "screenshot",
-      "src": "/assets/products/tooey.png",
-      "url": "https://tooey.design",
-      "id": "media-95"
+      "id": "media-89"
     },
     {
       "title": "OpenCode Mark",
@@ -8182,7 +7413,7 @@
       "kind": "logo",
       "src": "/assets/logos/opencode.png",
       "url": "https://opencode.ai",
-      "id": "media-96"
+      "id": "media-90"
     },
     {
       "title": "OpenTUI Mark",
@@ -8191,7 +7422,7 @@
       "kind": "logo",
       "src": "/assets/logos/opentui.svg",
       "url": "https://opentui.com/",
-      "id": "media-97"
+      "id": "media-91"
     },
     {
       "title": "Hex Mark",
@@ -8200,7 +7431,7 @@
       "kind": "logo",
       "src": "/assets/logos/hex.svg",
       "url": "https://anoma.ly/hex",
-      "id": "media-98"
+      "id": "media-92"
     },
     {
       "title": "Blood Mark",
@@ -8209,7 +7440,7 @@
       "kind": "logo",
       "src": "/assets/logos/blood.svg",
       "url": "https://blood-lang.org",
-      "id": "media-99"
+      "id": "media-93"
     },
     {
       "title": "Tear Mark",
@@ -8218,7 +7449,7 @@
       "kind": "logo",
       "src": "/assets/logos/tear.svg",
       "url": "https://github.com/anomalyco/tear",
-      "id": "media-100"
+      "id": "media-94"
     },
     {
       "title": "Baku Mark",
@@ -8227,7 +7458,7 @@
       "kind": "logo",
       "src": "/assets/logos/baku.svg",
       "url": "https://anoma.ly/baku",
-      "id": "media-101"
+      "id": "media-95"
     },
     {
       "title": "OpenMono Mark",
@@ -8236,7 +7467,7 @@
       "kind": "logo",
       "src": "/assets/logos/openmono.png",
       "url": "https://openmono.com",
-      "id": "media-102"
+      "id": "media-96"
     },
     {
       "title": "Darkline Mark",
@@ -8245,7 +7476,7 @@
       "kind": "logo",
       "src": "/assets/logos/darkline.svg",
       "url": "https://anoma.ly/darkline",
-      "id": "media-103"
+      "id": "media-97"
     },
     {
       "title": "Psychoscript Mark",
@@ -8254,7 +7485,7 @@
       "kind": "logo",
       "src": "/assets/logos/psychoscript.svg",
       "url": "https://psychoscript.com",
-      "id": "media-104"
+      "id": "media-98"
     },
     {
       "title": "Rebase Mark",
@@ -8263,7 +7494,7 @@
       "kind": "logo",
       "src": "/assets/logos/rebase.png",
       "url": "https://rebase.tv",
-      "id": "media-105"
+      "id": "media-99"
     },
     {
       "title": "Antarctica Challenge Mark",
@@ -8272,7 +7503,7 @@
       "kind": "logo",
       "src": "/assets/brand/icon-512.png",
       "url": "https://anoma.ly",
-      "id": "media-106"
+      "id": "media-100"
     },
     {
       "title": "SST Mark",
@@ -8281,7 +7512,7 @@
       "kind": "logo",
       "src": "/assets/logos/sst.svg",
       "url": "https://sst.dev",
-      "id": "media-107"
+      "id": "media-101"
     },
     {
       "title": "models.dev Mark",
@@ -8290,7 +7521,7 @@
       "kind": "logo",
       "src": "/assets/logos/models-dev.svg",
       "url": "https://models.dev",
-      "id": "media-108"
+      "id": "media-102"
     },
     {
       "title": "OpenAuth Mark",
@@ -8299,7 +7530,7 @@
       "kind": "logo",
       "src": "/assets/logos/openauth.svg",
       "url": "https://openauth.js.org",
-      "id": "media-109"
+      "id": "media-103"
     },
     {
       "title": "Browse Mark",
@@ -8308,7 +7539,7 @@
       "kind": "logo",
       "src": "/assets/logos/browse.svg",
       "url": "https://github.com/anomalyco/browse",
-      "id": "media-110"
+      "id": "media-104"
     },
     {
       "title": "Spaceman Mark",
@@ -8317,7 +7548,7 @@
       "kind": "logo",
       "src": "/assets/logos/spaceman.png",
       "url": "https://anoma.ly/spaceman",
-      "id": "media-111"
+      "id": "media-105"
     },
     {
       "title": "IsoCast Mark",
@@ -8326,7 +7557,7 @@
       "kind": "logo",
       "src": "/assets/logos/isocast.svg",
       "url": "https://isocast.com",
-      "id": "media-112"
+      "id": "media-106"
     },
     {
       "title": "Nightmail Mark",
@@ -8335,7 +7566,7 @@
       "kind": "logo",
       "src": "/assets/logos/nightmail.svg",
       "url": "https://nightmail.dev",
-      "id": "media-113"
+      "id": "media-107"
     },
     {
       "title": "Hokum Mark",
@@ -8344,7 +7575,7 @@
       "kind": "logo",
       "src": "/assets/logos/hokum.svg",
       "url": "https://hokum.app",
-      "id": "media-114"
+      "id": "media-108"
     },
     {
       "title": "Crypt Mark",
@@ -8353,7 +7584,7 @@
       "kind": "logo",
       "src": "/assets/logos/crypt.svg",
       "url": "https://anoma.ly/crypt",
-      "id": "media-115"
+      "id": "media-109"
     },
     {
       "title": "Grim Mark",
@@ -8362,7 +7593,7 @@
       "kind": "logo",
       "src": "/assets/logos/grim.png",
       "url": "https://grimnotes.app",
-      "id": "media-116"
+      "id": "media-110"
     },
     {
       "title": "Justice Mark",
@@ -8371,7 +7602,7 @@
       "kind": "logo",
       "src": "/assets/logos/justice.svg",
       "url": "https://github.com/anomalyco/justice",
-      "id": "media-117"
+      "id": "media-111"
     },
     {
       "title": "Radiant Mark",
@@ -8380,7 +7611,7 @@
       "kind": "logo",
       "src": "/assets/logos/radiant.svg",
       "url": "https://github.com/anomalyco/radiant",
-      "id": "media-118"
+      "id": "media-112"
     },
     {
       "title": "Furiten Mark",
@@ -8389,7 +7620,7 @@
       "kind": "logo",
       "src": "/assets/logos/furiten.svg",
       "url": "https://github.com/anomalyco/furiten",
-      "id": "media-119"
+      "id": "media-113"
     },
     {
       "title": "Bank Mark",
@@ -8398,7 +7629,7 @@
       "kind": "logo",
       "src": "/assets/logos/bank-coin.png",
       "url": "https://anoma.ly/labs/bank",
-      "id": "media-120"
+      "id": "media-114"
     },
     {
       "title": "Bellhop Mark",
@@ -8407,7 +7638,7 @@
       "kind": "logo",
       "src": "/assets/logos/bellhop.svg",
       "url": "https://blhp.app",
-      "id": "media-121"
+      "id": "media-115"
     }
   ],
   "stackLayers": [
@@ -8415,15 +7646,13 @@
       "id": "flagship",
       "index": "01",
       "name": "Flagship Coding Platform",
-      "subtitle": "OpenCode · Console & Go · Desktop (Rune) · Native CLI · Mobile · GitHub Panel",
+      "subtitle": "OpenCode · Console & Go · Desktop (Rune) · Mobile · Drive",
       "description": "The center of gravity: 234k+ star open-source coding agent driving 1Q+ monthly tokens across native desktop, terminal, mobile, OpenCode Go subscriptions, and multi-harness Console.",
       "productSlugs": [
         "opencode",
         "opencode-console",
         "opencode-mobile",
-        "opencode-native-preview",
         "opencode-console-cli",
-        "opencode-github-panel",
         "opencode-drive",
         "opencode-plugin-lane"
       ]
@@ -8432,8 +7661,8 @@
       "id": "apps",
       "index": "02",
       "name": "Native Apps & Agent-First Software",
-      "subtitle": "Darkline · Hex · Baku · Nightmail · Crypt · Sidetone · IsoCast · Scrawl · Sceneify · Splice · Five",
-      "description": "Why Anomaly feels impossible to keep up with: once they built Rune, Blood, and Psychoscript, their team started replacing legacy bloated desktop software (Adobe PDF, OBS, Plex, GitHub Desktop, Email, Dictation, Paging, Blender scripting) at warp speed.",
+      "subtitle": "Darkline · Hex · Baku · Blood Motion · Nightmail · Crypt · IsoCast · Spaceman · Graft",
+      "description": "Why Anomaly feels impossible to keep up with: once they built Rune, Blood, and Psychoscript, their team started replacing legacy bloated desktop software (Adobe PDF, OBS, Plex, GitHub Desktop, Email, Dictation, Blender scripting) at warp speed.",
       "productSlugs": [
         "darkline",
         "hex",
@@ -8441,12 +7670,7 @@
         "blood-motion",
         "nightmail",
         "crypt",
-        "sidetone",
         "isocast",
-        "scrawl",
-        "sceneify",
-        "splice",
-        "five-cleanroom",
         "spaceman",
         "hokum",
         "clip",
@@ -8462,16 +7686,13 @@
       "id": "ui",
       "index": "03",
       "name": "UI, Terminal & Typography Engines",
-      "subtitle": "Rune · OpenTUI · OpenMono · rune.recipes · ramka-rune · Tooey · Ghostty Web · Knobs",
-      "description": "Zero-Electron native rendering across GPU, CPU, terminal, and web — paired with Anomaly's own 90-style monospace typeface OpenMono and collaborative TUI design tooling.",
+      "subtitle": "Rune · OpenTUI · OpenTUI Index · OpenMono · Ghostty Web · Knobs · Justice",
+      "description": "Zero-Electron native rendering across GPU, CPU, terminal, and web — paired with Anomaly's own 90-style monospace typeface OpenMono and official OpenTUI package registry.",
       "productSlugs": [
         "rune",
         "opentui",
         "opentui-index",
         "openmono",
-        "rune-recipes",
-        "ramka-rune",
-        "tooey",
         "ghostty-web",
         "anomaly-rune-ui",
         "knobs",
@@ -8482,21 +7703,15 @@
       "id": "runtime",
       "index": "04",
       "name": "Agent Runtimes, Tools & Verification",
-      "subtitle": "Psychoscript · Tear · @opencode/ai · DCP · Browse · models.dev · OpenEval · Strobe · Skulk",
-      "description": "How Anomaly makes agents reliable in the real world: resumable sandboxed JS (Psychoscript), deterministic fault-injection testing (Tear), dynamic context pruning (DCP), unified 38-provider SDK (@opencode/ai), evals (OpenEval), and real-browser MCP (Browse).",
+      "subtitle": "Psychoscript · Tear · @opencode/ai · Browse · models.dev · Strobe · Terminal Control · Phonecall",
+      "description": "How Anomaly makes agents reliable in the real world: resumable sandboxed JS (Psychoscript), deterministic fault-injection testing (Tear), unified 38-provider SDK (@opencode/ai), real-browser MCP (Browse), profiling (Strobe), and live model specs (models.dev).",
       "productSlugs": [
         "psychoscript",
         "tear",
         "opencode-ai",
-        "opencode-dynamic-context-pruning",
         "browse",
         "models.dev",
-        "openeval",
         "strobe",
-        "skulk",
-        "opencode-boxes",
-        "agent-canvas",
-        "opencode-browser",
         "terminal-control",
         "phonecall"
       ]
@@ -8506,7 +7721,7 @@
       "index": "05",
       "name": "Blood Language & Systems Foundation",
       "subtitle": "Blood · blood-gpu · Blood CLI · bpm · bpack · Casket · Thorn · Deadbolt · Rift · Wrath",
-      "description": "Anomaly's boldest vertical bet: a safe, zero-unsafe systems programming language with typed algebraic effects & a self-hosting compiler — already powering GPU rendering (blood-gpu), process & CLI tools (bpm, bgrep), rootless Docker builds (bpack), sandboxing (Casket), and package management (Thorn).",
+      "description": "Anomaly's boldest vertical bet: a safe, zero-unsafe systems programming language with typed algebraic effects & a self-hosting compiler — already powering GPU rendering (blood-gpu), process & CLI tools (bpm, bgrep, blood-tools), rootless Docker builds (bpack), sandboxing (Casket), and package management (Thorn).",
       "productSlugs": [
         "blood",
         "blood-gpu",
@@ -8524,13 +7739,12 @@
       "id": "infra",
       "index": "06",
       "name": "Cloud, Analytics & Labs / Arcade",
-      "subtitle": "SST · OpenAuth · OpenCode Data · Anomaly Arcade · bpsx · Blood Boy · DashSplat · Rebase",
-      "description": "From SST, OpenAuth, and live trillion-token analytics (OpenCode Data) to wild Labs & Arcade bets like pure-Blood PS1/GBA emulators (bpsx, Blood Boy), Anomaly Arcade's 8 multiplayer games, DashSplat 3D worlds, and biking Antarctica.",
+      "subtitle": "SST · OpenAuth · OpenCode Data · Anomaly Arcade · bpsx · Blood Boy · Rebase · Antarctica",
+      "description": "From SST, OpenAuth, and live trillion-token analytics (OpenCode Data) to wild Labs & Arcade bets like pure-Blood PS1/GBA emulators (bpsx, Blood Boy), Anomaly Arcade's 8 multiplayer games, Rebase live trivia, and biking Antarctica.",
       "productSlugs": [
         "sst",
         "openauth",
         "opencode-data",
-        "dev-stack",
         "opentunnel",
         "thermite",
         "torpedo",
@@ -8539,7 +7753,6 @@
         "bpsx",
         "blood-boy",
         "blackout",
-        "dashsplat",
         "rebase",
         "antarctica",
         "textjs",

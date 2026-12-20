@@ -67,7 +67,6 @@ const ERA_GROUPS: Array<{
         "tear",
         "openmono",
         "hex",
-        "sceneify",
         "anomaly-arcade",
       ].includes(p.slug),
   },

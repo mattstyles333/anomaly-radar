@@ -176,7 +176,9 @@ export function TeamPage({ dataset }: TeamPageProps) {
                 </div>
 
                 <p className="text-xs text-white/55">{b.role}</p>
-                <p className="text-sm leading-relaxed text-white/68">{b.bio}</p>
+                {b.bio && b.bio.trim().toLowerCase() !== b.role.trim().toLowerCase() && (
+                  <p className="text-sm leading-relaxed text-white/68">{b.bio}</p>
+                )}
 
                 {b.productSlugs.length > 0 && (
                   <div className="flex flex-wrap gap-x-3.5 gap-y-1.5 pt-1 text-xs">
