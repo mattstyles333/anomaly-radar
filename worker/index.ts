@@ -164,7 +164,14 @@ async function handleOgRequest(
 }
 
 export default {
-  async fetch(
+  async fetch(request, env, ctx) {
+    const response = await this.route(request, env, ctx);
+    const result = new Response(response.body, response);
+    result.headers.set("X-Robots-Tag", "noindex, nofollow");
+    return result;
+  },
+
+  async route(
     request: Request,
     env: WorkerEnv,
     ctx: ExecutionContext,
@@ -181,8 +188,8 @@ export default {
       return Response.json(
         {
           ok: true,
-          service: "anomaly-radar",
-          version: "1.1.0",
+          service: "anomaly-academy",
+          version: env.VERSION,
           baselineProducts: workerCatalog.stats.indexedProducts,
           baselineGeneratedAt: workerCatalog.generatedAt,
           liveSyncedAt: live?.syncedAt || null,
@@ -229,4 +236,4 @@ export default {
       })(),
     );
   },
-} satisfies ExportedHandler<WorkerEnv>;
+} satisfies ExportedHandler<WorkerEnv> & { route: ExportedHandlerFetchHandler<WorkerEnv> };

@@ -4,7 +4,7 @@ export function formatRule(rule: string) {
   return rule.replace(/^When\s+([^,]+),\s*/i, "WHEN $1 → ");
 }
 
-export function toSkillMarkdown(p: Playbook, builder?: BuilderProfile, origin = "https://anomaly.minpeter.com"): string {
+export function toSkillMarkdown(p: Playbook, builder?: BuilderProfile, origin = SITE_ORIGIN): string {
   const name = builder?.name ?? p.name;
   const description = `How ${name} builds software: ${p.oneLine}`;
   const lines = [
@@ -26,3 +26,4 @@ export function toSkillMarkdown(p: Playbook, builder?: BuilderProfile, origin = 
   lines.push("", "---", "", `[Playbook](${origin}${path}) · unofficial, sourced from public posts`, "");
   return lines.join("\n");
 }
+import { SITE_ORIGIN } from "../site";

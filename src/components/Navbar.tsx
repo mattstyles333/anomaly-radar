@@ -75,7 +75,7 @@ export function Navbar({
         <div className="flex items-center gap-3">
           <Link
             to="/"
-            aria-label="Anomaly Index Home"
+            aria-label="Anomaly Academy Home"
             tabIndex={showBrandMark ? 0 : -1}
             className={`group inline-flex shrink-0 items-center no-underline transition-all duration-240 ease-out ${
               showBrandMark
@@ -88,6 +88,7 @@ export function Navbar({
               alt="Anomaly"
               className="h-[22px] w-auto select-none"
             />
+            <span className="ml-2 text-sm font-semibold">Academy</span>
           </Link>
         </div>
 

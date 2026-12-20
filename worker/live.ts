@@ -9,6 +9,7 @@ import type {
 export const workerCatalog = rawCatalog as WorkerCatalog;
 
 export interface WorkerEnv {
+  VERSION: string;
   ASSETS: Fetcher;
   LIVE_KV?: KVNamespace;
   GITHUB_TOKEN?: string;
@@ -88,7 +89,7 @@ async function fetchGithubJson<T>(
 ): Promise<GithubFetchResult<T>> {
   const headers: Record<string, string> = {
     Accept: "application/vnd.github+json",
-    "User-Agent": "anomaly-radar-worker/1.1 (+https://anomaly.minpeter.com)",
+    "User-Agent": `anomaly-academy-worker/1.1 (+${SITE_ORIGIN})`,
     "X-GitHub-Api-Version": "2022-11-28",
   };
   if (token) {
@@ -194,7 +195,7 @@ async function fetchBestEffortXPosts(
         {
           headers: {
             "User-Agent":
-              "Mozilla/5.0 (compatible; AnomalyRadar/1.1; +https://anomaly.minpeter.com)",
+              `Mozilla/5.0 (compatible; AnomalyAcademy/1.1; +${SITE_ORIGIN})`,
             Accept: "text/html,application/xhtml+xml",
           },
           signal: AbortSignal.timeout(3500),
@@ -482,7 +483,7 @@ async function executeLiveSync(
       try {
         const atomUrl = `https://github.com/${target.owner}/${target.repo}/releases.atom`;
         const atomHeaders: Record<string, string> = {
-          "User-Agent": "anomaly-radar-worker/1.1 (+https://anomaly.minpeter.com)",
+          "User-Agent": `anomaly-academy-worker/1.1 (+${SITE_ORIGIN})`,
           Accept: "application/atom+xml,application/xml;q=0.9,*/*;q=0.8",
         };
         if (etags[atomUrl]) atomHeaders["If-None-Match"] = etags[atomUrl];
@@ -735,3 +736,4 @@ export async function getLiveSnapshot(
 
   return { snapshot: cached, cacheState: "HIT" };
 }
+import { SITE_ORIGIN } from "../src/site";

@@ -1,9 +1,11 @@
 import { bindings, defineConfig, triggers } from "cf/config";
+import { SITE_HOST } from "./src/site.ts";
 import * as entrypoint from "./worker/index.ts" with { type: "cf-worker" };
 
 export default defineConfig({
   worker: {
-    name: "anomaly-radar",
+    name: "anomaly-academy",
+    domains: [SITE_HOST],
     entrypoint,
     compatibilityDate: "2026-12-07",
     workersDev: false,
@@ -22,6 +24,10 @@ export default defineConfig({
       notFoundHandling: "single-page-application",
       runWorkerFirst: [
         "/",
+        "/signal",
+        "/playbook",
+        "/playbook/*",
+        "/team/*",
         "/p/*",
         "/feed",
         "/team",
@@ -34,14 +40,12 @@ export default defineConfig({
     },
     env: {
       ASSETS: bindings.assets(),
+      VERSION: bindings.text(process.env.GITHUB_SHA || "local"),
       LIVE_KV: bindings.kv({
-        id: "68dd96d1c0d34766a7efd7a56008e963",
+        id: "6dfce9eff5e142938b898e66dd0ced91",
       }),
     },
     triggers: [
-      triggers.fetch({
-        pattern: "anomaly.minpeter.com/*",
-      }),
       triggers.scheduled({
         schedule: "0 */6 * * *",
       }),

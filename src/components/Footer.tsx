@@ -1,3 +1,5 @@
+import { SITE_HOST } from "../site";
+
 export function Footer() {
   return (
     <footer className="border-t border-white/[0.1] bg-black">
@@ -12,7 +14,7 @@ export function Footer() {
             <p className="max-w-md text-xs leading-relaxed text-white/45">
               An independent field archive at{" "}
               <span className="font-mono-tech text-white/65">
-                anomaly.minpeter.com
+                {SITE_HOST}
               </span>{" "}
               tracking releases, films, and builders across Anomaly and
               OpenCode.
@@ -70,16 +72,16 @@ export function Footer() {
             </span>{" "}
             —{" "}
             <span className="font-mono-tech text-white/45">
-              anomaly.minpeter.com
+              {SITE_HOST}
             </span>{" "}
             is an independent, personal project and is not affiliated with,
             associated with, endorsed by, or sponsored by Anomaly or OpenCode.
             All product names, logos, films, and trademarks belong to their
-            respective owners.
+            respective owners. Built on Anomaly Index by minpeter (
+            <a className="underline" href="https://github.com/minpeter/anomaly-radar">
+              github.com/minpeter/anomaly-radar
+            </a>).
           </p>
-          <span className="font-mono-tech shrink-0 text-[10px] text-white/28">
-            Curated by minpeter
-          </span>
         </div>
       </div>
     </footer>

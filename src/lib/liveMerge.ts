@@ -68,7 +68,7 @@ function liveRepoToProduct(repo: LiveRepoSnapshot): ProductItem {
     gallery: [],
     video: null,
     highlights: [
-      `Auto-detected from @${repo.owner} via Anomaly Radar live sync.`,
+      `Auto-detected from @${repo.owner} via Anomaly Academy live sync.`,
     ],
     topics: repo.topics || [],
     stackLayer: "infra",
