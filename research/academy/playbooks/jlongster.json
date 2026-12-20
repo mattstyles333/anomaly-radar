@@ -1,42 +1,73 @@
 {
   "handle": "jlongster",
   "name": "James Long",
-  "oneLine": "Keep the work in view: share the draft, exercise the real program and know what actually finished.",
+  "oneLine": "Long writes rough drafts, keeps data close to the reader and makes elusive bugs small enough to replay.",
   "principles": [
     {
-      "id": "one-system-to-maintain",
-      "claim": "For a large app, try running the real code under controlled conditions before modelling it all twice.",
-      "quote": "you'll never have to keep 2 systems in sync",
+      "id": "rough-draft",
+      "claim": "Write the first draft as messily as you like. Give the whole team one keystroke to tidy it.",
+      "quote": "It really helps my mind to just completely focus on the difficult, complex task at hand and I just don’t have to care about formatting at all.",
+      "topic": "tools",
+      "whenThen": "When an idea is changing every minute, let one shared formatter redo the layout after each edit.",
+      "sources": [
+        {
+          "url": "https://changelog.com/podcast/242",
+          "title": "The Changelog #242: The burden of open source",
+          "kind": "podcast",
+          "date": null
+        }
+      ]
+    },
+    {
+      "id": "local-reports",
+      "claim": "For reports that ask dozens of little questions, put the data on the reader’s machine.",
+      "quote": "They feel their data sitting right there on the hard disk. And I don’t have to think about it. I can run 100 queries straight from the frontend, not even in the backend.",
+      "topic": "product",
+      "whenThen": "When a report needs many small lookups, try a local copy and see how it feels to switch views without waiting for a server.",
+      "sources": [
+        {
+          "url": "https://changelog.com/podcast/495",
+          "title": "The Changelog #495: Actual(ly) opening up",
+          "kind": "podcast",
+          "date": "2022-07-01"
+        }
+      ]
+    },
+    {
+      "id": "shuffle",
+      "claim": "Shuffle real user actions thousands of ways and check what must stay true after every move.",
+      "quote": "You describe the actions a user or client can take, and tear runs them in thousands of orders against the real code, checking your invariants after every step.",
       "topic": "quality",
-      "whenThen": "When a separate description of the app keeps falling behind, try Tear to replay the same sequence of events against the app itself.",
-      "sources": [{"url":"https://x.com/jlongster/status/2134006485415866524","title":"Tear and deterministic simulation","kind":"x","date":null},{"url":"https://raw.githubusercontent.com/anomalyco/tear/HEAD/README.md","title":"Tear guide","kind":"github","date":null}]
+      "whenThen": "When two people can claim the same booking, vary who acts first and check after each move that at most one owns it.",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/anomalyco/tear/HEAD/README.md",
+          "title": "Tear: What you get",
+          "kind": "docs",
+          "date": null
+        }
+      ]
     },
     {
-      "id": "prove-the-restart",
-      "claim": "A test that requests a restart may never restart anything.",
-      "quote": "the host was never respawned, the server kept its old transcript",
+      "id": "shortest-replay",
+      "claim": "Before debugging a long run, find the shortest sequence that still breaks.",
+      "quote": "When something fails, tear cuts it down to the smallest input or the shortest sequence of steps that still fails, so you start debugging from something you can read.",
       "topic": "quality",
-      "whenThen": "When testing recovery, check that the old process actually died and the replacement took over before comparing their records.",
-      "sources": [{"url":"https://github.com/anomalyco/tear/pull/241","title":"Tear: the missing restart in a two-host chat","kind":"github","date":null}]
-    },
-    {
-      "id": "wait-for-jobs",
-      "claim": "An agent needs to tell a job that will finish from a server meant to stay up.",
-      "quote": "subagents are smarter about when they report back, and wait for background work to finish.",
-      "topic": "agents",
-      "whenThen": "When an agent starts a preview server and a build, have it wait for the build but leave the server running when it reports back.",
-      "sources": [{"url":"https://x.com/jlongster/status/2133640717981385197","title":"When OpenCode subagents report back","kind":"x","date":null}]
-    },
-    {
-      "id": "share-the-draft",
-      "claim": "Give people and agents a shared draft so feedback can arrive while the work is happening.",
-      "quote": "introducing Grim: a place to think with your agents",
-      "topic": "agents",
-      "whenThen": "When an agent is writing a long note, open the same Markdown file in Grim and steer the draft before it finishes.",
-      "sources": [{"url":"https://x.com/jlongster/status/2116574586045428063","title":"Introducing Grim","kind":"x","date":null},{"url":"https://raw.githubusercontent.com/anomalyco/grim/HEAD/README.md","title":"Grim: writing together","kind":"github","date":null}]
+      "whenThen": "When a failure takes a hundred steps, replay it with chunks removed until every remaining step matters.",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/anomalyco/tear/HEAD/README.md",
+          "title": "Tear: What you get",
+          "kind": "docs",
+          "date": null
+        }
+      ]
     }
   ],
-  "antiPatterns": ["Waiting for a preview server to exit before handing back work.", "Counting a restart request as proof of recovery."],
-  "tryThis": "Open a shared note with an agent. Change one assumption halfway through its draft and check whether the conclusion changes too.",
+  "antiPatterns": [
+    "Tidying a fragile draft by hand after every change.",
+    "Replacing the app itself with a pretend version when trying to trip it up."
+  ],
+  "tryThis": "Pick a shared list. Shuffle add, edit and delete between two people. Check after each move that a deleted item stays gone. If it comes back, shorten the replay.",
   "updatedAt": "2026-12-20"
 }

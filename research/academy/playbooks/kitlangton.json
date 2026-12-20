@@ -1,42 +1,57 @@
 {
   "handle": "kitlangton",
   "name": "Kit Langton",
-  "oneLine": "Give the same tool several ways in: a person can pick a screen, an agent can fix a vocabulary, a test can swap a service.",
+  "oneLine": "Langton gives every part of an app the same way to ask for what it needs, even in a rehearsal.",
   "principles": [
     {
-      "id": "teach-from-misses",
-      "claim": "Give a dictation agent both the history of mistakes and the means to correct them.",
-      "quote": "Read my recent Hex dictation history, find the words it keeps mishearing, and add them to my vocabulary.",
-      "topic": "agents",
-      "whenThen": "When a name keeps coming out wrong, have the agent find recurring misses in past dictation and add the right spelling to the dictionary.",
-      "sources": [{"url":"https://x.com/kitlangton/status/2130938000846807366","title":"A prompt for Hex","kind":"x","date":null}]
+      "id": "one-shape",
+      "claim": "Give people and their AI helpers one repeatable way to put an app together.",
+      "quote": "The resulting uniformity is a useful property, both for us humans and our robot friends.",
+      "topic": "tools",
+      "whenThen": "When adding a service, describe what it offers separately from how it works, just like its neighbours.",
+      "sources": [
+        {
+          "url": "https://kitlangton.com/posts/effect-services/",
+          "title": "Effect and the Near Inexpressible Majesty of Layers",
+          "kind": "blog",
+          "date": "2026-01-29"
+        }
+      ]
     },
     {
-      "id": "swap-the-flags",
-      "claim": "Keep the real pricing rules in a test. Swap out the service that tells them which offers are on.",
-      "quote": "Recall that pricingLayer depends on FeatureFlags.",
+      "id": "missing-pieces",
+      "claim": "Make each part pass its list of unmet needs up the chain so a missing piece stops the build.",
+      "quote": "If your program type-checks, every lookup is guaranteed to succeed with the correct type.",
       "topic": "quality",
-      "whenThen": "When a price depends on a switch, give the pricing code a private set of switches you can flip without touching the live ones.",
-      "sources": [{"url":"https://kitlangton.com/posts/effect-services/","title":"Effect and the Near Inexpressible Majesty of Layers","kind":"blog","date":"2026-01-29"}]
+      "whenThen": "When a new feature needs a service, have the compiler track that need until something supplies it.",
+      "sources": [
+        {
+          "url": "https://kitlangton.com/posts/effect-services/",
+          "title": "Effect and the Near Inexpressible Majesty of Layers",
+          "kind": "blog",
+          "date": "2026-01-29"
+        }
+      ]
     },
     {
-      "id": "pause-the-judge",
-      "claim": "Pause the layout checker for the same animations that pause window placement.",
-      "quote": "Spaceman already held off tiling during those animations, and now its arrangement journal pauses alongside it.",
+      "id": "rehearsal",
+      "claim": "Make the stand-in for a service keep the same promises as the real thing.",
+      "quote": "Furthermore, it is trivial (and fun!) to design curated test implementations of our services, rather than artlessly slapping together brittle and ad hoc mocks.",
       "topic": "quality",
-      "whenThen": "When the desktop shrinks windows into thumbnails, wait for them to settle before reporting a misplaced window.",
-      "sources": [{"url":"https://github.com/anomalyco/spaceman/pull/983","title":"Spaceman: false alarms in Mission Control","kind":"github","date":null}]
-    },
-    {
-      "id": "bridge-the-picker-gap",
-      "claim": "A missing button can hide a working feature. Give people the shortcut while the picker catches up.",
-      "quote": "The engine already supports 3+ monitors in 0.3.3 via Option+Shift+Tab",
-      "topic": "shipping",
-      "whenThen": "When someone can't assign a third screen in settings, show the keys that work today and tell them where the picker will go.",
-      "sources": [{"url":"https://x.com/kitlangton/status/2124985443691499543","title":"Assigning a third display in Spaceman","kind":"x","date":null}]
+      "whenThen": "When rehearsing a failure, plug a substitute into the real service’s place and let the compiler check that it fits.",
+      "sources": [
+        {
+          "url": "https://kitlangton.com/posts/effect-services/",
+          "title": "Effect and the Near Inexpressible Majesty of Layers",
+          "kind": "blog",
+          "date": "2026-01-29"
+        }
+      ]
     }
   ],
-  "antiPatterns": ["Reporting a window as misplaced while the desktop is still moving.", "Making a pricing check depend on today's live settings."],
-  "tryThis": "Pick a recurring dictation mistake. Ask Hex to find earlier examples, update the vocabulary and dictate the same sentence again.",
+  "antiPatterns": [
+    "Replacing a service by guessing its file name in a test. A rename can silently leave the real service running."
+  ],
+  "tryThis": "Give a price calculator a choice of two discount services, one always on and one always off. Remove both and see whether the build tells you what’s missing.",
   "updatedAt": "2026-12-20"
 }

@@ -1,42 +1,43 @@
 {
   "handle": "iamdavidhill",
   "name": "David Hill",
-  "oneLine": "Judge a letter where it lives: on a pixel row, inside a terminal cell or under a held key.",
+  "oneLine": "Drawn from Hill’s work on OpenMono: how to give symbols character without changing what a line says or where it ends.",
   "principles": [
     {
-      "id": "follow-the-corner",
-      "claim": "A digit that floats by a pixel can need a different corner, not a shift of the whole shape.",
-      "quote": "Now the corner sits on the line and the stroke arrives level, so the hinter treats it as an edge.",
+      "id": "preserve-the-grid",
+      "claim": "Give a symbol exactly the space its surroundings allow, even if that means leaving it out.",
+      "quote": "Every character is one cell wide, so columns stay lined up.",
       "topic": "design",
-      "whenThen": "When a 6 sits high, inspect how the screen rounds its open stroke to pixels. Adjust the tip and check again across sizes and weights.",
-      "sources": [{"url":"https://github.com/anomalyco/openmono/pull/21","title":"OpenMono: getting 6 and 9 onto the lines","kind":"github","date":null}]
+      "whenThen": "When designing icons for a fixed grid, leave out shapes that need a neighbour’s space to be legible.",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/anomalyco/openmono/HEAD/README.md",
+          "title": "OpenMono: Ligatures and OpenMono Nerd",
+          "kind": "docs",
+          "date": null
+        }
+      ]
     },
     {
-      "id": "respect-the-cell",
-      "claim": "An arrow can have room to stretch in an editor and still collide with its neighbour in a terminal.",
-      "quote": "A terminal gives each of them one cell, so they overlap the next character.",
+      "id": "read-back",
+      "claim": "Join marks into one sign only if a reader can still tell exactly what was typed.",
+      "quote": "The strict `===`, `!==` and `!===` have three lines, so they never look like `==` and `!=`.",
       "topic": "design",
-      "whenThen": "When symbols overlap, compare the same row in the editor and terminal. Use the one-cell OpenMono Nerd version in the terminal.",
-      "sources": [{"url":"https://github.com/anomalyco/openmono/pull/19","title":"Why terminal symbols overlap","kind":"github","date":null}]
-    },
-    {
-      "id": "give-ink-a-clock",
-      "claim": "Make the rhythm of typing part of the typeface.",
-      "quote": "holding keys creates drips",
-      "topic": "design",
-      "whenThen": "When simulating wet ink, let a held key drip, a pause refill the pen and backspace smear the mark.",
-      "sources": [{"url":"https://x.com/iamdavidhill/status/2132612539468955715","title":"A generative typeface in Blood","kind":"x","date":null}]
-    },
-    {
-      "id": "copy-the-mark",
-      "claim": "Put a paste-ready logo on the logo itself.",
-      "quote": "The logo menu (right-click the OpenCode logo in the nav) now copies a logo's SVG markup to the clipboard instead of downloading the file.",
-      "topic": "product",
-      "whenThen": "When someone needs one mark for a layout, let them right-click it and copy the artwork. Keep a download for the full brand kit.",
-      "sources": [{"url":"https://github.com/anomalyco/opencode/pull/69234","title":"OpenCode: copy SVGs from the logo menu","kind":"github","date":null}]
+      "whenThen": "When two combinations mean different things, give each a visible difference or leave the original marks alone.",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/anomalyco/openmono/HEAD/README.md",
+          "title": "OpenMono: Ligatures and OpenMono Nerd",
+          "kind": "docs",
+          "date": null
+        }
+      ]
     }
   ],
-  "antiPatterns": ["Assuming a wide editor symbol fits a terminal cell.", "Forcing a file download for a single logo."],
-  "tryThis": "Set 069→0 in your editor and terminal. Step through small text sizes and mark the first size where a digit floats or the arrow touches its neighbour.",
+  "antiPatterns": [
+    "Letting a wide icon push the next column out of line.",
+    "Turning every repeated mark into a special symbol."
+  ],
+  "tryThis": "Set a small table with arrows, == and ===. Hide the original, ask someone to type the signs back, then check both the transcription and the column edges.",
   "updatedAt": "2026-12-20"
 }

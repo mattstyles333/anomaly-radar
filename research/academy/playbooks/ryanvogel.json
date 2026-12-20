@@ -1,42 +1,57 @@
 {
   "handle": "ryanvogel",
   "name": "Ryan Vogel",
-  "oneLine": "Start with parts from tools you already trust, then make the new tool fit the way people work.",
+  "oneLine": "Vogel tells agents which past projects to borrow from and reserves the call on what deserves a permanent test.",
   "principles": [
     {
-      "id": "name-the-donors",
-      "claim": "Start an agent brief by naming which existing product to borrow each part from.",
+      "id": "borrow-by-part",
+      "claim": "Start an agent with a list of past projects and the exact part to borrow from each.",
       "quote": "every new project I start I tell it to adopt the auth and client/server Architecture from OpenCode, the syncing abilities of Deadbolt, our Rune UI library, and the isocast video encoder",
       "topic": "agents",
-      "whenThen": "When starting an app, point the agent to one project for sign-in, another for syncing and a third for the interface.",
-      "sources": [{"url":"https://x.com/ryanvogel/status/2116176238318682551","title":"How Ryan starts a project at Anomaly","kind":"x","date":null}]
+      "whenThen": "When starting an app, name one model for sign-in, another for keeping data in sync and another for the look.",
+      "sources": [
+        {
+          "url": "https://x.com/ryanvogel/status/2116176238318682551",
+          "title": "Vogel on starting a project with the Anomaly toolkit",
+          "kind": "x",
+          "date": "2026-10-30"
+        }
+      ]
     },
     {
-      "id": "keep-the-inbox",
-      "claim": "Let people manage mail for several domains from the inbox they already use.",
-      "quote": "this will allow you to manage any of your domains from a single inbox that isn't on nightmail",
-      "topic": "product",
-      "whenThen": "When forwarding mail to an outside inbox, make sure people can reply there too. Try awkward reply chains before opening it up.",
-      "sources": [{"url":"https://x.com/ryanvogel/status/2128639226845577408","title":"Trying forwarded replies in Nightmail","kind":"x","date":null}]
-    },
-    {
-      "id": "show-both-editors",
-      "claim": "Make edits by an agent as visible as edits by a teammate.",
-      "quote": "the nightmail campaign editor updates in realtime when a teammate or agent is working on it",
+      "id": "opt-in",
+      "claim": "Make new tests an explicit assignment for the agent, not a side effect of every edit.",
+      "quote": "That's why I don't want agents creating tests by default.",
       "topic": "agents",
-      "whenThen": "When an agent rewrites a campaign, show the changes as they happen in the editor the team already has open.",
-      "sources": [{"url":"https://x.com/ryanvogel/status/2134068826564174054","title":"Live edits in Nightmail","kind":"x","date":null}]
+      "whenThen": "When briefing an agent on a prototype, put the opt-in rule in its standing instructions and tell it when to switch to tests.",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=d38hMDWouKg&t=171",
+          "title": "I'm banning AI from writing tests · 2:51",
+          "kind": "talk",
+          "date": null
+        }
+      ]
     },
     {
-      "id": "keep-the-sources",
-      "claim": "Give the editor a separate recording of each source so the live layout isn't the final cut.",
-      "quote": null,
-      "topic": "product",
-      "whenThen": "When recording a screen and camera together, save each to its own file so the editor can move the camera later.",
-      "sources": [{"url":"https://raw.githubusercontent.com/anomalyco/isocast/HEAD/README.md","title":"Isocast: separate source recordings","kind":"github","date":null},{"url":"https://x.com/ryanvogel/status/2114043743355682823","title":"Ryan's projects at Anomaly","kind":"x","date":null}]
+      "id": "freeze-behaviour",
+      "claim": "Check the whole product works before asking an agent to lock in what it does.",
+      "quote": "make sure the product works in its entirety, then create a test to essentially freeze that state of the code.",
+      "topic": "quality",
+      "whenThen": "When an agent finishes a feature, walk through it yourself and describe the behaviour worth preserving.",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=d38hMDWouKg&t=79",
+          "title": "I'm banning AI from writing tests · 1:19",
+          "kind": "talk",
+          "date": null
+        }
+      ]
     }
   ],
-  "antiPatterns": ["Making people move inboxes to reply from another domain.", "Leaving an editor with only the combined recording."],
-  "tryThis": "Rewrite a project brief as a list of parts. For each one, name a working example and the exact behaviour you want the agent to borrow.",
+  "antiPatterns": [
+    "Letting the agent treat its own first answer as proof of what the right answer should be."
+  ],
+  "tryThis": "Brief an agent on a prototype with two examples to borrow from. Keep tests off for the first pass. Walk through the result and ask for one check that protects a behaviour you verified.",
   "updatedAt": "2026-12-20"
 }
