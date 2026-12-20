@@ -28,15 +28,14 @@ function children(parent: SignalEvent, body: string, repo: Repo, handles: Map<st
         refs.add(url);
         return "";
       })
-      .replace(/\(#(\d+)\)/g, (match, number) => {
-        if (!refs.size) refs.add(`${repo.html_url}/pull/${number}`);
-        return match;
-      })
       .replace(/^(?:#\d+\s+)?[\da-f]{7,40}\b:?\s*(?:Thanks @[\w-]+!\s*)?(?:-\s*)?/i, "")
       .replace(/\s+in\s*$/, "")
       .replace(/\(\s*[, ]*\)/g, "")
       .replace(/\s+/g, " ").trim();
     if (heading) section = text;
+    // Earlier numbers may refer to issues; GitHub appends the merge PR last.
+    const trailing = text.match(/\(#(\d+)\)$/);
+    if (!refs.size && trailing) refs.add(`${repo.html_url}/pull/${trailing[1]}`);
     if (!text || noise.test(text) || /^(@[\w-]+\[bot\]:?|Release packages by @github-actions\[bot\]|Merge branch .*)$/i.test(text)) return "";
     for (const [, login] of text.matchAll(/@([\w-]+)/g)) {
       const handle = handles.get(login.toLowerCase());
