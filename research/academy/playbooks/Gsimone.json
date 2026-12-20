@@ -1,42 +1,39 @@
 {
   "handle": "Gsimone",
   "name": "Gianmarco Simone",
-  "oneLine": "Ask what a still spinner or a Play button tells the viewer, then check whether it’s true.",
+  "oneLine": "Across media previews, model roles and secrets, Simone spells out what users still see and what stays dormant with the experiment off.",
   "principles": [
     {
-      "id": "essential-loops",
-      "claim": "A frozen spinner can make a working app look stalled.",
-      "quote": "Everything else stays reduced, and a loop keeps its frozen pose unless a caller opts in.",
-      "topic": "design",
-      "whenThen": "When reduced motion freezes an indicator of ongoing work, opt that indicator back in individually and leave decorative loops still.",
-      "sources": [{"url":"https://github.com/anomalyco/rune/pull/5747","title":"Essential loops under reduced motion","kind":"github","date":null}]
-    },
-    {
-      "id": "prove-the-file",
-      "claim": "An agent promising a video is not a reason to show a Play button.",
-      "quote": "Nothing ever asked whether the file exists.",
-      "topic": "agents",
-      "whenThen": "When a reply mentions a clip, check that the file exists where the session runs before showing a player. Leave the download for later.",
-      "sources": [{"url":"https://github.com/anomalyco/opencode-rune/pull/3700","title":"Checking reply media before showing tiles","kind":"github","date":null}]
-    },
-    {
-      "id": "audio-without-frames",
-      "claim": "Audio playback can’t depend on a video frame that nobody will ask for.",
-      "quote": "That player opens its source only once an on-screen video element asks for frames; an audio bar has none",
-      "topic": "quality",
-      "whenThen": "When audio sits at Loading, check what opens the stream in a player with no picture.",
-      "sources": [{"url":"https://github.com/anomalyco/opencode-rune/pull/3700","title":"Why the audio bar stayed at Loading","kind":"github","date":null}]
-    },
-    {
-      "id": "gallery-index",
-      "claim": "Give the gallery its own list so opening it doesn’t require reading every message.",
-      "quote": "A client can build a gallery or Files tab without loading the whole transcript.",
-      "topic": "product",
-      "whenThen": "When files are scattered across a long conversation, keep a session-wide index that a gallery can request directly.",
-      "sources": [{"url":"https://github.com/anomalyco/opencode/pull/69730","title":"Indexing media across a session","kind":"github","date":null}]
+      "id": "off-state",
+      "claim": "Describe the off switch as carefully as the feature, including anything that still runs.",
+      "quote": "With the experiment off, everything reads as before: paths exactly as written, no `~/` expansion or folder lookup, and Markdown images naming video or audio aren't read.",
+      "topic": "shipping",
+      "whenThen": "When adding an experiment, show the old experience with it off and name any background change that still reaches everyone.",
+      "sources": [
+        {
+          "url": "https://github.com/anomalyco/opencode/pull/68464",
+          "title": "feat(app): show the media a reply names, as an experiment",
+          "date": "2026-12-05",
+          "kind": "github"
+        },
+        {
+          "url": "https://github.com/anomalyco/opencode/pull/69420",
+          "title": "feat(app): add experimental Settings Roles page for subagent and title models",
+          "date": "2026-12-09",
+          "kind": "github"
+        },
+        {
+          "url": "https://github.com/anomalyco/opencode/pull/68325",
+          "title": "feat(secrets): add experimental write-only environment secrets",
+          "date": "2026-12-04",
+          "kind": "github"
+        }
+      ]
     }
   ],
-  "antiPatterns": ["Turning every filename in an answer into a playable clip.", "Re-enabling every animation to rescue one progress indicator."],
-  "tryThis": "Ask an agent to describe a video it will make without creating it. Check that the reply gains a Play button only after a real file is available.",
+  "antiPatterns": [
+    "Calling an experiment off without mentioning a database change that runs for everyone."
+  ],
+  "tryThis": "Turn off one experiment. Add a screenshot of the old flow to the review and list any work the app still does for the new feature.",
   "updatedAt": "2026-12-20"
 }

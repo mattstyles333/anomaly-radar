@@ -1,42 +1,54 @@
 {
   "handle": "adamhearn",
   "name": "Adam Hearn",
-  "oneLine": "Spell out what a device report means before deciding what the system should remember.",
+  "oneLine": "Hearn describes work before running it. In three models.dev investigations he also narrows production errors to the requests that trigger them.",
   "principles": [
     {
-      "id": "known-or-live",
-      "claim": "Remembering a device exists is different from knowing it’s online after a restart.",
-      "quote": "separate durable device inventory from per-launch liveness.",
-      "topic": "quality",
-      "whenThen": "When the service restarts, restore the device list but wait for each connection to claim its devices again.",
-      "sources": [{"url":"https://github.com/anomalyco/wrath/pull/108","title":"Persistent device records and fresh claims on launch","kind":"github","date":null}]
-    },
-    {
-      "id": "replace-the-total",
-      "claim": "A corrected daily energy total replaces the old reading. It isn’t more energy.",
-      "quote": "provider-reported, strictly unsigned home-local calendar-day totals that replace rather than add",
-      "topic": "product",
-      "whenThen": "When a supplier sends another total for the same local day, overwrite that day’s figure and keep interval readings separate.",
-      "sources": [{"url":"https://github.com/anomalyco/wrath/pull/120","title":"Daily totals versus interval readings in Wrath","kind":"github","date":null}]
-    },
-    {
-      "id": "one-rounding-rule",
-      "claim": "A lighting command and the lamp’s reply need the same rounding rule.",
-      "quote": null,
-      "topic": "quality",
-      "whenThen": "When two lighting integrations disagree by one step, check whether one cuts off fractions while the other rounds to the nearest value.",
-      "sources": [{"url":"https://github.com/anomalyco/wrath/pull/104","title":"Sharing the colour temperature conversion","kind":"github","date":null}]
-    },
-    {
-      "id": "receive-only",
-      "claim": "A plugin can listen to device messages without getting permission to send commands.",
-      "quote": null,
+      "id": "defer",
+      "claim": "Describe a task before starting it so the same retry rules can wrap many different tasks.",
+      "quote": "they allow you to delay the evaluation of your program",
       "topic": "tools",
-      "whenThen": "When a plugin only consumes sensor readings, give it a way to receive messages without exposing a way to publish them.",
-      "sources": [{"url":"https://github.com/anomalyco/wrath/pull/136","title":"Receive-only MQTT for single-file plugins","kind":"github","date":null}]
+      "whenThen": "When several tasks need retries, give the retry routine work it can start again rather than the result of the first attempt.",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=uA2_TWP5WF4&t=434",
+          "title": "Kyo: A New Approach to Functional Effects in Scala — defining effect systems",
+          "date": "2025-02-20",
+          "kind": "podcast"
+        }
+      ]
+    },
+    {
+      "id": "request-shape",
+      "claim": "Open a bug report with a time window, an error count and the exact kind of request behind it.",
+      "quote": "On 2026-11-30 between about 12:30 and 17:00 UTC the Worker returned 17,230 HTTP 500s (0 in the hours before, 9 in the hour after).",
+      "topic": "quality",
+      "whenThen": "When errors spike, split the count by request type or address and show which group accounts for the failures before proposing a fix.",
+      "sources": [
+        {
+          "url": "https://github.com/anomalyco/models.dev/pull/15077",
+          "title": "fix(function): stop waiting on an asset that does not answer",
+          "date": "2026-11-30",
+          "kind": "github"
+        },
+        {
+          "url": "https://github.com/anomalyco/models.dev/pull/14853",
+          "title": "perf(function): serve the type combinations clients request from prebuilt files",
+          "date": "2026-11-27",
+          "kind": "github"
+        },
+        {
+          "url": "https://github.com/anomalyco/models.dev/pull/14540",
+          "title": "fix(function): answer HEAD without parsing empty assets, and stop reusing request bodies",
+          "date": "2026-11-25",
+          "kind": "github"
+        }
+      ]
     }
   ],
-  "antiPatterns": ["Adding repeated daily totals together.", "Treating yesterday’s device inventory as proof of a live connection."],
-  "tryThis": "Replay a day’s energy total twice, then send a correction. Check that the day shows only the corrected figure, even after a restart.",
+  "antiPatterns": [
+    "Handing a retry routine a result that it cannot run again."
+  ],
+  "tryThis": "Pick two read operations with separate retry loops. Write down what one shared runner would need to start either read from scratch.",
   "updatedAt": "2026-12-20"
 }

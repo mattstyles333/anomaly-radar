@@ -1,42 +1,39 @@
 {
   "handle": "rekram11",
   "name": "Aiden Cline",
-  "oneLine": "Read a model catalogue as a set of promises about what a caller can choose, reach and pay.",
+  "oneLine": "In Cline’s image, wait and cancel changes, agents get direct control over work that outlasts the original request.",
   "principles": [
     {
-      "id": "silence-or-none",
-      "claim": "A provider saying nothing about reasoning is different from offering no controls.",
-      "quote": null,
+      "id": "job-controls",
+      "claim": "Give agents a way to wait for slow work and stop it, so they don’t invent their own workarounds.",
+      "quote": "an agent that needed the result had two bad choices: end its turn and hope to be resumed, or sleep and poll.",
       "topic": "agents",
-      "whenThen": "When reasoning is mandatory with no choices, remove the old choices. When the provider omits the subject, keep the curated ones.",
-      "sources": [{"url":"https://github.com/anomalyco/models.dev/pull/17298","title":"Empty versus missing reasoning options","kind":"github","date":null}]
-    },
-    {
-      "id": "withdraw-the-warning",
-      "claim": "An import should be able to take back its own retirement warning.",
-      "quote": null,
-      "topic": "quality",
-      "whenThen": "When a provider explicitly clears an expiry date, remove the automatic warning and its comment but leave hand-written beta labels alone.",
-      "sources": [{"url":"https://github.com/anomalyco/models.dev/pull/17298","title":"Reversing OpenRouter deprecations","kind":"github","date":null}]
-    },
-    {
-      "id": "check-the-route",
-      "claim": "A model can appear in a public list without a single route to run it.",
-      "quote": null,
-      "topic": "agents",
-      "whenThen": "When importing new models without an API key, check who can serve each one before adding it to the picker.",
-      "sources": [{"url":"https://github.com/anomalyco/models.dev/pull/17298","title":"Checking OpenRouter endpoints on public imports","kind":"github","date":null}]
-    },
-    {
-      "id": "date-the-discount",
-      "claim": "Give the discount an end date instead of scheduling a price rise back to normal.",
-      "quote": "Previously the promo price was the base, with a multiplier that raised it after the promotion ended.",
-      "topic": "product",
-      "whenThen": "When a provider runs a promotion, publish the standard price as the base and apply the discount only inside its date window.",
-      "sources": [{"url":"https://github.com/anomalyco/models.dev/pull/17168","title":"Databricks list prices and promotion windows","kind":"github","date":null}]
+      "whenThen": "When a tool starts a long job, return a reference, let the agent do other work and offer explicit wait and cancel actions.",
+      "sources": [
+        {
+          "url": "https://github.com/anomalyco/opencode/pull/69949",
+          "title": "feat(core): add a wait tool for background work in Code Mode",
+          "date": "2026-12-11",
+          "kind": "github"
+        },
+        {
+          "url": "https://github.com/anomalyco/opencode/pull/68207",
+          "title": "feat(core): add a cancel tool for background work",
+          "date": "2026-12-04",
+          "kind": "github"
+        },
+        {
+          "url": "https://github.com/anomalyco/opencode/pull/59939",
+          "title": "feat(core): add image_generate tool",
+          "date": "2026-10-28",
+          "kind": "github"
+        }
+      ]
     }
   ],
-  "antiPatterns": ["Keeping an old effort slider after the provider makes reasoning fixed.", "Publishing a temporary offer as the list price."],
-  "tryThis": "Take one model with an effort selector. Import a record that omits reasoning, then one that mandates it without options. Check which import removes the selector.",
+  "antiPatterns": [
+    "Making an agent check repeatedly or sabotage a running job just to stop it."
+  ],
+  "tryThis": "Start a slow export from an agent. Try doing another task, waiting for the export and cancelling a second run using only the controls the agent sees.",
   "updatedAt": "2026-12-20"
 }
