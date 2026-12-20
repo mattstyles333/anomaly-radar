@@ -1,0 +1,53 @@
+{
+  "handle": "anomaly",
+  "name": "Anomaly",
+  "oneLine": "How OpenCode handles hundreds of changes: decide what belongs, then make the awkward cases easy to see.",
+  "principles": [
+    {
+      "id": "count-two-clocks",
+      "claim": "OpenCode merged 788 pull requests but published three main releases in the week of 7–13 Dec 2026.",
+      "quote": null,
+      "topic": "shipping",
+      "whenThen": "When reporting a week’s work, count what reached users separately from what merged. Here the releases were v2.4.6, v2.5.0 and v2.5.1.",
+      "sources": [
+        {"url":"https://api.github.com/search/issues?q=is:pr+is:merged+repo:anomalyco/opencode+merged:2026-12-07..2026-12-13","title":"GitHub search: is:pr is:merged repo:anomalyco/opencode merged:2026-12-07..2026-12-13","date":null,"kind":"github"},
+        {"url":"https://api.github.com/repos/anomalyco/opencode/releases?per_page=100","title":"GitHub releases: published_at 2026-12-07..2026-12-13 UTC, tags vX.Y.Z only (first 100 at capture)","date":null,"kind":"github"}
+      ]
+    },
+    {
+      "id": "review-before-building",
+      "claim": "A new screen needs a design decision before anyone spends time building it.",
+      "quote": "UI and core product features require design review before implementation.",
+      "topic": "team",
+      "whenThen": "When proposing a new screen, ask a maintainer if it belongs before opening a pull request full of finished work.",
+      "sources": [{"url":"https://raw.githubusercontent.com/anomalyco/opencode/9b31adad77abef9b98e00ac0453dd05cc91c4e41/CONTRIBUTING.md","title":"OpenCode · Contributing","date":null,"kind":"github"}]
+    },
+    {
+      "id": "catalog-first",
+      "claim": "A new AI provider usually belongs in the shared catalogue before it needs a change to OpenCode.",
+      "quote": "New providers should rarely require OpenCode changes.",
+      "topic": "product",
+      "whenThen": "When adding a provider, list it in models.dev first. Check what still needs custom work in the app.",
+      "sources": [{"url":"https://raw.githubusercontent.com/anomalyco/opencode/9b31adad77abef9b98e00ac0453dd05cc91c4e41/CONTRIBUTING.md","title":"OpenCode · Adding Providers","date":null,"kind":"github"}]
+    },
+    {
+      "id": "rehearse-real-controls",
+      "claim": "Give reviewers the real control, keys to change its state and a way back to the start.",
+      "quote": "Render the real production component rather than a visual copy. Keep submissions and other side effects local to the story so it is safe to explore repeatedly.",
+      "topic": "design",
+      "whenThen": "When showing an interactive change, let reviewers try different states without sending anything real. Add reset if they can get stuck.",
+      "sources": [{"url":"https://raw.githubusercontent.com/anomalyco/opencode/9b31adad77abef9b98e00ac0453dd05cc91c4e41/AGENTS.md","title":"OpenCode · TUI Stories","date":null,"kind":"github"}]
+    },
+    {
+      "id": "one-pixel-apart",
+      "claim": "Show the exact pixel where a layout changes. In one desktop fix, that meant 600 and 601 pixels.",
+      "quote": "Verified the 600/601 px breakpoint, a multiline draft, Arabic and forced RTL.",
+      "topic": "quality",
+      "whenThen": "When a notification might cover Send, compare before and after on both sides of the cutoff, with a tall draft and reversed reading direction.",
+      "sources": [{"url":"https://github.com/anomalyco/opencode/pull/70783","title":"OpenCode #70783 · Desktop notification placement","date":"2026-12-13","kind":"github"}]
+    }
+  ],
+  "antiPatterns": ["Building a core feature before agreeing on its design.", "Reviewing a lookalike instead of the control that ships."],
+  "tryThis": "Pick one layout change this week. Put before and after screenshots in the review at two widths just one pixel apart, straddling the cutoff.",
+  "updatedAt": "2026-12-20"
+}

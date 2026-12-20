@@ -1,0 +1,42 @@
+{
+  "handle": "jayair",
+  "name": "Jay V",
+  "oneLine": "Let people start with one install and one working app. Give them more control as the app grows.",
+  "principles": [
+    {
+      "id": "optional-until-needed",
+      "claim": "An advanced feature should be easy to leave out, add later and eventually customise.",
+      "quote": "You can start with the simplest setup, without using a Router. Then grow to adding it. And eventually customize it. All through code.",
+      "topic": "design",
+      "whenThen": "When one site grows into several, let the owner add routing to the setup they already have instead of starting over.",
+      "sources": [{"url":"https://sst.dev/blog/frontends-are-hard/","title":"Frontends are hard · Why this matters","date":"2025-05-02","kind":"blog"}]
+    },
+    {
+      "id": "name-the-crossover",
+      "claim": "Say where a rival is easier, then show the exact request that makes your product worth choosing.",
+      "quote": "Where SST shines, is when you start to grow.",
+      "topic": "product",
+      "whenThen": "When comparing hosting tools, show the point where a team needs a preview of the whole app rather than just its web pages.",
+      "sources": [{"url":"https://sst.dev/blog/frontends-are-hard/","title":"Frontends are hard · SST versus dedicated hosting","date":"2025-05-02","kind":"blog"}]
+    },
+    {
+      "id": "one-install",
+      "claim": "SST v2 took the choice between installing command tools and resource packages out of setup.",
+      "quote": "We are also moving to a monopackage architecture.",
+      "topic": "tools",
+      "whenThen": "When the first instruction asks people to choose between internal parts of your tool, give them one package to install.",
+      "sources": [{"url":"https://sst.dev/blog/sst-v2/","title":"SST v2 · Monopackage","date":"2023-02-27","kind":"blog"}]
+    },
+    {
+      "id": "teach-the-second-change",
+      "claim": "SST teaches beginners by having them add a feature to a working Reddit clone.",
+      "quote": "We go through the workflow of adding a new feature.",
+      "topic": "product",
+      "whenThen": "When writing a first tutorial, hand readers a working starter and walk them through changing what it does.",
+      "sources": [{"url":"https://sst.dev/blog/learn-to-build-with-sst/","title":"Learn to build with SST","date":"2022-09-12","kind":"blog"}]
+    }
+  ],
+  "antiPatterns": ["Requiring every first site to configure routing.", "Asking beginners to learn package boundaries before installing the tool."],
+  "tryThis": "Rewrite your quickstart this week around one working example. Give readers one install, one feature to add and one optional next step for a larger project.",
+  "updatedAt": "2026-12-20"
+}

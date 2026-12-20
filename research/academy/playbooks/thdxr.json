@@ -1,0 +1,42 @@
+{
+  "handle": "thdxr",
+  "name": "Dax Raad",
+  "oneLine": "Build tools other programs can use, then put your own work at their mercy.",
+  "principles": [
+    {
+      "id": "library-first",
+      "claim": "Build the tool as a library. The command people type is just one way to use it.",
+      "quote": "everything is structured as a library with a thin cli around it",
+      "topic": "tools",
+      "whenThen": "When building a command, make its main action callable from another app without running the command or reading its printed output.",
+      "sources": [{"url":"https://x.com/thdxr/status/2133237900926140579","title":"Dax on making every command embeddable","date":null,"kind":"x"}]
+    },
+    {
+      "id": "depend-before-release",
+      "claim": "Giving the team access to a new compiler is too early to call it ready. Their work should depend on it.",
+      "quote": "we don’t like releasing anything we’re not seriously depending on ourselves",
+      "topic": "shipping",
+      "whenThen": "When the team can finally try a new tool, put a real project on it before promising a public release.",
+      "sources": [{"url":"https://x.com/thdxr/status/2133232709740998788","title":"Dax on holding back the Blood compiler","date":null,"kind":"x"}]
+    },
+    {
+      "id": "shrink-the-install",
+      "claim": "A faster Docker build was only part of the rewrite. It also dropped the need for a Docker inside Docker.",
+      "quote": "doesn’t need docker in docker",
+      "topic": "tools",
+      "whenThen": "When replacing a build tool, try running it as one executable without administrator privileges or a second copy of the build system.",
+      "sources": [{"url":"https://x.com/thdxr/status/2133219262168785148","title":"Dax on rebuilding docker build in Blood","date":null,"kind":"x"}]
+    },
+    {
+      "id": "split-reads-from-writes",
+      "claim": "Fast database reads can hide a queue of writers waiting for the same few connections.",
+      "quote": "While reads were pretty fast and stable, you can see the inserts were less reliable.",
+      "topic": "quality",
+      "whenThen": "When comparing databases, plot reads and writes separately. Check whether slower writes leave other requests waiting for a free connection.",
+      "sources": [{"url":"https://thdxr.com/post/serverless-relational-showdown","title":"Serverless Relational Showdown","date":"2021-10-20","kind":"blog"}]
+    }
+  ],
+  "antiPatterns": ["Making another app run a command to reuse its logic.", "Treating first internal access as proof a tool is ready."],
+  "tryThis": "Take a command your team runs daily. Call its main action directly from a second tool and use that version for one real task this week.",
+  "updatedAt": "2026-12-20"
+}
