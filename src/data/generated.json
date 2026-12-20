@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T02:57:00.989Z",
+  "generatedAt": "2026-12-20T11:25:19.707Z",
   "asOfDate": "2026-12-20",
   "stats": {
     "totalOrgRepos": 110,
     "indexedProducts": 57,
-    "totalStars": 344301,
+    "totalStars": 345014,
     "buildersCount": 19,
     "dispatchesCount": 170,
     "localAssetsCount": 143,
@@ -19,12 +19,12 @@
       "category": "Flagship",
       "status": "flagship",
       "featured": true,
-      "stars": 234564,
-      "forks": 32265,
+      "stars": 234647,
+      "forks": 32283,
       "language": "Rust",
       "license": "MIT",
-      "latestRelease": "v2.6.5",
-      "pushedAt": "2026-12-20T02:53:55Z",
+      "latestRelease": "v2.6.6",
+      "pushedAt": "2026-12-20T11:24:56Z",
       "createdAt": "2025-04-30T20:08:00Z",
       "homepage": "https://opencode.ai",
       "githubUrl": "https://github.com/anomalyco/opencode",
@@ -82,7 +82,7 @@
       "category": "Core Stack",
       "status": "flagship",
       "featured": true,
-      "stars": 14175,
+      "stars": 14178,
       "forks": 853,
       "language": "TypeScript",
       "license": "MIT",
@@ -146,12 +146,12 @@
       "category": "Core Stack",
       "status": "flagship",
       "featured": true,
-      "stars": 12964,
-      "forks": 580,
+      "stars": 13223,
+      "forks": 586,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": null,
-      "pushedAt": "2026-12-20T02:56:29Z",
+      "pushedAt": "2026-12-20T11:25:01Z",
       "createdAt": "2026-10-22T05:51:40Z",
       "homepage": null,
       "githubUrl": "https://github.com/anomalyco/rune",
@@ -203,12 +203,12 @@
       "category": "Native Apps",
       "status": "flagship",
       "featured": true,
-      "stars": 11214,
-      "forks": 871,
+      "stars": 11237,
+      "forks": 874,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": "v3.9.1",
-      "pushedAt": "2026-12-20T02:51:57Z",
+      "pushedAt": "2026-12-20T11:14:01Z",
       "createdAt": "2026-07-17T23:48:56Z",
       "homepage": "https://anoma.ly/hex",
       "githubUrl": "https://github.com/anomalyco/hex",
@@ -276,7 +276,7 @@
       "category": "Systems & Blood",
       "status": "new",
       "featured": true,
-      "stars": 2582,
+      "stars": 2638,
       "forks": 33,
       "language": "Rust",
       "license": "MIT",
@@ -324,8 +324,8 @@
       "category": "Agent Tools",
       "status": "new",
       "featured": true,
-      "stars": 2142,
-      "forks": 65,
+      "stars": 2148,
+      "forks": 66,
       "language": "TypeScript",
       "license": "MIT",
       "latestRelease": "v0.4.0",
@@ -380,12 +380,12 @@
       "category": "Creative & Media",
       "status": "new",
       "featured": true,
-      "stars": 1223,
+      "stars": 1238,
       "forks": 67,
       "language": "Rust",
       "license": "NOASSERTION",
       "latestRelease": "v0.7.5",
-      "pushedAt": "2026-12-20T02:56:09Z",
+      "pushedAt": "2026-12-20T04:51:32Z",
       "createdAt": "2026-12-08T14:52:28Z",
       "homepage": "https://anoma.ly/baku",
       "githubUrl": "https://github.com/anomalyco/baku",
@@ -476,6 +476,51 @@
       "stackLayer": "ui"
     },
     {
+      "slug": "darkline",
+      "name": "Darkline",
+      "tagline": "100% free, open-source native PDF viewer & editor across macOS, Linux, Windows, Web & MCP.",
+      "description": "Darkline: a free, native PDF reader and editor",
+      "category": "Native Apps",
+      "status": "new",
+      "featured": true,
+      "stars": 1032,
+      "forks": 51,
+      "language": "Rust",
+      "license": null,
+      "latestRelease": "v1.2.0",
+      "pushedAt": "2026-12-20T03:02:41Z",
+      "createdAt": "2026-12-02T21:57:58Z",
+      "homepage": "https://anoma.ly/darkline",
+      "githubUrl": "https://github.com/anomalyco/darkline",
+      "xUrl": "https://x.com/anomalyco/status/2133918292561789087",
+      "builders": [
+        {
+          "handle": "kmdrfx",
+          "name": "Sebastian Herrlinger",
+          "commits": 2002
+        },
+        {
+          "handle": "thdxr",
+          "name": "Dax Raad",
+          "commits": 8
+        }
+      ],
+      "wordmark": "/assets/wordmarks/darkline.svg",
+      "logo": "/assets/logos/darkline.svg",
+      "heroImage": "/assets/products/darkline.png",
+      "gallery": [
+        "/assets/products/darkline.png"
+      ],
+      "video": "/assets/videos/darkline-launch.mp4",
+      "highlights": [
+        "Open-sourced Dec 18, 2026 — 'seeya adobe'",
+        "Built in Rust by Sebastian Herrlinger (@kmdrfx) with 2,000+ commits",
+        "Works natively on desktop, in the browser, and programmatically via MCP"
+      ],
+      "topics": [],
+      "stackLayer": "apps"
+    },
+    {
       "slug": "psychoscript",
       "name": "Psychoscript",
       "tagline": "Confined, pausable/resumable JavaScript bytecode runtime for agents calling schema-described tools.",
@@ -483,7 +528,7 @@
       "category": "Core Stack",
       "status": "new",
       "featured": true,
-      "stars": 827,
+      "stars": 829,
       "forks": 25,
       "language": "Rust",
       "license": "MIT",
@@ -530,51 +575,6 @@
       ],
       "topics": [],
       "stackLayer": "runtime"
-    },
-    {
-      "slug": "darkline",
-      "name": "Darkline",
-      "tagline": "100% free, open-source native PDF viewer & editor across macOS, Linux, Windows, Web & MCP.",
-      "description": "Darkline: a free, native PDF reader and editor",
-      "category": "Native Apps",
-      "status": "new",
-      "featured": true,
-      "stars": 811,
-      "forks": 43,
-      "language": "Rust",
-      "license": null,
-      "latestRelease": "v1.2.0",
-      "pushedAt": "2026-12-20T02:56:08Z",
-      "createdAt": "2026-12-02T21:57:58Z",
-      "homepage": "https://anoma.ly/darkline",
-      "githubUrl": "https://github.com/anomalyco/darkline",
-      "xUrl": "https://x.com/anomalyco/status/2133918292561789087",
-      "builders": [
-        {
-          "handle": "kmdrfx",
-          "name": "Sebastian Herrlinger",
-          "commits": 2002
-        },
-        {
-          "handle": "thdxr",
-          "name": "Dax Raad",
-          "commits": 8
-        }
-      ],
-      "wordmark": "/assets/wordmarks/darkline.svg",
-      "logo": "/assets/logos/darkline.svg",
-      "heroImage": "/assets/products/darkline.png",
-      "gallery": [
-        "/assets/products/darkline.png"
-      ],
-      "video": "/assets/videos/darkline-launch.mp4",
-      "highlights": [
-        "Open-sourced Dec 18, 2026 — 'seeya adobe'",
-        "Built in Rust by Sebastian Herrlinger (@kmdrfx) with 2,000+ commits",
-        "Works natively on desktop, in the browser, and programmatically via MCP"
-      ],
-      "topics": [],
-      "stackLayer": "apps"
     },
     {
       "slug": "blackout",
@@ -758,7 +758,7 @@
       "category": "Dev & Infra",
       "status": "flagship",
       "featured": false,
-      "stars": 26503,
+      "stars": 26504,
       "forks": 2145,
       "language": "TypeScript",
       "license": "MIT",
@@ -812,12 +812,12 @@
       "category": "Core Stack",
       "status": "flagship",
       "featured": false,
-      "stars": 8003,
-      "forks": 2420,
+      "stars": 8006,
+      "forks": 2427,
       "language": "TypeScript",
       "license": "MIT",
       "latestRelease": null,
-      "pushedAt": "2026-12-20T00:50:44Z",
+      "pushedAt": "2026-12-20T08:51:38Z",
       "createdAt": "2025-06-04T20:51:31Z",
       "homepage": "https://models.dev",
       "githubUrl": "https://github.com/anomalyco/models.dev",
@@ -920,12 +920,12 @@
       "category": "Agent Tools",
       "status": "active",
       "featured": false,
-      "stars": 1540,
+      "stars": 1544,
       "forks": 119,
       "language": "TypeScript",
       "license": "MIT",
       "latestRelease": "v0.5.1",
-      "pushedAt": "2026-12-19T19:49:47Z",
+      "pushedAt": "2026-12-20T05:21:29Z",
       "createdAt": "2026-10-27T14:33:24Z",
       "homepage": null,
       "githubUrl": "https://github.com/anomalyco/browse",
@@ -1026,8 +1026,8 @@
       "category": "Native Apps",
       "status": "active",
       "featured": false,
-      "stars": 1007,
-      "forks": 52,
+      "stars": 1016,
+      "forks": 53,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": "v0.3.8",
@@ -1085,7 +1085,7 @@
       "category": "Systems & Blood",
       "status": "active",
       "featured": false,
-      "stars": 996,
+      "stars": 997,
       "forks": 39,
       "language": "Rust",
       "license": "MIT",
@@ -1290,7 +1290,7 @@
       "category": "Creative & Media",
       "status": "new",
       "featured": false,
-      "stars": 302,
+      "stars": 304,
       "forks": 13,
       "language": "Rust",
       "license": "Apache-2.0",
@@ -1351,12 +1351,12 @@
       "category": "Native Apps",
       "status": "active",
       "featured": false,
-      "stars": 286,
+      "stars": 288,
       "forks": 28,
       "language": "TypeScript",
       "license": "MIT",
       "latestRelease": "v0.6.1",
-      "pushedAt": "2026-12-20T02:50:21Z",
+      "pushedAt": "2026-12-20T08:41:38Z",
       "createdAt": "2026-11-09T22:09:40Z",
       "homepage": "https://nightmail.dev",
       "githubUrl": "https://github.com/anomalyco/nightmail",
@@ -1409,7 +1409,7 @@
       "category": "Native Apps",
       "status": "new",
       "featured": false,
-      "stars": 270,
+      "stars": 271,
       "forks": 13,
       "language": "Rust",
       "license": "MIT",
@@ -1456,49 +1456,6 @@
       "stackLayer": "apps"
     },
     {
-      "slug": "strobe",
-      "name": "Strobe",
-      "tagline": "Agent-native profiler that measures & explains performance across web pages, Electron, Bun/Node & any process.",
-      "description": "Measure and explain performance: web pages, Electron apps, Bun/Node, any process. Agent-native CLI + MCP.",
-      "category": "Agent Tools",
-      "status": "new",
-      "featured": false,
-      "stars": 208,
-      "forks": 11,
-      "language": "Rust",
-      "license": "MIT",
-      "latestRelease": "v0.44.1",
-      "pushedAt": "2026-12-11T22:22:00Z",
-      "createdAt": "2026-10-31T02:40:50Z",
-      "homepage": null,
-      "githubUrl": "https://github.com/anomalyco/strobe",
-      "xUrl": null,
-      "builders": [
-        {
-          "handle": "LukeParkerDev",
-          "name": "Luke Parker",
-          "commits": 933
-        },
-        {
-          "handle": "thdxr",
-          "name": "Dax Raad",
-          "commits": 1
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": "/assets/products/strobe.png",
-      "gallery": [
-        "/assets/products/strobe.png"
-      ],
-      "video": null,
-      "highlights": [
-        "933 commits by Luke Parker (@LukeParkerDev) — Rust CLI + MCP server"
-      ],
-      "topics": [],
-      "stackLayer": "verification"
-    },
-    {
       "slug": "crypt",
       "name": "Crypt",
       "tagline": "Local-first, agent-first mail client: a server on each machine, any app as a window onto it.",
@@ -1506,7 +1463,7 @@
       "category": "Native Apps",
       "status": "new",
       "featured": false,
-      "stars": 206,
+      "stars": 222,
       "forks": 15,
       "language": "Rust",
       "license": null,
@@ -1548,6 +1505,49 @@
       "stackLayer": "apps"
     },
     {
+      "slug": "strobe",
+      "name": "Strobe",
+      "tagline": "Agent-native profiler that measures & explains performance across web pages, Electron, Bun/Node & any process.",
+      "description": "Measure and explain performance: web pages, Electron apps, Bun/Node, any process. Agent-native CLI + MCP.",
+      "category": "Agent Tools",
+      "status": "new",
+      "featured": false,
+      "stars": 209,
+      "forks": 11,
+      "language": "Rust",
+      "license": "MIT",
+      "latestRelease": "v0.44.1",
+      "pushedAt": "2026-12-11T22:22:00Z",
+      "createdAt": "2026-10-31T02:40:50Z",
+      "homepage": null,
+      "githubUrl": "https://github.com/anomalyco/strobe",
+      "xUrl": null,
+      "builders": [
+        {
+          "handle": "LukeParkerDev",
+          "name": "Luke Parker",
+          "commits": 933
+        },
+        {
+          "handle": "thdxr",
+          "name": "Dax Raad",
+          "commits": 1
+        }
+      ],
+      "wordmark": null,
+      "logo": null,
+      "heroImage": "/assets/products/strobe.png",
+      "gallery": [
+        "/assets/products/strobe.png"
+      ],
+      "video": null,
+      "highlights": [
+        "933 commits by Luke Parker (@LukeParkerDev) — Rust CLI + MCP server"
+      ],
+      "topics": [],
+      "stackLayer": "verification"
+    },
+    {
       "slug": "wrath",
       "name": "Wrath",
       "tagline": "Rust plugin-first home automation & orchestration platform where everything is a plugin.",
@@ -1555,12 +1555,12 @@
       "category": "Systems & Blood",
       "status": "new",
       "featured": false,
-      "stars": 174,
+      "stars": 175,
       "forks": 5,
       "language": "Rust",
       "license": "Apache-2.0",
       "latestRelease": null,
-      "pushedAt": "2026-12-20T01:36:09Z",
+      "pushedAt": "2026-12-20T11:20:11Z",
       "createdAt": "2026-12-01T19:23:43Z",
       "homepage": null,
       "githubUrl": "https://github.com/anomalyco/wrath",
@@ -1693,7 +1693,7 @@
       "status": "new",
       "featured": false,
       "stars": 111,
-      "forks": 51,
+      "forks": 53,
       "language": "Swift",
       "license": "MIT",
       "latestRelease": "android/v0.9.11",
@@ -1784,7 +1784,7 @@
       "category": "Systems & Blood",
       "status": "new",
       "featured": false,
-      "stars": 88,
+      "stars": 93,
       "forks": 1,
       "language": "Shell",
       "license": null,
@@ -1871,7 +1871,7 @@
       "category": "Dev & Infra",
       "status": "new",
       "featured": false,
-      "stars": 47,
+      "stars": 48,
       "forks": 2,
       "language": "JavaScript",
       "license": "MIT",
@@ -2084,7 +2084,7 @@
       "language": "Rust",
       "license": null,
       "latestRelease": null,
-      "pushedAt": "2026-12-19T17:05:12Z",
+      "pushedAt": "2026-12-20T05:05:43Z",
       "createdAt": "2026-12-08T22:05:11Z",
       "homepage": null,
       "githubUrl": "https://github.com/anomalyco/anomaly-rune-ui",
@@ -2144,6 +2144,42 @@
       ],
       "topics": [],
       "stackLayer": "runtime"
+    },
+    {
+      "slug": "radiant",
+      "name": "Radiant",
+      "tagline": "Agent-native personal financial data hub with Plaid sync, non-destructive overlays, SQL & MCP.",
+      "description": "Agent-native financial data hub with Plaid sync, non-destructive overlays, rules, SQL queries, and MCP",
+      "category": "Agent Tools",
+      "status": "new",
+      "featured": false,
+      "stars": 20,
+      "forks": 2,
+      "language": "TypeScript",
+      "license": null,
+      "latestRelease": null,
+      "pushedAt": "2026-12-07T13:28:20Z",
+      "createdAt": "2026-11-25T19:30:08Z",
+      "homepage": null,
+      "githubUrl": "https://github.com/anomalyco/radiant",
+      "xUrl": null,
+      "builders": [
+        {
+          "handle": "thdxr",
+          "name": "Dax Raad",
+          "commits": 16
+        }
+      ],
+      "wordmark": null,
+      "logo": "/assets/logos/radiant.svg",
+      "heroImage": null,
+      "gallery": [],
+      "video": null,
+      "highlights": [
+        "Plaid + SQL + MCP finance workspace by Dax Raad"
+      ],
+      "topics": [],
+      "stackLayer": "apps"
     },
     {
       "slug": "furiten",
@@ -2234,42 +2270,6 @@
       ],
       "topics": [],
       "stackLayer": "runtime"
-    },
-    {
-      "slug": "radiant",
-      "name": "Radiant",
-      "tagline": "Agent-native personal financial data hub with Plaid sync, non-destructive overlays, SQL & MCP.",
-      "description": "Agent-native financial data hub with Plaid sync, non-destructive overlays, rules, SQL queries, and MCP",
-      "category": "Agent Tools",
-      "status": "new",
-      "featured": false,
-      "stars": 19,
-      "forks": 2,
-      "language": "TypeScript",
-      "license": null,
-      "latestRelease": null,
-      "pushedAt": "2026-12-07T13:28:20Z",
-      "createdAt": "2026-11-25T19:30:08Z",
-      "homepage": null,
-      "githubUrl": "https://github.com/anomalyco/radiant",
-      "xUrl": null,
-      "builders": [
-        {
-          "handle": "thdxr",
-          "name": "Dax Raad",
-          "commits": 16
-        }
-      ],
-      "wordmark": null,
-      "logo": "/assets/logos/radiant.svg",
-      "heroImage": null,
-      "gallery": [],
-      "video": null,
-      "highlights": [
-        "Plaid + SQL + MCP finance workspace by Dax Raad"
-      ],
-      "topics": [],
-      "stackLayer": "apps"
     },
     {
       "slug": "jobmail",
@@ -2779,8 +2779,8 @@
         "thermite",
         "clip",
         "bpack",
-        "furiten",
         "radiant",
+        "furiten",
         "fiend",
         "bank",
         "opencode-console-cli",
@@ -2940,8 +2940,8 @@
         "opentui",
         "rune",
         "baku",
-        "psychoscript",
         "darkline",
+        "psychoscript",
         "bon-voyage"
       ],
       "postCount": 5
@@ -2986,8 +2986,8 @@
         "hex",
         "psychoscript",
         "deadbolt",
-        "strobe",
         "crypt",
+        "strobe",
         "wrath",
         "ghostty-web"
       ],
@@ -6140,13 +6140,22 @@
       "id": "media-37"
     },
     {
+      "title": "Darkline",
+      "subtitle": "100% free, open-source native PDF viewer & editor across macOS, Linux, Windows, Web & MCP.",
+      "productSlug": "darkline",
+      "kind": "screenshot",
+      "src": "/assets/products/darkline.png",
+      "url": "https://anoma.ly/darkline",
+      "id": "media-38"
+    },
+    {
       "title": "Psychoscript",
       "subtitle": "Confined, pausable/resumable JavaScript bytecode runtime for agents calling schema-described tools.",
       "productSlug": "psychoscript",
       "kind": "screenshot",
       "src": "/assets/products/psychoscript.jpg",
       "url": "https://psychoscript.com",
-      "id": "media-38"
+      "id": "media-39"
     },
     {
       "title": "Psychoscript",
@@ -6155,15 +6164,6 @@
       "kind": "screenshot",
       "src": "/assets/products/psychoscript-tab.webp",
       "url": "https://psychoscript.com",
-      "id": "media-39"
-    },
-    {
-      "title": "Darkline",
-      "subtitle": "100% free, open-source native PDF viewer & editor across macOS, Linux, Windows, Web & MCP.",
-      "productSlug": "darkline",
-      "kind": "screenshot",
-      "src": "/assets/products/darkline.png",
-      "url": "https://anoma.ly/darkline",
       "id": "media-40"
     },
     {
@@ -6392,21 +6392,21 @@
       "id": "media-65"
     },
     {
-      "title": "Strobe",
-      "subtitle": "Agent-native profiler that measures & explains performance across web pages, Electron, Bun/Node & any process.",
-      "productSlug": "strobe",
-      "kind": "screenshot",
-      "src": "/assets/products/strobe.png",
-      "url": "https://github.com/anomalyco/strobe",
-      "id": "media-66"
-    },
-    {
       "title": "Crypt",
       "subtitle": "Local-first, agent-first mail client: a server on each machine, any app as a window onto it.",
       "productSlug": "crypt",
       "kind": "screenshot",
       "src": "/assets/demos/crypt-demo.jpg",
       "url": "https://anoma.ly/crypt",
+      "id": "media-66"
+    },
+    {
+      "title": "Strobe",
+      "subtitle": "Agent-native profiler that measures & explains performance across web pages, Electron, Bun/Node & any process.",
+      "productSlug": "strobe",
+      "kind": "screenshot",
+      "src": "/assets/products/strobe.png",
+      "url": "https://github.com/anomalyco/strobe",
       "id": "media-67"
     },
     {
@@ -6608,21 +6608,21 @@
       "id": "media-89"
     },
     {
-      "title": "Psychoscript Mark",
-      "subtitle": "Core Stack · Rust",
-      "productSlug": "psychoscript",
-      "kind": "logo",
-      "src": "/assets/logos/psychoscript.svg",
-      "url": "https://psychoscript.com",
-      "id": "media-90"
-    },
-    {
       "title": "Darkline Mark",
       "subtitle": "Native Apps · Rust",
       "productSlug": "darkline",
       "kind": "logo",
       "src": "/assets/logos/darkline.svg",
       "url": "https://anoma.ly/darkline",
+      "id": "media-90"
+    },
+    {
+      "title": "Psychoscript Mark",
+      "subtitle": "Core Stack · Rust",
+      "productSlug": "psychoscript",
+      "kind": "logo",
+      "src": "/assets/logos/psychoscript.svg",
+      "url": "https://psychoscript.com",
       "id": "media-91"
     },
     {
@@ -6743,21 +6743,21 @@
       "id": "media-104"
     },
     {
-      "title": "Furiten Mark",
-      "subtitle": "Native Apps · Rust",
-      "productSlug": "furiten",
-      "kind": "logo",
-      "src": "/assets/logos/furiten.svg",
-      "url": "https://github.com/anomalyco/furiten",
-      "id": "media-105"
-    },
-    {
       "title": "Radiant Mark",
       "subtitle": "Agent Tools · TypeScript",
       "productSlug": "radiant",
       "kind": "logo",
       "src": "/assets/logos/radiant.svg",
       "url": "https://github.com/anomalyco/radiant",
+      "id": "media-105"
+    },
+    {
+      "title": "Furiten Mark",
+      "subtitle": "Native Apps · Rust",
+      "productSlug": "furiten",
+      "kind": "logo",
+      "src": "/assets/logos/furiten.svg",
+      "url": "https://github.com/anomalyco/furiten",
       "id": "media-106"
     },
     {
