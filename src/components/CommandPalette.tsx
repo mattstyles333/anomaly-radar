@@ -1,3 +1,4 @@
+import { usePlaybooks } from "../data/academyQuery";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate } from "@tanstack/react-router";
 import { ArrowRight, Filter, MessageSquare, Play, Search, Sparkles, X } from "lucide-react";
@@ -98,6 +99,7 @@ export function CommandPalette({
     [dataset.builders],
   );
 
+  const { data: books } = usePlaybooks(open);
   const parsed = useMemo(() => parseSearchFacets(query), [query]);
 
   const results = useMemo<ResultItem[]>(() => {
@@ -208,10 +210,20 @@ export function CommandPalette({
           )
         : ROUTES;
       for (const r of matchedRoutes) out.push(r);
+      for (const { name, handle, oneLine } of books?.playbooks ?? []) {
+        const label = `Playbook: ${name}`;
+        if (!`${label} ${handle}`.toLowerCase().replace(":", "").includes(parsed.text.replace(":", ""))) continue;
+        out.push({
+          kind: "action", id: `playbook-${handle}`, label, hint: oneLine,
+          run: () => handle === "anomaly"
+            ? navigate({ to: "/playbook" })
+            : navigate({ to: "/playbook/$handle", params: { handle } }),
+        });
+      }
     }
 
     return out;
-  }, [query, parsed, dataset.products, dataset.dispatches, humanBuilders, navigate]);
+  }, [query, parsed, dataset.products, dataset.dispatches, humanBuilders, navigate, books]);
 
   const safeCursor =
     results.length > 0 ? Math.min(cursor, results.length - 1) : 0;
@@ -449,7 +461,7 @@ export function CommandPalette({
                             </span>
                           )}
                           <span className="hidden sm:inline truncate text-xs text-white/40">
-                            {item.product.tagline}
+                            {item.product.why || item.product.tagline}
                           </span>
                         </div>
                         <span className="font-mono-tech shrink-0 text-[11px] text-white/38">

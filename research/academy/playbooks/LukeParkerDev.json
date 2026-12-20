@@ -1,0 +1,57 @@
+{
+  "handle": "LukeParkerDev",
+  "name": "Luke Parker",
+  "oneLine": "Parker puts the detail into planning, gives each new agent the lessons of the last run and saves slow measurements for the final verdict.",
+  "principles": [
+    {
+      "id": "dictate",
+      "claim": "Dictate the conflicting parts of a brief before you tidy them away.",
+      "quote": "I dictate complex architecture, or even loose conflicting thoughts at speech speed.",
+      "topic": "agents",
+      "whenThen": "When two requirements clash, say both aloud and have the planning agent question the conflict before writing code.",
+      "sources": [
+        {
+          "url": "https://lukeparker.dev/stop-chatting-with-ai-start-loops-ralph-driven-development/",
+          "title": "Stop Chatting with AI. Start Loops (Ralph Driven Development)",
+          "date": "2025-12-31",
+          "kind": "blog"
+        }
+      ]
+    },
+    {
+      "id": "signs",
+      "claim": "Turn an agent’s hard-won discovery into an instruction the next run will see.",
+      "quote": "If the agent fails, do not just fix the code. Fix the prompt.",
+      "topic": "agents",
+      "whenThen": "When an agent finally finds the right build step, put it in the project instructions and start a fresh run.",
+      "sources": [
+        {
+          "url": "https://lukeparker.dev/stop-chatting-with-ai-start-loops-ralph-driven-development/",
+          "title": "Stop Chatting with AI. Start Loops (Ralph Driven Development)",
+          "date": "2025-12-31",
+          "kind": "blog"
+        }
+      ]
+    },
+    {
+      "id": "two-speeds",
+      "claim": "Time each fix once to guide a sweep, then alternate old and new builds for the final numbers.",
+      "quote": "skip full interleaved paired runs during the sweep so it finishes fast",
+      "topic": "quality",
+      "whenThen": "When checking several speedups, log one before-and-after result per change and save the command for a full paired comparison.",
+      "sources": [
+        {
+          "url": "https://lukeparker.dev/your-app-feels-awful-on-windows/",
+          "title": "Your App Feels Awful on Windows (And the MacBook Blind Spots Killing It)",
+          "date": "2026-12-02",
+          "kind": "blog"
+        }
+      ]
+    }
+  ],
+  "antiPatterns": [
+    "Leaving the only working instructions in a chat the next agent will never read."
+  ],
+  "tryThis": "Give a fresh agent a task that took two tries last week. Add the missing instruction to AGENTS.md and see if another fresh run gets past it.",
+  "updatedAt": "2026-12-20"
+}

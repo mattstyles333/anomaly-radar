@@ -12,6 +12,7 @@
     "sync-team": "bun run scripts/sync-team.ts",
     "generate-og": "bun run scripts/generate-og.ts",
     "sync": "bun run scripts/sync-live.ts",
+    "sync-signal": "bun run scripts/sync-signal.ts",
     "test": "bun test"
   },
   "dependencies": {

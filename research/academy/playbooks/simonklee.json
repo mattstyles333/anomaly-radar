@@ -1,0 +1,39 @@
+{
+  "handle": "simonklee",
+  "name": "Simon Klee",
+  "oneLine": "Across search, the footer and transcript design, Klee records where a replacement app deliberately differs from the original.",
+  "principles": [
+    {
+      "id": "differences",
+      "claim": "Keep a written list of deliberate differences so a rewrite doesn’t quietly become a redesign.",
+      "quote": "With both off, the client draws what TypeScript draws. Every difference is recorded in `parity/deviations/Q01-quiet-chrome.md`.",
+      "topic": "shipping",
+      "whenThen": "When replacing an app, compare the same task in both versions and record each intentional departure alongside the change.",
+      "sources": [
+        {
+          "url": "https://github.com/anomalyco/opencode/pull/68500",
+          "title": "feat(cli-rs): quiet the session footer and add side panel bars behind an experiment",
+          "date": "2026-12-05",
+          "kind": "github"
+        },
+        {
+          "url": "https://github.com/anomalyco/opencode/pull/66875",
+          "title": "feat(cli-rs): find in session, and the TUI fixes since #66776",
+          "date": "2026-11-27",
+          "kind": "github"
+        },
+        {
+          "url": "https://github.com/anomalyco/opencode/pull/70924",
+          "title": "feat(cli-rs): add quiet transcript, subagent polish, and Living 3x3 indicator",
+          "date": "2026-12-14",
+          "kind": "github"
+        }
+      ]
+    }
+  ],
+  "antiPatterns": [
+    "Leaving reviewers to guess whether a mismatch is a bug or a design choice."
+  ],
+  "tryThis": "Replay one task in both versions. Label each difference as a bug or a choice, and link the choices from the change description.",
+  "updatedAt": "2026-12-20"
+}

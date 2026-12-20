@@ -1,0 +1,67 @@
+{
+  "handle": "iamdavidhill",
+  "name": "David Hill",
+  "oneLine": "Drawn from Hill’s work on OpenMono: how to give symbols character without changing what a line says or where it ends.",
+  "principles": [
+    {
+      "id": "preserve-the-grid",
+      "claim": "Give a symbol exactly the space its surroundings allow, even if that means leaving it out.",
+      "quote": "Every character is one cell wide, so columns stay lined up.",
+      "topic": "design",
+      "whenThen": "When designing icons for a fixed grid, leave out shapes that need a neighbour’s space to be legible.",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/anomalyco/openmono/3e81b217cd/README.md",
+          "title": "OpenMono: Ligatures and OpenMono Nerd",
+          "kind": "docs",
+          "date": null
+        },
+        {
+          "url": "https://github.com/anomalyco/openmono/commit/3e81b217cd",
+          "title": "David Hill’s original release and documentation",
+          "date": null,
+          "kind": "github"
+        },
+        {
+          "url": "https://github.com/anomalyco/openmono/pull/19",
+          "title": "Hill on fitting symbols to a terminal grid",
+          "date": null,
+          "kind": "github"
+        }
+      ]
+    },
+    {
+      "id": "read-back",
+      "claim": "Join marks into one sign only if a reader can still tell exactly what was typed.",
+      "quote": "The strict `===`, `!==` and `!===` have three lines, so they never look like `==` and `!=`.",
+      "topic": "design",
+      "whenThen": "When two combinations mean different things, give each a visible difference or leave the original marks alone.",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/anomalyco/openmono/3e81b217cd/README.md",
+          "title": "OpenMono: Ligatures and OpenMono Nerd",
+          "kind": "docs",
+          "date": null
+        },
+        {
+          "url": "https://github.com/anomalyco/openmono/commit/3e81b217cd",
+          "title": "David Hill’s original release and documentation",
+          "date": null,
+          "kind": "github"
+        },
+        {
+          "url": "https://github.com/anomalyco/openmono/pull/5",
+          "title": "Hill on distinguishing a ballot mark from the letter X",
+          "date": null,
+          "kind": "github"
+        }
+      ]
+    }
+  ],
+  "antiPatterns": [
+    "Letting a wide icon push the next column out of line.",
+    "Turning every repeated mark into a special symbol."
+  ],
+  "tryThis": "Set a small table with arrows, == and ===. Hide the original, ask someone to type the signs back, then check both the transcription and the column edges.",
+  "updatedAt": "2026-12-20"
+}

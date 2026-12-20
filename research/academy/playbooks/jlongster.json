@@ -1,0 +1,85 @@
+{
+  "handle": "jlongster",
+  "name": "James Long",
+  "oneLine": "Long writes rough drafts, keeps data close to the reader and deliberately trips up his own checks.",
+  "principles": [
+    {
+      "id": "rough-draft",
+      "claim": "Write the first draft as messily as you like. Give the whole team one keystroke to tidy it.",
+      "quote": "It really helps my mind to just completely focus on the difficult, complex task at hand and I just don’t have to care about formatting at all.",
+      "topic": "tools",
+      "whenThen": "When an idea is changing every minute, let one shared formatter redo the layout after each edit.",
+      "sources": [
+        {
+          "url": "https://changelog.com/podcast/242",
+          "title": "The Changelog #242: The burden of open source",
+          "kind": "podcast",
+          "date": null
+        }
+      ]
+    },
+    {
+      "id": "local-reports",
+      "claim": "For reports that ask dozens of little questions, put the data on the reader’s machine.",
+      "quote": "They feel their data sitting right there on the hard disk. And I don’t have to think about it. I can run 100 queries straight from the frontend, not even in the backend.",
+      "topic": "product",
+      "whenThen": "When a report needs many small lookups, try a local copy and see how it feels to switch views without waiting for a server.",
+      "sources": [
+        {
+          "url": "https://changelog.com/podcast/495",
+          "title": "The Changelog #495: Actual(ly) opening up",
+          "kind": "podcast",
+          "date": "2022-07-01"
+        }
+      ]
+    },
+    {
+      "id": "overlap",
+      "claim": "If two people can act at once, let them collide even in the very first trial.",
+      "quote": "A test that runs one call at a time can't find the race you're most likely there for.",
+      "topic": "quality",
+      "whenThen": "When two people can claim the same booking, let their attempts overlap and check that only one succeeds.",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/anomalyco/tear/1ab5c8bdaf/skills/tear/SKILL.md",
+          "title": "Tear: Work in passes",
+          "kind": "docs",
+          "date": null
+        },
+        {
+          "url": "https://github.com/anomalyco/tear/commit/1ab5c8bdaf",
+          "title": "James Long’s original release and documentation",
+          "date": null,
+          "kind": "github"
+        }
+      ]
+    },
+    {
+      "id": "plant-a-bug",
+      "claim": "Plant a bug on purpose and replay the failure before trusting a new check.",
+      "quote": "Run it, plant a bug to prove it fails, replay the token, revert.",
+      "topic": "quality",
+      "whenThen": "When a new check passes, deliberately break the rule, reproduce the failure and undo the break.",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/anomalyco/tear/1ab5c8bdaf/skills/tear/SKILL.md",
+          "title": "Tear: Work in passes",
+          "kind": "docs",
+          "date": null
+        },
+        {
+          "url": "https://github.com/anomalyco/tear/commit/1ab5c8bdaf",
+          "title": "James Long’s original release and documentation",
+          "date": null,
+          "kind": "github"
+        }
+      ]
+    }
+  ],
+  "antiPatterns": [
+    "Tidying a fragile draft by hand after every change.",
+    "Checking a race for the same booking by making one person wait until the other has finished."
+  ],
+  "tryThis": "In a throwaway booking app, let two people race for one seat. Temporarily allow a double booking, replay the failure, then restore the rule.",
+  "updatedAt": "2026-12-20"
+}

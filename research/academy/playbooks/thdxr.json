@@ -1,0 +1,63 @@
+{
+  "handle": "thdxr",
+  "name": "Dax Raad",
+  "oneLine": "Find the opening competitors left, give builders room to choose and depend on the result before releasing it.",
+  "principles": [
+    {
+      "id": "find-the-open-position",
+      "claim": "When suppliers are fighting to win, look for a place to build the open tool that works with all of them.",
+      "quote": "For some reason no one has grabbed the open source territory.",
+      "topic": "product",
+      "whenThen": "When rivals back different AI models, check whether anyone has built an open alternative that lets customers switch between them.",
+      "sources": [
+        { "url": "https://www.youtube.com/watch?v=1VqKUrxR2C8&t=1100", "title": "The Pragmatic Engineer · Dax on choosing OpenCode’s position", "date": "2026-05-27", "kind": "podcast" }
+      ]
+    },
+    {
+      "id": "share-the-market",
+      "claim": "Explain the competition to the whole team, then let people pick the problem they most want to solve.",
+      "quote": "If they properly understand that, they naturally land on their own priorities.",
+      "topic": "team",
+      "whenThen": "When planning the week, explain where rivals have an edge. Ask each builder which problem they want to take on before assigning work.",
+      "sources": [
+        { "url": "https://www.youtube.com/watch?v=1VqKUrxR2C8&t=3877", "title": "The Pragmatic Engineer · Dax on how founders set context", "date": "2026-05-27", "kind": "podcast" }
+      ]
+    },
+    {
+      "id": "hire-from-contributions",
+      "claim": "Look for contributors who spotted what the team needed and delivered it without a job interview.",
+      "quote": "Have not interviewed a single one of them. Like I didn't do any kind of interview.",
+      "topic": "team",
+      "whenThen": "When hiring from a public project, look for someone who anticipated a hard problem and got the team to notice their solution.",
+      "sources": [
+        { "url": "https://www.youtube.com/watch?v=IGsbARhERqc&t=4001", "title": "NeetCode · Dax on contributors and hiring without interviews", "date": "2026-03-03", "kind": "podcast" }
+      ]
+    },
+    {
+      "id": "library-first",
+      "claim": "Build the tool so other apps can use it directly. The command people type is just one way in.",
+      "quote": "everything is structured as a library with a thin cli around it",
+      "topic": "tools",
+      "whenThen": "When adding a command, let another app do the same job without having to type the command or interpret the text it prints.",
+      "sources": [
+        { "url": "https://x.com/thdxr/status/2133237900926140579", "title": "Dax on making every command embeddable", "date": "2026-12-16", "kind": "x" }
+      ]
+    },
+    {
+      "id": "depend-before-release",
+      "claim": "Wait to release a tool until your own team depends on it for real work.",
+      "quote": "we don’t like releasing anything we’re not seriously depending on ourselves",
+      "topic": "shipping",
+      "whenThen": "When the team can finally try a new tool, put a real project on it before promising a public release.",
+      "sources": [
+        { "url": "https://x.com/thdxr/status/2133232709740998788", "title": "Dax on holding back the Blood compiler", "date": "2026-12-16", "kind": "x" }
+      ]
+    }
+  ],
+  "antiPatterns": [
+    "Treating access to an early version as proof the team relies on it.",
+    "Making other apps run a command and decipher the text it prints."
+  ],
+  "tryThis": "Pick a tool you want to launch. Use it for a recurring team task this week. On Friday, name the work that would stop if you took it away.",
+  "updatedAt": "2026-12-20"
+}

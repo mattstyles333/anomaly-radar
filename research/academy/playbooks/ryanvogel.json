@@ -1,0 +1,57 @@
+{
+  "handle": "ryanvogel",
+  "name": "Ryan Vogel",
+  "oneLine": "Vogel tells agents which past projects to borrow from and reserves the call on what deserves a permanent test.",
+  "principles": [
+    {
+      "id": "borrow-by-part",
+      "claim": "Start an agent with a list of past projects and the exact part to borrow from each.",
+      "quote": "every new project I start I tell it to adopt the auth and client/server Architecture from OpenCode, the syncing abilities of Deadbolt, our Rune UI library, and the isocast video encoder",
+      "topic": "agents",
+      "whenThen": "When starting an app, name one model for sign-in, another for keeping data in sync and another for the look.",
+      "sources": [
+        {
+          "url": "https://x.com/ryanvogel/status/2116176238318682551",
+          "title": "Vogel on starting a project with the Anomaly toolkit",
+          "kind": "x",
+          "date": "2026-10-30"
+        }
+      ]
+    },
+    {
+      "id": "opt-in",
+      "claim": "Make new tests an explicit assignment for the agent, not a side effect of every edit.",
+      "quote": "That's why I don't want agents creating tests by default.",
+      "topic": "agents",
+      "whenThen": "When briefing an agent on a prototype, put the opt-in rule in its standing instructions and tell it when to switch to tests.",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=d38hMDWouKg&t=171",
+          "title": "I'm banning AI from writing tests · 2:51",
+          "kind": "talk",
+          "date": null
+        }
+      ]
+    },
+    {
+      "id": "freeze-behaviour",
+      "claim": "Check the whole product works before asking an agent to lock in what it does.",
+      "quote": "make sure the product works in its entirety, then create a test to essentially freeze that state of the code.",
+      "topic": "quality",
+      "whenThen": "When an agent finishes a feature, walk through it yourself and describe the behaviour worth preserving.",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=d38hMDWouKg&t=79",
+          "title": "I'm banning AI from writing tests · 1:19",
+          "kind": "talk",
+          "date": null
+        }
+      ]
+    }
+  ],
+  "antiPatterns": [
+    "Letting the agent treat its own first answer as proof of what the right answer should be."
+  ],
+  "tryThis": "Brief an agent on a prototype with two examples to borrow from. Keep tests off for the first pass. Walk through the result and ask for one check that protects a behaviour you verified.",
+  "updatedAt": "2026-12-20"
+}

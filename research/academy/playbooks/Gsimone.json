@@ -1,0 +1,39 @@
+{
+  "handle": "Gsimone",
+  "name": "Gianmarco Simone",
+  "oneLine": "Across media previews, model roles and secrets, Simone spells out what users still see and what stays dormant with the experiment off.",
+  "principles": [
+    {
+      "id": "off-state",
+      "claim": "Describe the off switch as carefully as the feature, including anything that still runs.",
+      "quote": "With the experiment off, everything reads as before: paths exactly as written, no `~/` expansion or folder lookup, and Markdown images naming video or audio aren't read.",
+      "topic": "shipping",
+      "whenThen": "When adding an experiment, show the old experience with it off and name any background change that still reaches everyone.",
+      "sources": [
+        {
+          "url": "https://github.com/anomalyco/opencode/pull/68464",
+          "title": "feat(app): show the media a reply names, as an experiment",
+          "date": "2026-12-05",
+          "kind": "github"
+        },
+        {
+          "url": "https://github.com/anomalyco/opencode/pull/69420",
+          "title": "feat(app): add experimental Settings Roles page for subagent and title models",
+          "date": "2026-12-09",
+          "kind": "github"
+        },
+        {
+          "url": "https://github.com/anomalyco/opencode/pull/68325",
+          "title": "feat(secrets): add experimental write-only environment secrets",
+          "date": "2026-12-04",
+          "kind": "github"
+        }
+      ]
+    }
+  ],
+  "antiPatterns": [
+    "Calling an experiment off without mentioning a database change that runs for everyone."
+  ],
+  "tryThis": "Turn off one experiment. Add a screenshot of the old flow to the review and list any work the app still does for the new feature.",
+  "updatedAt": "2026-12-20"
+}

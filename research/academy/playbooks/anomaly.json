@@ -1,0 +1,65 @@
+{
+  "handle": "anomaly",
+  "name": "Anomaly",
+  "oneLine": "Get to a public demo quickly, then let the people who built it decide what comes next.",
+  "principles": [
+    {
+      "id": "demo-first",
+      "claim": "Make the first deadline a demo users can understand. Let their questions fill in the details.",
+      "quote": "We kind of put a milestone of like this is a demo that we want to show people. Let's try to get it to there as fast as possible.",
+      "topic": "product",
+      "whenThen": "When a new idea has too many unknowns, pick the one thing people need to see before they can tell you what’s missing.",
+      "sources": [
+        { "url": "https://www.youtube.com/watch?v=1VqKUrxR2C8&t=3831", "title": "The Pragmatic Engineer · Dax on the first demo", "date": "2026-05-27", "kind": "podcast" }
+      ]
+    },
+    {
+      "id": "own-the-replies",
+      "claim": "The person who built the feature reads the public replies and picks the next changes.",
+      "quote": "And whoever worked on it, they do that full cycle.",
+      "topic": "team",
+      "whenThen": "When a demo goes out, put its builder in the discussion and let them choose the next change from the original comments.",
+      "sources": [
+        { "url": "https://www.youtube.com/watch?v=1VqKUrxR2C8&t=3858", "title": "The Pragmatic Engineer · Dax on who reads feedback", "date": "2026-05-27", "kind": "podcast" }
+      ]
+    },
+    {
+      "id": "rehearse-real-controls",
+      "claim": "Let reviewers use the real buttons, but keep every action inside a resettable demo.",
+      "quote": "Render the real production component rather than a visual copy. Keep submissions and other side effects local to the story so it is safe to explore repeatedly.",
+      "topic": "design",
+      "whenThen": "When a button would send something, keep the real button, catch the submission inside the demo and give reviewers a way to start over.",
+      "sources": [
+        { "url": "https://raw.githubusercontent.com/anomalyco/opencode/9b31adad77abef9b98e00ac0453dd05cc91c4e41/AGENTS.md", "title": "OpenCode · TUI Stories", "date": null, "kind": "github" }
+      ]
+    },
+    {
+      "id": "use-the-summary",
+      "claim": "Use a short explanation in the author’s own words to judge whether a change is too big.",
+      "quote": "Write a short explanation in your own words. If the change cannot be explained briefly, the PR may be too large.",
+      "topic": "quality",
+      "whenThen": "When explaining a change takes a long AI summary, try splitting the work into pieces you can each explain in a few lines.",
+      "sources": [
+        { "url": "https://raw.githubusercontent.com/anomalyco/opencode/9b31adad77abef9b98e00ac0453dd05cc91c4e41/CONTRIBUTING.md", "title": "OpenCode · Keep It Brief", "date": null, "kind": "github" }
+      ]
+    },
+    {
+      "id": "ship-on-consecutive-days",
+      "claim": "Ship on consecutive days: OpenCode published six releases in four days, 17–20 Dec 2026.",
+      "quote": null,
+      "topic": "shipping",
+      "whenThen": "When another change is ready the day after a release, consider sending it straight out rather than saving it for a weekly bundle.",
+      "sources": [
+        { "url": "https://api.github.com/repos/anomalyco/opencode/releases?per_page=100", "title": "OpenCode releases · published 17–20 Dec UTC, stable v tags: 2.6.0, .1, .3, .4, .5, .6", "date": "2026-12-20", "kind": "github" },
+        { "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.0", "title": "OpenCode v2.6.0", "date": "2026-12-17", "kind": "github" },
+        { "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.6", "title": "OpenCode v2.6.6", "date": "2026-12-20", "kind": "github" }
+      ]
+    }
+  ],
+  "antiPatterns": [
+    "Handing the builder a digest instead of the original replies.",
+    "Showing a lookalike button that reviewers can’t actually use."
+  ],
+  "tryThis": "This week, have one builder show a working control with harmless sample data. Ask users what they tried next. Have the builder read the replies and pick one change.",
+  "updatedAt": "2026-12-20"
+}

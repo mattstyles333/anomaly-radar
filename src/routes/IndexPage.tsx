@@ -27,7 +27,7 @@ import {
   matchesLanguageFacet,
   matchesStatusFacet,
 } from "../lib/searchFacets";
-import { catalogParsers } from "../lib/urlState";
+import { catalogParsers, type SortOption } from "../lib/urlState";
 
 const ProductTable = lazy(() =>
   import("../components/ProductTable").then((m) => ({
@@ -204,7 +204,12 @@ export function IndexPage({
     });
 
     const sorted = [...list];
-    if (filters.sort === "stars") {
+    if (filters.sort === "rank") {
+      sorted.sort((a, b) =>
+        (a.academyRank ?? Number.MAX_SAFE_INTEGER) -
+        (b.academyRank ?? Number.MAX_SAFE_INTEGER)
+      );
+    } else if (filters.sort === "stars") {
       sorted.sort((a, b) => b.stars - a.stars);
     } else if (filters.sort === "recent") {
       sorted.sort((a, b) => b.pushedAt.localeCompare(a.pushedAt));
@@ -556,12 +561,13 @@ export function IndexPage({
               value={filters.sort}
               onChange={(val) =>
                 setFilters({
-                  sort: val as "featured" | "stars" | "recent" | "name",
+                  sort: val as SortOption,
                 })
               }
               menuWidthClass="w-44"
               options={[
                 { value: "featured", label: "Curated" },
+                { value: "rank", label: "Rank" },
                 { value: "stars", label: "Most starred" },
                 { value: "recent", label: "Recently shipped" },
                 { value: "name", label: "A – Z" },
@@ -656,6 +662,14 @@ export function IndexPage({
       </section>
 
       {/* MAIN INDEX */}
+      {filters.sort === "rank" && filteredProducts.length > 0 && (
+        <p className="pt-4 text-sm leading-relaxed text-[var(--ink-secondary)]">
+          Score = log₁₀(1 + stars) + strategic weight + 0.2 for December activity.{" "}
+          <a className="underline underline-offset-4" href="https://github.com/mattstyles333/anomaly-radar/blob/academy/research/academy/products.sources.md">
+            Weights and sources (20 Dec 2026)
+          </a>
+        </p>
+      )}
       {filteredProducts.length === 0 ? (
         <div className="py-24 text-center">
           <p className="text-base text-white/75">
@@ -676,6 +690,7 @@ export function IndexPage({
         <div className="py-6">
           <Suspense fallback={<TableLoadingSkeleton />}>
             <ProductTable
+              ranked={filters.sort === "rank"}
               products={filteredProducts}
               builderMap={builderMap}
               onSelect={(slug) => openProduct(slug)}
@@ -720,6 +735,11 @@ export function IndexPage({
                       >
                         <div className="min-w-0 flex-1">
                           <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                            {filters.sort === "rank" && product.academyRank != null && (
+                              <span className="font-mono-tech text-xs text-[var(--ink-secondary)]">
+                                #{product.academyRank}
+                              </span>
+                            )}
                             <ProductBrandTitle
                               product={product}
                               size="md"
