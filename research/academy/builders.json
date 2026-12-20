@@ -1,0 +1,47 @@
+[
+  {
+    "handle": "usrnk1", "name": "usrnk1", "githubLogin": "usrnk1",
+    "role": "OpenCode team", "bio": null, "website": null, "location": null,
+    "sources": ["https://opencode.ai/humans.txt", "https://github.com/usrnk1"]
+  },
+  {
+    "handle": "vimtor", "name": "Victor", "githubLogin": "vimtor",
+    "role": "OpenCode team", "bio": null, "website": null, "location": null,
+    "sources": ["https://opencode.ai/humans.txt", "https://github.com/vimtor"]
+  },
+  {
+    "handle": "savram8", "name": "Stefan Avram", "githubLogin": "Slickstef11",
+    "role": "OpenCode team", "bio": null, "website": null, "location": null,
+    "sources": ["https://opencode.ai/humans.txt", "https://x.com/savram8", "https://github.com/Slickstef11", "https://github.com/anomalyco/opencode/blob/dev/.github/TEAM_MEMBERS"]
+  },
+  {
+    "handle": "ludvigrask_", "name": "Ludvig Rask", "githubLogin": "ludvigrask",
+    "role": "OpenCode team", "bio": null, "website": null, "location": null,
+    "sources": ["https://opencode.ai/humans.txt", "https://github.com/ludvigrask"]
+  },
+  {
+    "handle": "juliana_ardila3", "name": "Juliana", "githubLogin": null,
+    "role": "OpenCode team", "bio": null, "website": null, "location": null,
+    "sources": ["https://opencode.ai/humans.txt"]
+  },
+  {
+    "handle": "MichelleBakels", "name": "Michelle Bakels", "githubLogin": "michellebakels",
+    "role": "OpenCode team", "bio": null, "website": null, "location": null,
+    "sources": ["https://opencode.ai/humans.txt", "https://github.com/michellebakels"]
+  },
+  {
+    "handle": "JackJ2481", "name": "Jack", "githubLogin": null,
+    "role": "OpenCode team", "bio": null, "website": null, "location": null,
+    "sources": ["https://opencode.ai/humans.txt"]
+  },
+  {
+    "handle": "d3sdc", "name": "Daniel", "githubLogin": null,
+    "role": "OpenCode team", "bio": null, "website": null, "location": null,
+    "sources": ["https://opencode.ai/humans.txt"]
+  },
+  {
+    "handle": "beezyc89", "name": "Bailey", "githubLogin": null,
+    "role": "OpenCode team", "bio": null, "website": null, "location": null,
+    "sources": ["https://opencode.ai/humans.txt"]
+  }
+]
