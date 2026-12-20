@@ -6,7 +6,7 @@
       "tier": 0,
       "kind": "era",
       "status": "shipped",
-      "title": "Work begins on SST",
+      "title": "The team creates the SST repository",
       "productSlug": "sst",
       "people": [],
       "url": "https://api.github.com/repos/anomalyco/sst",
@@ -54,7 +54,7 @@
       "tier": 0,
       "kind": "era",
       "status": "shipped",
-      "title": "Work begins on OpenCode",
+      "title": "The team creates the OpenCode repository",
       "productSlug": "opencode",
       "people": [],
       "url": "https://api.github.com/repos/anomalyco/opencode",
@@ -102,7 +102,7 @@
       "tier": 0,
       "kind": "era",
       "status": "shipped",
-      "title": "Work begins on Rune",
+      "title": "Rune gets a repository for native UI work",
       "productSlug": "rune",
       "people": [],
       "url": "https://api.github.com/repos/anomalyco/rune",
@@ -147,7 +147,7 @@
   ],
   "overrides": {
     "era:sst": {
-      "why": "The first project gives developers a way to deploy full-stack apps on infrastructure they control."
+      "why": "SST gives developers a way to deploy full-stack apps on infrastructure they control."
     },
     "era:sst-v2": {
       "why": "Teams moving to v2 have to switch npm packages, changing how they install and update SST."
@@ -168,7 +168,7 @@
       "hide": true
     },
     "era:opencode": {
-      "why": "The team moves upstream from deploying apps to helping developers write them with an open-source coding agent."
+      "why": "The team expands from deploying apps to helping developers write them with an open-source coding agent."
     },
     "repo:anomalyco/opentui": {
       "hide": true
@@ -177,13 +177,13 @@
       "why": "Developers can build terminal interfaces with a dedicated library rather than starting with a whole app."
     },
     "release:anomalyco/opencode@v1.0.0": {
-      "hide": true
+      "tier": 2
     },
     "era:opencode-v1": {
       "why": "The team replaces its Go terminal interface with its own framework while keeping the same server."
     },
     "oc:v1.19.0#h": {
-      "hide": true
+      "tier": 2
     },
     "era:opencode-v2": {
       "why": "Existing users can move to the new major version from the command line with opencode upgrade --major."
@@ -195,7 +195,7 @@
       "why": "The team now has a framework for native interfaces alongside OpenTUI for terminals."
     },
     "release:anomalyco/psychoscript@v0.1.0": {
-      "hide": true
+      "tier": 2
     },
     "era:psychoscript": {
       "why": "Other programs can use the language behind Code Mode without taking the whole coding agent with it."
@@ -207,7 +207,7 @@
       "why": "The team is building a systems language around typed effects and value semantics, with no unsafe escape hatch."
     },
     "oc:v2.6.0#h": {
-      "hide": true
+      "tier": 2
     },
     "era:native": {
       "why": "The desktop app starts without Chromium, and users can run the same interface in a browser."
@@ -260,7 +260,7 @@
       "why": "A routine update can no longer move a project across a major version boundary."
     },
     "release:anomalyco/knobs@v0.3.0": {
-      "why": "The release gives teams adopting the tuning panels a fixed version to compare against 0.2."
+      "why": "Developers can hide every tuning panel with one keystroke to see the page as visitors do."
     },
     "oc:v1.19.4#h": {
       "why": "OpenCode users get fixes for network requests and updated root certificates with the app.",
@@ -385,7 +385,7 @@
       "why": "JavaScript and Rust terminal apps now use the same native Markdown engine."
     },
     "release:anomalyco/opencode-console-cli@v0.1.11": {
-      "why": "Teams can pin the Console connector when setting up external agents across machines."
+      "tier": 2
     },
     "oc:v1.19.6#h": {
       "why": "Users choose when to switch and keep their sessions, but plugins built for version 1 need updates.",
@@ -452,8 +452,8 @@
       "why": "Plugin authors can test a model integration without sending a real request to a provider."
     },
     "release:anomalyco/darkline@ios-beta-9a7cb7f80181": {
-      "why": "An iOS beta gives testers a native mobile build before the wider release.",
-      "title": "Darkline publishes an iOS beta"
+      "why": "Xcode Cloud sends builds straight to TestFlight so the team can try the PDF editor on iPhones.",
+      "title": "Darkline starts internal iOS testing"
     },
     "repo:anomalyco/opencode-mobile": {
       "why": "The phone apps share packages and a notification relay rather than maintaining two separate stacks.",
@@ -503,7 +503,7 @@
       "hide": true
     },
     "release:anomalyco/tear@v0.3.1": {
-      "hide": true
+      "tier": 2
     },
     "x:2131207329462759518": {
       "why": "The team is testing whether agents can use fewer tokens by running code in a persistent environment.",
@@ -514,7 +514,7 @@
       "title": "Baku lets agents edit Blender scenes with Psychoscript"
     },
     "release:anomalyco/baku@v0.5.0": {
-      "hide": true
+      "tier": 2
     },
     "repo:anomalyco/thermite": {
       "why": "The project puts infrastructure definitions in a form intended for agents to work with.",
@@ -531,7 +531,7 @@
       "why": "Developers can try offline builds with explicit inputs on Linux x86-64 and Apple Silicon."
     },
     "repo:anomalyco/thorn": {
-      "why": "A package manager written in Blood lets authors describe builds in JavaScript.",
+      "why": "Developers can try a tool without adding it to PATH, and each version lives in its own directory.",
       "title": "Thorn pairs Blood with JavaScript build recipes"
     },
     "release:anomalyco/thorn@v0.1.0": {
