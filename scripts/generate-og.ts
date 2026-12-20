@@ -102,6 +102,8 @@ function main() {
   const pages: Array<PageCardInput["page"]> = [
     "index",
     "graph",
+    "signal",
+    "playbook",
     "feed",
     "team",
     "media",

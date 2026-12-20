@@ -169,6 +169,16 @@ export function resolveOgMeta(
       title: "Constellation Graph — ANOMALY INDEX",
       description: `Interactive builder × project constellation exploring ${workerCatalog.stats.buildersCount} builders across ${workerCatalog.stats.indexedProducts} Anomaly releases.`,
     },
+    "/signal": {
+      page: "signal",
+      title: "Signal — ANOMALY INDEX",
+      description: "What changed that matters, across every Anomaly product",
+    },
+    "/playbook": {
+      page: "playbook",
+      title: "Playbook — ANOMALY INDEX",
+      description: "How Anomaly's builders think, in their own words",
+    },
     "/feed": {
       page: "feed",
       title: "Field Log — ANOMALY INDEX",
@@ -192,7 +202,7 @@ export function resolveOgMeta(
     },
   };
 
-  const matchedPage = pageMap[path];
+  const matchedPage = pageMap[path.startsWith("/playbook/") ? "/playbook" : path];
   if (matchedPage) {
     return {
       title: matchedPage.title,
@@ -322,7 +332,7 @@ export function renderDynamicOgSvgForPath(
   }
 
   const pageMatch = pathname.match(
-    /^\/og\/page\/(index|graph|feed|team|media|stack)\.svg$/i,
+    /^\/og\/page\/(index|graph|signal|playbook|feed|team|media|stack)\.svg$/i,
   );
   if (pageMatch?.[1]) {
     return renderPageOgSvg({
