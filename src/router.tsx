@@ -28,6 +28,8 @@ import {
   safeDecodeURIComponent,
 } from "./lib/productNavContext";
 import { itemParser } from "./lib/urlState";
+import { SignalPage } from "./routes/SignalPage";
+import { PlaybookPage } from "./routes/PlaybookPage";
 import { FeedPage } from "./routes/FeedPage";
 import { GraphPage } from "./routes/GraphPage";
 import { IndexPage } from "./routes/IndexPage";
@@ -219,8 +221,10 @@ function RootShell() {
       // Handle second key of `g <x>` chord
       if (gChordTimerRef.current !== null) {
         const k = e.key.toLowerCase();
-        const map: Record<string, "/" | "/feed" | "/team" | "/media" | "/stack" | "/graph"> = {
+        const map: Record<string, "/" | "/signal" | "/playbook" | "/feed" | "/team" | "/media" | "/stack" | "/graph"> = {
           i: "/",
+          n: "/signal",
+          p: "/playbook",
           f: "/feed",
           t: "/team",
           m: "/media",
@@ -298,7 +302,7 @@ function RootShell() {
               g
             </span>
             <span className="text-white/50">
-              i Index · f Feed · t Team · m Films · s Stack · g Graph
+              i Index · n Signal · p Playbook · f Feed · t Team · m Films · s Stack · g Graph
             </span>
           </div>
         )}
@@ -409,6 +413,24 @@ const productDeepLinkRoute = createRoute({
   component: IndexRouteComponent,
 });
 
+const signalRoute = createRoute({
+  getParentRoute: () => rootRoute,
+  path: "/signal",
+  component: SignalPage,
+});
+
+const playbookRoute = createRoute({
+  getParentRoute: () => rootRoute,
+  path: "/playbook",
+  component: PlaybookPage,
+});
+
+const builderPlaybookRoute = createRoute({
+  getParentRoute: () => rootRoute,
+  path: "/playbook/$handle",
+  component: () => <PlaybookPage handle={builderPlaybookRoute.useParams().handle} />,
+});
+
 const feedRoute = createRoute({
   getParentRoute: () => rootRoute,
   path: "/feed",
@@ -442,6 +464,9 @@ const graphRoute = createRoute({
 const routeTree = rootRoute.addChildren([
   indexRoute,
   productDeepLinkRoute,
+  signalRoute,
+  playbookRoute,
+  builderPlaybookRoute,
   feedRoute,
   teamRoute,
   mediaRoute,
