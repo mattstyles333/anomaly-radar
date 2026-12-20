@@ -1,0 +1,39 @@
+{
+  "handle": "rekram11",
+  "name": "Aiden Cline",
+  "oneLine": "In Cline’s image, wait and cancel changes, agents get direct control over work that outlasts the original request.",
+  "principles": [
+    {
+      "id": "job-controls",
+      "claim": "Give agents a way to wait for slow work and stop it, so they don’t invent their own workarounds.",
+      "quote": "an agent that needed the result had two bad choices: end its turn and hope to be resumed, or sleep and poll.",
+      "topic": "agents",
+      "whenThen": "When a tool starts a long job, return a reference, let the agent do other work and offer explicit wait and cancel actions.",
+      "sources": [
+        {
+          "url": "https://github.com/anomalyco/opencode/pull/69949",
+          "title": "feat(core): add a wait tool for background work in Code Mode",
+          "date": "2026-12-11",
+          "kind": "github"
+        },
+        {
+          "url": "https://github.com/anomalyco/opencode/pull/68207",
+          "title": "feat(core): add a cancel tool for background work",
+          "date": "2026-12-04",
+          "kind": "github"
+        },
+        {
+          "url": "https://github.com/anomalyco/opencode/pull/59939",
+          "title": "feat(core): add image_generate tool",
+          "date": "2026-10-28",
+          "kind": "github"
+        }
+      ]
+    }
+  ],
+  "antiPatterns": [
+    "Making an agent check repeatedly or sabotage a running job just to stop it."
+  ],
+  "tryThis": "Start a slow export from an agent. Try doing another task, waiting for the export and cancelling a second run using only the controls the agent sees.",
+  "updatedAt": "2026-12-20"
+}

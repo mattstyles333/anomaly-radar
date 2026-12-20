@@ -1,0 +1,33 @@
+{
+  "handle": "kmdrfx",
+  "name": "Sebastian Herrlinger",
+  "oneLine": "Herrlinger draws a firm line around what belongs to the interface, from its settings to the way it loads extensions.",
+  "principles": [
+    {
+      "id": "local-settings",
+      "claim": "Keep interface preferences with the app that displays them, out of the shared server.",
+      "quote": "The server shouldn't be bothered with client configuration.",
+      "topic": "design",
+      "whenThen": "When two apps share a server, let each read its own themes, shortcuts and extensions without changing the server setup.",
+      "sources": [
+        {
+          "url": "https://github.com/anomalyco/opencode/pull/13968",
+          "title": "split tui/server config",
+          "date": "2026-02-17",
+          "kind": "github"
+        },
+        {
+          "url": "https://github.com/anomalyco/opencode/pull/19347",
+          "title": "tui plugins",
+          "date": "2026-03-26",
+          "kind": "github"
+        }
+      ]
+    }
+  ],
+  "antiPatterns": [
+    "Making the server understand settings that only affect one screen."
+  ],
+  "tryThis": "Pick one display preference in a shared settings file. Trace who reads it and sketch how the interface could load it on its own.",
+  "updatedAt": "2026-12-20"
+}

@@ -1,0 +1,33 @@
+{
+  "handle": "brendonovich",
+  "name": "Brendan Allan",
+  "oneLine": "Allan’s desktop work separates two decisions: what survives a crash and what shuts down when the user quits.",
+  "principles": [
+    {
+      "id": "crash-and-quit",
+      "claim": "Let a helper crash without taking down the app, but make it quit when the app closes.",
+      "quote": "Server crashes won't bring down the entire app",
+      "topic": "quality",
+      "whenThen": "When a desktop app starts a private helper, run it separately but give the app responsibility for stopping it.",
+      "sources": [
+        {
+          "url": "https://github.com/anomalyco/opencode/pull/25962",
+          "title": "feat(desktop): move server to utilityProcess",
+          "date": "2026-05-06",
+          "kind": "github"
+        },
+        {
+          "url": "https://github.com/anomalyco/opencode/pull/8153",
+          "title": "feat(desktop): Tie desktop & CLI to the same Windows JobObject",
+          "date": "2026-01-13",
+          "kind": "github"
+        }
+      ]
+    }
+  ],
+  "antiPatterns": [
+    "Treating a helper that can run separately as one that should outlive the app."
+  ],
+  "tryThis": "In a development build, stop the helper and check the window stays open. Relaunch, quit normally and check the helper is gone.",
+  "updatedAt": "2026-12-20"
+}
