@@ -6,7 +6,7 @@ import { group, labels, monthName, number, type Catalog, type Month } from "./mo
 
 export function MonthList({ months, visible, depth }: { months: Month[]; visible: Month[]; depth: number }) {
   const rail = useRef<HTMLElement>(null);
-  const drag = useRef("");
+  const drag = useRef<{ start: number; y: number; height: number; current: number } | null>(null);
   const totals = months.map(m => m.counts.slice(0, depth + 1).reduce((a,b) => a + b, 0));
   const max = Math.max(1, ...totals);
   useEffect(() => {
@@ -22,21 +22,25 @@ export function MonthList({ months, visible, depth }: { months: Month[]; visible
   }
   return <nav ref={rail} aria-label="Months"
     onPointerMove={e => {
-      if (!drag.current) return;
-      const month = document.elementFromPoint(e.clientX, e.clientY)?.closest("button")?.dataset.jump;
-      if (month && month !== drag.current) jump(drag.current = month);
+      const state = drag.current;
+      if (!state) return;
+      const i = state.start + Math.round((e.clientY - state.y) / state.height);
+      if (months[i] && i !== state.current) {
+        state.current = i;
+        jump(months[i].month);
+      }
     }}
-    onLostPointerCapture={() => drag.current = ""}
+    onLostPointerCapture={() => drag.current = null}
     className="font-mono-tech sticky top-56 hidden max-h-[calc(100vh-15rem)] self-start overflow-y-auto text-xs lg:row-span-2 lg:block">
     {months.map(({ month }, i) => <button key={month} data-jump={month} aria-current={visible.includes(months[i]) ? "date" : undefined}
       title={`${number(totals[i])} changes`}
       onPointerDown={e => {
-        if (e.button !== 0 || e.pointerType === "touch") return;
+        if (e.button !== 0) return;
         e.currentTarget.setPointerCapture(e.pointerId);
-        drag.current = month;
+        drag.current = { start: i, current: i, y: e.clientY, height: e.currentTarget.offsetHeight };
       }}
       onClick={e => { if (!e.detail || e.currentTarget.contains(document.elementFromPoint(e.clientX, e.clientY))) jump(month); }}
-      className="flex min-h-8 w-full select-none items-center gap-3 border-l-2 border-transparent pl-2 text-(--ink-secondary) hover:text-white aria-current:border-white aria-current:bg-(--surface-plate) aria-current:font-bold aria-current:text-white">
+      className="flex min-h-8 w-full touch-none select-none items-center gap-3 border-l-2 border-transparent pl-2 text-(--ink-secondary) hover:text-white aria-[current=date]:border-white aria-[current=date]:bg-(--surface-plate) aria-[current=date]:font-bold aria-[current=date]:text-white">
       {month}
       <span className="w-16 bg-(--rule)" aria-hidden>
         <span className="block h-1 min-w-px bg-current" style={{ width: `${100 * totals[i] / max}%` }} />

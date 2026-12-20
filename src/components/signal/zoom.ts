@@ -5,7 +5,9 @@ import { fetchAcademyJson } from "../../data/academyQuery";
 import { useProductNav } from "../../lib/productNavContext";
 
 function capture() {
-  const focused = document.activeElement?.closest<HTMLElement>("[data-signal]");
+  const active = document.activeElement?.closest<HTMLElement>("[data-signal]");
+  const rect = active?.getBoundingClientRect();
+  const focused = rect && rect.bottom > 200 && rect.top < innerHeight ? active : undefined;
   let row = focused;
   if (!row) {
     let best = Infinity;
@@ -105,7 +107,7 @@ export function useAnchorScroll(depth: number, update: (value: { depth: number }
     }
   }, [client, depth, update]);
 
-  const gesture = useRef({ last: -Infinity, delta: 0, stepped: false });
+  const gesture = useRef({ last: -Infinity, delta: 0, stepped: false, changing: false });
   useEffect(() => {
     if (isOverlayOpen) return;
     const root = document.querySelector<HTMLElement>("[data-zoom]")!;
@@ -113,7 +115,7 @@ export function useAnchorScroll(depth: number, update: (value: { depth: number }
       if (!(e.metaKey || e.ctrlKey) || document.querySelector("dialog[open]")) return;
       e.preventDefault();
       const g = gesture.current;
-      if (e.timeStamp - g.last > 220) {
+      if (!g.changing && e.timeStamp - g.last > 320) {
         g.delta = 0;
         g.stepped = false;
       }
@@ -121,7 +123,11 @@ export function useAnchorScroll(depth: number, update: (value: { depth: number }
       g.delta += e.deltaY * (e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? innerHeight : 1);
       if (!g.stepped && Math.abs(g.delta) >= 32) {
         g.stepped = true;
-        void change(depth - Math.sign(g.delta));
+        g.changing = true;
+        void change(depth - Math.sign(g.delta)).finally(() => {
+          g.changing = false;
+          g.last = performance.now();
+        });
       }
     }
     const points = new Map<number, PointerEvent>();

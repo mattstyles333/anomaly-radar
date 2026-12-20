@@ -28,7 +28,7 @@ export function Coming({ events, matches, data }: {
             {mark ? <img width="80" height="16" className="h-4 w-20 object-contain object-left grayscale" src={mark} alt={product.name} />
               : product?.name ?? e.productSlug}
             <time className="ml-auto">{e.date}</time>
-            {avatar ? <img className="portrait-mono size-5 rounded-full" src={avatar} alt={handle} title={handle} /> : handle}
+            {avatar ? <img width="20" height="20" className="portrait-mono size-5 rounded-full" src={avatar} alt={handle} title={handle} /> : handle}
           </span>
           <span>{e.title} ↗</span>
         </a>;
