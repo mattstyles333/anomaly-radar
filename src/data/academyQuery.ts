@@ -29,6 +29,6 @@ export function useTeamStats() {
   return useAcademy<TeamStats>("/academy/team.json");
 }
 
-export function usePlaybooks() {
-  return useAcademy<PlaybookSet>("/academy/playbooks.json");
+export function usePlaybooks(enabled = true) {
+  return useAcademy<PlaybookSet>(enabled ? "/academy/playbooks.json" : null);
 }
