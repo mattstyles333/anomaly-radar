@@ -20,6 +20,7 @@ interface ProductTableProps {
 }
 
 const columnHelper = createColumnHelper<ProductItem>();
+const indexOrder: SortingState = [];
 
 export function ProductTable({
   ranked,
@@ -137,7 +138,7 @@ export function ProductTable({
     data: products,
     columns,
     enableSorting: !ranked,
-    state: { sorting: ranked ? [] : sorting },
+    state: { sorting: ranked ? indexOrder : sorting },
     onSortingChange: setSorting,
     getCoreRowModel: getCoreRowModel(),
     getSortedRowModel: getSortedRowModel(),
