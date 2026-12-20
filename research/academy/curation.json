@@ -1,1 +1,615 @@
-{ "eras": [], "overrides": {} }
+{
+  "eras": [
+    {
+      "id": "era:sst",
+      "date": "2020-08-04",
+      "tier": 0,
+      "kind": "era",
+      "status": "shipped",
+      "title": "Work begins on SST",
+      "productSlug": "sst",
+      "people": [],
+      "url": "https://api.github.com/repos/anomalyco/sst",
+      "source": "curated"
+    },
+    {
+      "id": "era:sst-v2",
+      "date": "2023-02-27",
+      "tier": 0,
+      "kind": "era",
+      "status": "shipped",
+      "title": "SST introduces its v2 rewrite",
+      "productSlug": "sst",
+      "people": [],
+      "url": "https://sst.dev/blog/sst-v2",
+      "source": "curated"
+    },
+    {
+      "id": "era:sst-v3",
+      "date": "2024-08-20",
+      "tier": 0,
+      "kind": "era",
+      "status": "shipped",
+      "title": "Ion becomes SST v3",
+      "productSlug": "sst",
+      "people": [],
+      "url": "https://sst.dev/blog/sst-v3",
+      "source": "curated"
+    },
+    {
+      "id": "era:openauth",
+      "date": "2024-11-12",
+      "tier": 0,
+      "kind": "era",
+      "status": "shipped",
+      "title": "OpenAuth gets its own repository",
+      "productSlug": "openauth",
+      "people": [],
+      "url": "https://api.github.com/repos/anomalyco/openauth",
+      "source": "curated"
+    },
+    {
+      "id": "era:opencode",
+      "date": "2025-04-30",
+      "tier": 0,
+      "kind": "era",
+      "status": "shipped",
+      "title": "Work begins on OpenCode",
+      "productSlug": "opencode",
+      "people": [],
+      "url": "https://api.github.com/repos/anomalyco/opencode",
+      "source": "curated"
+    },
+    {
+      "id": "era:opentui",
+      "date": "2025-07-21",
+      "tier": 0,
+      "kind": "era",
+      "status": "shipped",
+      "title": "OpenTUI gets its own repository",
+      "productSlug": "opentui",
+      "people": [],
+      "url": "https://api.github.com/repos/anomalyco/opentui",
+      "source": "curated"
+    },
+    {
+      "id": "era:opencode-v1",
+      "date": "2025-10-31",
+      "tier": 0,
+      "kind": "era",
+      "status": "shipped",
+      "title": "OpenCode 1.0 switches to OpenTUI",
+      "productSlug": "opencode",
+      "people": [],
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v1.0.0",
+      "source": "curated"
+    },
+    {
+      "id": "era:opencode-v2",
+      "date": "2026-10-11",
+      "tier": 0,
+      "kind": "era",
+      "status": "shipped",
+      "title": "OpenCode 1.19 opens the upgrade path to OpenCode 2",
+      "productSlug": "opencode",
+      "people": [],
+      "url": "https://opencode.ai/changelog/v1.19.0",
+      "source": "curated"
+    },
+    {
+      "id": "era:rune",
+      "date": "2026-10-22",
+      "tier": 0,
+      "kind": "era",
+      "status": "shipped",
+      "title": "Work begins on Rune",
+      "productSlug": "rune",
+      "people": [],
+      "url": "https://api.github.com/repos/anomalyco/rune",
+      "source": "curated"
+    },
+    {
+      "id": "era:psychoscript",
+      "date": "2026-11-19",
+      "tier": 0,
+      "kind": "era",
+      "status": "shipped",
+      "title": "OpenCode’s Code Mode becomes a separate runtime",
+      "productSlug": "psychoscript",
+      "people": [],
+      "url": "https://github.com/anomalyco/psychoscript/releases/tag/v0.1.0",
+      "source": "curated"
+    },
+    {
+      "id": "era:blood",
+      "date": "2026-12-12",
+      "tier": 0,
+      "kind": "era",
+      "status": "teased",
+      "title": "Blood gets its own repository",
+      "productSlug": "blood",
+      "people": [],
+      "url": "https://api.github.com/repos/anomalyco/blood",
+      "source": "curated"
+    },
+    {
+      "id": "era:native",
+      "date": "2026-12-17",
+      "tier": 0,
+      "kind": "era",
+      "status": "shipped",
+      "title": "OpenCode replaces Electron with Rune",
+      "productSlug": "opencode",
+      "people": [],
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "source": "curated"
+    }
+  ],
+  "overrides": {
+    "era:sst": {
+      "why": "The first project gives developers a way to deploy full-stack apps on infrastructure they control."
+    },
+    "era:sst-v2": {
+      "why": "Teams moving to v2 have to switch npm packages, changing how they install and update SST."
+    },
+    "era:sst-v3": {
+      "why": "The deployment engine moves from CDK and CloudFormation to Pulumi and Terraform."
+    },
+    "era:openauth": {
+      "why": "The team takes on another part of building an app: a standards-based sign-in service."
+    },
+    "repo:anomalyco/sst": {
+      "hide": true
+    },
+    "repo:anomalyco/openauth": {
+      "hide": true
+    },
+    "repo:anomalyco/opencode": {
+      "hide": true
+    },
+    "era:opencode": {
+      "why": "The team moves upstream from deploying apps to helping developers write them with an open-source coding agent."
+    },
+    "repo:anomalyco/opentui": {
+      "hide": true
+    },
+    "era:opentui": {
+      "why": "Developers can build terminal interfaces with a dedicated library rather than starting with a whole app."
+    },
+    "release:anomalyco/opencode@v1.0.0": {
+      "hide": true
+    },
+    "era:opencode-v1": {
+      "why": "The team replaces its Go terminal interface with its own framework while keeping the same server."
+    },
+    "oc:v1.19.0#h": {
+      "hide": true
+    },
+    "era:opencode-v2": {
+      "why": "Existing users can move to the new major version from the command line with opencode upgrade --major."
+    },
+    "repo:anomalyco/rune": {
+      "hide": true
+    },
+    "era:rune": {
+      "why": "The team now has a framework for native interfaces alongside OpenTUI for terminals."
+    },
+    "release:anomalyco/psychoscript@v0.1.0": {
+      "hide": true
+    },
+    "era:psychoscript": {
+      "why": "Other programs can use the language behind Code Mode without taking the whole coding agent with it."
+    },
+    "repo:anomalyco/blood": {
+      "hide": true
+    },
+    "era:blood": {
+      "why": "The team is building a systems language around typed effects and value semantics, with no unsafe escape hatch."
+    },
+    "oc:v2.6.0#h": {
+      "hide": true
+    },
+    "era:native": {
+      "why": "The desktop app starts without Chromium, and users can run the same interface in a browser."
+    },
+    "repo:anomalyco/models.dev": {
+      "why": "Model pickers can draw from a shared public catalogue instead of maintaining separate lists.",
+      "title": "Models.dev starts an open database of AI models",
+      "tier": 1
+    },
+    "repo:anomalyco/ghostty-web": {
+      "why": "Browser apps can use Ghostty while keeping the terminal API they already use with xterm.js.",
+      "title": "Ghostty comes to the web",
+      "tier": 1
+    },
+    "repo:anomalyco/opentui-index": {
+      "why": "Terminal developers get one place to look for components built for OpenTUI.",
+      "title": "OpenTUI gets a package index",
+      "tier": 1
+    },
+    "oc:v1.18.35#h": {
+      "why": "Agents can read usage figures directly instead of parsing a page meant for people.",
+      "title": "OpenCode stats add JSON and Markdown"
+    },
+    "release:anomalyco/opentui@v0.6.0": {
+      "why": "Moving drawing out of JavaScript cuts the number of calls across the native boundary per frame."
+    },
+    "repo:anomalyco/blackout": {
+      "why": "The team is trying WebGPU for a multiplayer game that runs in a browser.",
+      "title": "Blackout brings multiplayer stealth to the browser"
+    },
+    "repo:anomalyco/isocast": {
+      "why": "Editors can adjust individual sources after recording instead of working from a single flattened video.",
+      "title": "IsoCast records each source separately"
+    },
+    "release:anomalyco/isocast@v0.0.1": {
+      "why": "Mac users can try the recorder on Apple Silicon without building it themselves."
+    },
+    "repo:anomalyco/knobs": {
+      "why": "Developers can tune values from the keyboard across React, Solid and plain DOM apps.",
+      "title": "Knobs adds keyboard controls for live tuning"
+    },
+    "oc:v1.19.1#h": {
+      "why": "Old share links stop working, so teams can no longer use them to import past sessions."
+    },
+    "repo:anomalyco/deadbolt": {
+      "why": "Local-first apps get a Rust project focused on encrypting data as it moves between devices.",
+      "title": "Deadbolt explores encrypted local sync"
+    },
+    "oc:v1.19.3#h": {
+      "why": "A routine update can no longer move a project across a major version boundary."
+    },
+    "release:anomalyco/knobs@v0.3.0": {
+      "why": "The release gives teams adopting the tuning panels a fixed version to compare against 0.2."
+    },
+    "oc:v1.19.4#h": {
+      "why": "OpenCode users get fixes for network requests and updated root certificates with the app.",
+      "title": "OpenCode updates its bundled Bun runtime to 1.4.4"
+    },
+    "release:anomalyco/opentui@v0.7.0": {
+      "why": "Editing a long text field no longer means laying out every line on each keystroke."
+    },
+    "oc:v2.2.0#h": {
+      "why": "Desktop users can try extensions built by other people and distribute their own.",
+      "title": "OpenCode Desktop opens experimental plugin support"
+    },
+    "repo:anomalyco/browse": {
+      "why": "Agents can work in a browser where the user is already signed in.",
+      "title": "Browse connects agents to a real browser"
+    },
+    "oc:v1.19.5#h": {
+      "why": "Callers can handle a failed request instead of waiting indefinitely for the terminal worker.",
+      "title": "OpenCode reports terminal worker failures"
+    },
+    "repo:anomalyco/hokum": {
+      "hide": true
+    },
+    "release:anomalyco/hokum@v0.0.1": {
+      "why": "Users of compatible Wayland desktops can replace their notification daemon.",
+      "title": "Hokum releases its first Wayland notification daemon"
+    },
+    "repo:anomalyco/grim": {
+      "why": "People and agents can edit the same notes live while Git keeps the Markdown history.",
+      "title": "Grim starts a shared Markdown notebook"
+    },
+    "oc:v2.2.2#h": {
+      "why": "Agents can make images without extra setup when the connected provider supports them."
+    },
+    "oc:v2.2.1#h": {
+      "why": "A reviewer checks the result before the session stops, and the user can pause or resume the work.",
+      "title": "OpenCode adds persistent goals"
+    },
+    "release:anomalyco/opentui@v0.8.0": {
+      "why": "A moving spinner no longer forces the terminal to repaint the whole screen."
+    },
+    "oc:v2.2.5#h": {
+      "why": "Keyboard users can choose a worktree and base branch without leaving the composer."
+    },
+    "oc:v2.2.4#h": {
+      "why": "A server restart no longer wipes the session’s terminal names or scrollback."
+    },
+    "oc:v2.2.3#h": {
+      "why": "People with a Claude Code login can use its models from inside OpenCode."
+    },
+    "repo:anomalyco/flicks": {
+      "why": "One app can bring together libraries from several servers while each server keeps control of its folders.",
+      "title": "Flicks starts a self-hosted media library"
+    },
+    "release:anomalyco/grim@mac": {
+      "why": "Apple Silicon users can try the notebook on macOS 13 or later.",
+      "title": "Grim releases an experimental Mac build"
+    },
+    "repo:anomalyco/strobe": {
+      "why": "Agents can investigate slowdowns in web pages, Electron apps and command-line programs with one tool.",
+      "title": "Strobe starts a performance toolkit for agents"
+    },
+    "repo:anomalyco/textjs": {
+      "why": "React developers can build interactive output where they already inspect logs.",
+      "title": "TextJS renders React apps in the browser console"
+    },
+    "repo:anomalyco/clip": {
+      "why": "A Rune app puts recording, trimming and pasting a screen clip into one Mac workflow.",
+      "title": "Clip brings screen recording to Rune"
+    },
+    "repo:anomalyco/bellhop": {
+      "why": "People can report an issue and get a live reply from an agent on the same support site.",
+      "title": "Bellhop starts a live support tool"
+    },
+    "release:anomalyco/clip@v0.0.0-dev-2": {
+      "why": "Early Mac users can follow development builds without downloading each one by hand.",
+      "title": "Clip adds automatic updates to its Mac development build"
+    },
+    "repo:anomalyco/phonecall": {
+      "why": "An agent can ask for input during a call instead of following a fixed script.",
+      "title": "Phonecall connects agents to Twilio and Grok Voice"
+    },
+    "release:anomalyco/browse@v0.0.7": {
+      "why": "One binary replaces a broken npm startup path, and a setup page guides the connection."
+    },
+    "oc:v2.2.6#h": {
+      "why": "Projects with matching settings can reuse a server process instead of starting one each."
+    },
+    "repo:anomalyco/furiten": {
+      "why": "The team is applying spaced repetition to deciding which cards a learner should see next.",
+      "title": "Furiten starts a flashcard app"
+    },
+    "repo:anomalyco/nightmail": {
+      "why": "The team takes on email as a product in its own right alongside its developer tools.",
+      "title": "Nightmail starts an email project"
+    },
+    "oc:v2.2.7#h": {
+      "why": "Eligible users can let Copilot choose a model per session and still get its Auto discount."
+    },
+    "repo:anomalyco/opencode-console-cli": {
+      "why": "Teams can connect several coding agents to one Console workspace instead of switching accounts per tool.",
+      "title": "OpenCode Console starts a CLI for other coding agents"
+    },
+    "release:anomalyco/nightmail@v0.4.2": {
+      "why": "Loading SDKs and routes only when needed reduces CPU work when the email service starts cold."
+    },
+    "repo:anomalyco/bank": {
+      "why": "Slack teams can experiment with their own currency inside the chat they already use.",
+      "title": "Bank brings a small currency to Slack"
+    },
+    "release:anomalyco/strobe@v0.30.0": {
+      "why": "A benchmark fix stops some comparisons from running the same code on both sides and masking regressions."
+    },
+    "oc:v2.3.0#h": {
+      "why": "The main session stays usable while multiple agents work and report back independently."
+    },
+    "repo:anomalyco/psychoscript": {
+      "hide": true,
+      "tier": 1
+    },
+    "release:anomalyco/opentui@v0.9.0": {
+      "why": "JavaScript and Rust terminal apps now use the same native Markdown engine."
+    },
+    "release:anomalyco/opencode-console-cli@v0.1.11": {
+      "why": "Teams can pin the Console connector when setting up external agents across machines."
+    },
+    "oc:v1.19.6#h": {
+      "why": "Users choose when to switch and keep their sessions, but plugins built for version 1 need updates.",
+      "title": "OpenCode 1 adds a staged upgrade to version 2"
+    },
+    "repo:anomalyco/openmono": {
+      "why": "Developers get a font designed for both source files and terminals under an open licence.",
+      "title": "OpenMono starts a type family for code"
+    },
+    "oc:v2.3.2#h": {
+      "why": "Moving instructions into a developer message lets repeat steps reuse cached input instead of paying full price each time."
+    },
+    "oc:v2.3.1#h": {
+      "why": "Long builds can finish and report back after the session stops waiting in the foreground."
+    },
+    "release:anomalyco/psychoscript@v0.2.0": {
+      "why": "Callers can use standard promises without adopting Effect."
+    },
+    "release:anomalyco/openmono@v1.000": {
+      "why": "The open licence lets app authors bundle the font, with 90 styles to choose from."
+    },
+    "oc:v2.4.1#h": {
+      "why": "Users on older Macs can save assistant replies again without upgrading the system SQLite library."
+    },
+    "oc:v2.4.0#h": {
+      "why": "Agents can work in a persistent profile with imported sign-ins, so users need fewer repeat logins."
+    },
+    "repo:anomalyco/radiant": {
+      "why": "Agents can query synced financial data with SQL and apply rules without overwriting the originals.",
+      "title": "Radiant connects financial data to agents"
+    },
+    "oc:v2.4.2#h": {
+      "why": "Sol and Astra get instructions written for their model family, including when chosen through a latest alias."
+    },
+    "release:anomalyco/psychoscript@v0.4.0": {
+      "why": "Scripts that try to parse an object twice now get a clue about what went wrong."
+    },
+    "oc:v2.4.3#h": {
+      "why": "Users can see which session a schedule wakes and pause it without tracking down the server first."
+    },
+    "repo:anomalyco/crypt": {
+      "why": "Each machine can host its own mail server, leaving users free to choose the app they read mail in.",
+      "title": "Crypt starts a local-first mail client"
+    },
+    "release:anomalyco/furiten@v0.1.1": {
+      "why": "Learners can set when the review day rolls over and work through due cards in one batch."
+    },
+    "release:anomalyco/crypt@v0.1.0": {
+      "why": "Mac users can try a keyboard-driven inbox that keeps their mail on their own machines."
+    },
+    "repo:anomalyco/wrath": {
+      "why": "The project explores whether home automation can be built entirely from interchangeable plugins.",
+      "title": "Wrath explores home automation in Rust"
+    },
+    "repo:anomalyco/graft": {
+      "why": "Rebuilding a familiar Git client gives Rune a desktop workflow to support beyond OpenCode.",
+      "title": "Graft rebuilds GitHub Desktop in Rune"
+    },
+    "repo:anomalyco/darkline": {
+      "why": "The team takes on reading and editing PDFs in a native app.",
+      "title": "Darkline starts a PDF editor"
+    },
+    "oc:v2.4.4#h": {
+      "why": "Plugin authors can test a model integration without sending a real request to a provider."
+    },
+    "release:anomalyco/darkline@ios-beta-9a7cb7f80181": {
+      "why": "An iOS beta gives testers a native mobile build before the wider release.",
+      "title": "Darkline publishes an iOS beta"
+    },
+    "repo:anomalyco/opencode-mobile": {
+      "why": "The phone apps share packages and a notification relay rather than maintaining two separate stacks.",
+      "title": "OpenCode starts work on iOS and Android",
+      "tier": 1
+    },
+    "oc:v2.4.5#h": {
+      "why": "A dropped connection no longer removes tools from the agent’s view or delays a new session."
+    },
+    "release:anomalyco/opencode-mobile@android/dev-latest": {
+      "why": "Android testers can install a development build while the mobile client is still changing.",
+      "title": "OpenCode publishes an Android development build"
+    },
+    "release:anomalyco/psychoscript@v0.14.0": {
+      "why": "Reusing built-in definitions cuts the setup work repeated every time a script runs."
+    },
+    "oc:v2.4.6#h": {
+      "why": "Agents using Gemini’s native APIs can inspect recordings directly without a separate transcription step."
+    },
+    "repo:anomalyco/opencode-ai-sdk-provider": {
+      "why": "Apps built with the AI SDK can use OpenCode for inference through a provider adapter.",
+      "title": "OpenCode starts an AI SDK provider",
+      "tier": 1
+    },
+    "repo:anomalyco/baku": {
+      "hide": true
+    },
+    "repo:anomalyco/anomaly-rune-ui": {
+      "why": "Rune app authors can try shared components in a showcase before putting them in an app.",
+      "title": "Anomaly starts a shared Rune component library",
+      "tier": 1
+    },
+    "oc:v2.5.1#h": {
+      "why": "Opening many tabs no longer makes each tab do extra work for every other one."
+    },
+    "oc:v2.5.0#h": {
+      "why": "Opening more directories no longer multiplies remote connections unless a user opts out of pooling."
+    },
+    "release:anomalyco/opencode-ai-sdk-provider@v0.1.1": {
+      "why": "App authors can discover image and decision models in the provider’s updated catalogue."
+    },
+    "x:2131079724319506701": {
+      "why": "Developers can replay the same simulated failures to track down bugs that depend on timing.",
+      "title": "Tear opens its fault simulation tools"
+    },
+    "repo:anomalyco/tear": {
+      "hide": true
+    },
+    "release:anomalyco/tear@v0.3.1": {
+      "hide": true
+    },
+    "x:2131207329462759518": {
+      "why": "The team is testing whether agents can use fewer tokens by running code in a persistent environment.",
+      "title": "OpenCode previews its internal Code Mode"
+    },
+    "x:2131825649447043423": {
+      "why": "Agents can undo a failed scene edit exactly and try again without restarting Blender.",
+      "title": "Baku lets agents edit Blender scenes with Psychoscript"
+    },
+    "release:anomalyco/baku@v0.5.0": {
+      "hide": true
+    },
+    "repo:anomalyco/thermite": {
+      "why": "The project puts infrastructure definitions in a form intended for agents to work with.",
+      "title": "Thermite starts an infrastructure tool for agents"
+    },
+    "release:anomalyco/psychoscript@v0.20.0": {
+      "why": "Hosts can opt to keep binary buffers intact when a script calls out to them."
+    },
+    "repo:anomalyco/casket": {
+      "why": "The team is using Blood to isolate native builds on both Linux and macOS.",
+      "title": "Casket starts a build sandbox in Blood"
+    },
+    "release:anomalyco/casket@v0.1.0": {
+      "why": "Developers can try offline builds with explicit inputs on Linux x86-64 and Apple Silicon."
+    },
+    "repo:anomalyco/thorn": {
+      "why": "A package manager written in Blood lets authors describe builds in JavaScript.",
+      "title": "Thorn pairs Blood with JavaScript build recipes"
+    },
+    "release:anomalyco/thorn@v0.1.0": {
+      "why": "Arch Linux users can pin project tools and try a specific Node version without changing the recipe language."
+    },
+    "repo:anomalyco/bpack": {
+      "why": "Linux builders can turn Dockerfiles into OCI images without running a Docker daemon.",
+      "title": "Bpack builds container images in Blood"
+    },
+    "release:anomalyco/thermite@v0.0.2": {
+      "why": "Teams can keep infrastructure state in Cloudflare R2 rather than on a single machine."
+    },
+    "x:2133500833551827419": {
+      "why": "The JSON comparison hints at a data format, but the teaser gives no compatibility details.",
+      "title": "Bloodson teaser points to JSON"
+    },
+    "x:2133575876277367190": {
+      "why": "The team hints at a way to cut down on separate OpenCode server processes.",
+      "title": "Wrath teaser addresses OpenCode server sprawl"
+    },
+    "oc:v2.6.3#h": {
+      "why": "Users can find sessions across projects by day and reach settings from the same place.",
+      "title": "OpenCode Desktop restores Home"
+    },
+    "oc:v2.6.1#h": {
+      "why": "People upgrading from 2.5.1 can recover their web tabs and settings."
+    },
+    "x:2133722450735116289": {
+      "why": "The demo offers a glimpse of Blood Motion work before the team explains what the project does.",
+      "title": "Bogle previews Room of Requirement"
+    },
+    "x:2133918292561789087": {
+      "why": "Users can edit PDFs across desktop systems and the web, and agents can reach the editor through MCP.",
+      "title": "Darkline opens its PDF editor to developers"
+    },
+    "x:2134068826564174054": {
+      "why": "A teammate can see an agent’s edits as they happen instead of waiting for a finished draft.",
+      "title": "Nightmail adds live campaign editing"
+    },
+    "oc:v2.6.4#h": {
+      "why": "Users can group recent sessions by status to find unread replies and running work."
+    },
+    "x:2134193080353837127": {
+      "why": "API clients can request the faster variants directly, ahead of their arrival on Go.",
+      "title": "OpenCode API adds Kimi K3.1 Pro Fast and GLM-5.3 Fast"
+    },
+    "x:2134204572772270321": {
+      "why": "One Blood codebase runs a handheld emulator in a browser and as a native Mac app.",
+      "title": "Blood Boy runs Game Boy Advance software in Blood"
+    },
+    "x:2134277837678850233": {
+      "hide": true
+    },
+    "x:2134359947844472950": {
+      "why": "Developers get a tentative date to watch, but the language is still in preview.",
+      "title": "Dax suggests 21 December for Blood’s public release"
+    },
+    "x:2134412270595621198": {
+      "why": "Phone users can edit PDFs in a browser before the native apps arrive.",
+      "title": "Darkline brings PDF editing to mobile browsers"
+    },
+    "x:2134422770796888167": {
+      "why": "The team is showing what it builds with Blood internally before opening the language to the public.",
+      "title": "Anomaly previews engine work in Blood"
+    },
+    "x:2134431989038272753": {
+      "why": "The browser demo puts Blood’s CPU and geometry emulation through thousands of checks.",
+      "title": "Bpsx emulates a PlayStation in Blood and WebAssembly"
+    },
+    "oc:v2.6.5#h": {
+      "why": "Writers can make Enter insert a line break and reserve a modifier key for sending."
+    },
+    "x:2134566744224362592": {
+      "why": "Subscribers can now use the same two fast models that debuted on the API the day before.",
+      "title": "OpenCode Go adds Kimi K3.1 Pro Fast and GLM-5.3 Fast"
+    },
+    "oc:v2.6.6#h": {
+      "why": "A remote server can supply its own interface extensions without displacing the host’s plugins."
+    }
+  }
+}
