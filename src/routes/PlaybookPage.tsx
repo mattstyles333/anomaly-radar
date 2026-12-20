@@ -23,7 +23,7 @@ function Principle({ item, number }: { item: PlaybookPrinciple; number: number }
   return (
     <>
       <div className="flex items-baseline gap-4 md:block">
-        <span className="font-mono-tech text-xl text-white/70">{String(number).padStart(2, "0")}</span>
+        <span className="font-mono-tech text-xl text-white/70 lg:text-2xl">{String(number).padStart(2, "0")}</span>
         <p className="anomaly-eyebrow text-white/60 md:mt-2">{item.topic}</p>
       </div>
       <h2 className="anomaly-heading text-2xl lg:text-3xl">{item.claim}</h2>
@@ -116,7 +116,7 @@ function Manual({ book, builder }: { book: Playbook; builder?: BuilderProfile })
               <Link className={quietLink} to="/team" search={{ builder: builder.handle }}>Team card →</Link>
             </div>
           )}
-          <p className="max-w-3xl text-xl text-white/80 sm:text-2xl">{book.oneLine}</p>
+          <p className="max-w-3xl text-xl text-balance text-white/80 sm:text-2xl">{book.oneLine}</p>
         </div>
         <div className="flex flex-wrap gap-2">
           <button className={`${control} bg-white text-black hover:bg-white/80`} onClick={() => download(markdown)}>
@@ -183,7 +183,7 @@ export function PlaybookPage({ handle }: { handle?: string }) {
   const directory = !handle || selected?.handle === "anomaly";
 
   return (
-    <div className="animate-view-enter mx-auto max-w-[1380px] px-5 pt-8 pb-12 text-white [overflow-wrap:anywhere] sm:px-8">
+    <div aria-busy={!data && !isError} className="animate-view-enter mx-auto max-w-[1380px] px-5 pt-8 pb-12 text-white [overflow-wrap:anywhere] aria-busy:min-h-screen sm:px-8">
       <div className="anomaly-eyebrow mb-4 flex min-h-11 items-center gap-6 text-white/70">
         {directory ? <>Playbook {builders.length > 0 && <a className={quietLink} href="#builders">{builders.length} builders ↓</a>}</>
           : <Link className={quietLink} to="/playbook">← All playbooks</Link>}
