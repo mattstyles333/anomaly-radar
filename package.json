@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "cf dev",
+    "dev": "bun run compile-academy && cf dev",
     "compile-academy": "bun run scripts/compile-academy.ts",
     "build": "bun run compile-academy && tsc -b && cf build",
     "preview": "vite preview",
