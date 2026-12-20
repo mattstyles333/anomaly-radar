@@ -1,0 +1,152 @@
+{
+  "opencode": {
+    "why": "OpenCode lets you change AI models without changing how you work on code.",
+    "steal": "Give people a read-only planning mode and a separate mode that can make changes.",
+    "academyRank": 1,
+    "rankReason": "234,771 stars · Flagship coding agent · pushed 20 Dec, released 20 Dec"
+  },
+  "opentui": {
+    "why": "The team behind OpenCode can build interactive terminal screens with familiar web tools.",
+    "steal": "Keep drawing in one shared engine and let teams build screens in the languages they know.",
+    "academyRank": 2,
+    "rankReason": "14,181 stars · OpenCode terminal UI · pushed 18 Dec, released 18 Dec"
+  },
+  "rune": {
+    "why": "OpenCode’s desktop app runs on a framework other teams can use to build native apps across platforms.",
+    "steal": "Give every app the same building blocks for text, layout and motion so each team can focus on its own screens.",
+    "academyRank": 3,
+    "rankReason": "13,350 stars · OpenCode desktop UI · pushed 20 Dec"
+  },
+  "models.dev": {
+    "why": "OpenCode gets model prices and limits from a public catalogue that anyone can help correct.",
+    "steal": "Put fast-changing facts in a shared catalogue instead of copying them into every app.",
+    "academyRank": 4,
+    "rankReason": "8,015 stars · OpenCode provider catalogue · pushed 20 Dec"
+  },
+  "sst": {
+    "why": "Developers can ship an entire app to cloud infrastructure they control.",
+    "steal": "Pin the deployment tool’s version alongside the app so everyone ships with the same tools.",
+    "academyRank": 5,
+    "rankReason": "26,504 stars · Flagship cloud deployment tool · pushed 14 Nov"
+  },
+  "hex": {
+    "why": "Speak into the app you already have open. Hex turns speech into text on your device.",
+    "steal": "Let people paste the last result again if they had the wrong window open.",
+    "academyRank": 6,
+    "rankReason": "11,272 stars · Flagship dictation app with optional OpenCode rewrites · pushed 20 Dec, released 19 Dec"
+  },
+  "opencode-console": {
+    "why": "OpenCode offers a choice between paying per use through Console and subscribing to Go.",
+    "steal": "Show usage beside the plan limit and let customers opt in before extra use costs money.",
+    "academyRank": 7,
+    "rankReason": "No separate star count · flagship model billing · Go added models on 20 Dec"
+  },
+  "openauth": {
+    "why": "One sign-in service can serve a website, a phone app and third-party clients.",
+    "steal": "Use a standard sign-in protocol so teams can move login out of the app without replacing every client.",
+    "academyRank": 8,
+    "rankReason": "7,479 stars · Shared sign-in toolkit · pushed 14 Nov"
+  },
+  "blood": {
+    "why": "Blood gives systems programmers a way to write low-level software without switching off its safety rules.",
+    "steal": "Build your own tools in the language you ship so your team hits its limits before customers do.",
+    "academyRank": 9,
+    "rankReason": "2,706 stars · Language behind Crypt · pushed 13 Dec"
+  },
+  "tear": {
+    "why": "Tear can replay the exact order of events that triggered an intermittent bug in a test.",
+    "steal": "Attach a replay command to every failure so the next person can reproduce it without guessing.",
+    "academyRank": 10,
+    "rankReason": "2,163 stars · Bug replay tool with an OpenCode skill · pushed 19 Dec, released 16 Dec"
+  },
+  "browse": {
+    "why": "An agent can work in a browser where you’re already signed in.",
+    "steal": "Let people hand over a specific tab instead of making them repeat setup in a second browser.",
+    "academyRank": 11,
+    "rankReason": "1,549 stars · Browser control for OpenCode · pushed 20 Dec, released 17 Dec"
+  },
+  "baku": {
+    "why": "Agents can try a change in Blender and undo it without starting the scene again.",
+    "steal": "Take a snapshot before a batch of edits and restore it if any step fails.",
+    "academyRank": 12,
+    "rankReason": "1,263 stars · Blender tool built on Psychoscript · pushed 20 Dec, released 18 Dec"
+  },
+  "darkline": {
+    "why": "One PDF app handles scanned text, forms and page edits, so a scan needn’t interrupt a review.",
+    "steal": "Offer text recognition where people try to select or search a scanned page.",
+    "academyRank": 13,
+    "rankReason": "1,188 stars · PDF editor built on Rune · pushed 20 Dec, released 20 Dec"
+  },
+  "openmono": {
+    "why": "Developers can fit more code on a line by choosing a narrower font without shrinking the letters vertically.",
+    "steal": "Let readers adjust width separately from weight so dense views can stay legible.",
+    "academyRank": 14,
+    "rankReason": "1,178 stars · Code and terminal font · pushed 12 Dec, released 11 Dec"
+  },
+  "spaceman": {
+    "why": "Switching tabs on a Mac needn’t make a tiled window lose its place.",
+    "steal": "Track the window people recognise, even when the operating system gives each tab a different identity.",
+    "academyRank": 15,
+    "rankReason": "1,031 stars · Mac window manager · pushed 20 Dec"
+  },
+  "deadbolt": {
+    "why": "A password vault can sync directly between devices without a central server holding the passwords.",
+    "steal": "Let an existing device approve a new one instead of relying on a central account.",
+    "academyRank": 16,
+    "rankReason": "1,010 stars · Device-to-device password manager · pushed 19 Dec"
+  },
+  "rift": {
+    "why": "Several coding agents can work in separate copies of a project without copying every file up front.",
+    "steal": "Share unchanged files and only store a separate copy when someone edits one.",
+    "academyRank": 17,
+    "rankReason": "1,409 stars · Parallel coding workspaces · pushed 14 Nov"
+  },
+  "psychoscript": {
+    "why": "A script can wait for a reply and resume after a restart, with access only to tools the host provides.",
+    "steal": "Save a job’s progress when it starts waiting so a restart doesn’t repeat earlier work.",
+    "academyRank": 18,
+    "rankReason": "834 stars · Script engine behind Baku · pushed 20 Dec, released 13 Dec"
+  },
+  "opentunnel": {
+    "why": "Developers can share a local service through a public address while keeping its private key on their machine.",
+    "steal": "Keep the keys at the endpoint so the relay can forward traffic without reading it.",
+    "academyRank": 19,
+    "rankReason": "698 stars · Local service sharing · pushed 17 Dec"
+  },
+  "opencode-mobile": {
+    "why": "The phone apps can tell you when OpenCode finishes a task, even when you’re away from your desk.",
+    "steal": "Send a notification when work finishes instead of making people keep checking a progress screen.",
+    "academyRank": 20,
+    "rankReason": "113 stars · OpenCode phone apps · pushed 20 Dec, released 20 Dec"
+  },
+  "textjs": {
+    "why": "Developers can run interactive apps in the same browser console they use to inspect problems.",
+    "steal": "Bring a diagnostic tool to the screen where people first see the error.",
+    "academyRank": 21,
+    "rankReason": "318 stars · Browser console framework · pushed 14 Dec"
+  },
+  "isocast": {
+    "why": "Recording each source separately lets an editor fix a camera shot without losing the screen recording.",
+    "steal": "Save original inputs alongside the finished mix so a later edit doesn’t require a new take.",
+    "academyRank": 22,
+    "rankReason": "307 stars · Screen and camera recorder · pushed 19 Dec, released 19 Dec"
+  },
+  "nightmail": {
+    "why": "Teams can send email and handle incoming replies through one service on their own cloud account.",
+    "steal": "Design the reply route when you build an automated email, so a real question reaches the right inbox.",
+    "academyRank": 23,
+    "rankReason": "290 stars · Email delivery and routing · pushed 20 Dec, released 5 Dec"
+  },
+  "terminal-control": {
+    "why": "An agent can type into a running terminal app and capture what appeared on screen.",
+    "steal": "Save the screen after each important action so reviewers can see where a session went wrong.",
+    "academyRank": 24,
+    "rankReason": "447 stars · Terminal capture for agent sessions · pushed 14 Nov"
+  },
+  "crypt": {
+    "why": "A desktop or browser mail app can keep messages locally and still work with a coding agent.",
+    "steal": "Keep the inbox useful on its own and let people connect an assistant separately.",
+    "academyRank": 25,
+    "rankReason": "250 stars · Local mail client written in Blood · pushed 20 Dec, released 20 Dec"
+  }
+}

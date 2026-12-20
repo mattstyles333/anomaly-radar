@@ -23,7 +23,7 @@ interface CommandPaletteProps {
   onClose: () => void;
 }
 
-type RoutePath = "/" | "/feed" | "/team" | "/media" | "/stack" | "/graph";
+type RoutePath = "/" | "/signal" | "/playbook" | "/feed" | "/team" | "/media" | "/stack" | "/graph";
 
 type ResultItem =
   | {
@@ -46,6 +46,8 @@ type ResultItem =
 
 const ROUTES: Array<Extract<ResultItem, { kind: "route" }>> = [
   { kind: "route", to: "/", label: "Index", hint: "All releases & sticky cinema plate", shortcut: "g i" },
+  { kind: "route", to: "/signal", label: "Signal", hint: "What changed that matters, across every Anomaly product", shortcut: "g n" },
+  { kind: "route", to: "/playbook", label: "Playbook", hint: "How Anomaly's builders think, in their own words", shortcut: "g p" },
   { kind: "route", to: "/feed", label: "Field log", hint: "170 release dispatches from X", shortcut: "g f" },
   { kind: "route", to: "/team", label: "Builders", hint: "19 founders, engineers & designers", shortcut: "g t" },
   { kind: "route", to: "/media", label: "Films & stills", hint: "Launch films, stills & marks", shortcut: "g m" },

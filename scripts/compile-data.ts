@@ -4,6 +4,8 @@ import type {
   AnomalyDataset,
   BuilderCredit,
   BuilderProfile,
+  CuratedBuilderExtra,
+  ProductAcademyExtra,
   DispatchItem,
   MediaAssetItem,
   ProductCategory,
@@ -1656,6 +1658,21 @@ for (const acct of allXAccounts) {
 // Sort dispatches newest-first
 dispatches.sort((a, b) => b.date.localeCompare(a.date));
 
+const productFile = "research/academy/products.json";
+const extras = fs.existsSync(productFile) ? readJson<Record<string, ProductAcademyExtra>>(productFile) : {};
+for (const product of products) {
+  const extra = extras[product.slug];
+  if (!extra) continue;
+  const { why, steal, academyRank } = extra;
+  Object.assign(product, { why, steal, academyRank });
+}
+
+function creditedProducts(handle: string) {
+  return products
+    .filter((p) => p.builders.some((b) => b.handle.toLowerCase() === handle.toLowerCase()))
+    .map((p) => p.slug);
+}
+
 // Build Builders Roster
 const builders: BuilderProfile[] = [];
 for (const [handle, info] of Object.entries(CURATED_BUILDERS)) {
@@ -1664,9 +1681,7 @@ for (const [handle, info] of Object.entries(CURATED_BUILDERS)) {
   const ghProfile = ghLogin ? ghData.contributor_profiles?.[ghLogin] : null;
   const avatar = assetExists(`/assets/avatars/${handle}.jpg`) || "/assets/brand/icon-512.png";
 
-  const ownedProducts = products
-    .filter((p) => p.builders.some((b) => b.handle.toLowerCase() === handle.toLowerCase()))
-    .map((p) => p.slug);
+  const ownedProducts = creditedProducts(handle);
 
   const postCount = dispatches.filter((d) => d.builderHandle.toLowerCase() === handle.toLowerCase()).length;
 
@@ -1700,6 +1715,22 @@ for (const [handle, info] of Object.entries(CURATED_BUILDERS)) {
     productSlugs: ownedProducts,
     postCount,
     isOrg: info.isOrg,
+  });
+}
+
+const builderFile = "research/academy/builders.json";
+const additions = fs.existsSync(builderFile) ? readJson<CuratedBuilderExtra[]>(builderFile) : [];
+for (const { handle, githubLogin, name, role, bio, website, location } of additions) {
+  if (builders.some((b) => b.handle.toLowerCase() === handle.toLowerCase())) continue;
+  const githubUrl = githubLogin ? `https://github.com/${githubLogin}` : null;
+  builders.push({
+    handle, githubLogin, name, role, website, location, githubUrl,
+    bio: bio ?? role,
+    avatar: githubUrl ? `${githubUrl}.png?size=200` : "/assets/brand/icon-512.png",
+    xUrl: `https://x.com/${handle}`,
+    followers: null,
+    postCount: 0,
+    productSlugs: creditedProducts(handle),
   });
 }
 
