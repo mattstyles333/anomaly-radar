@@ -13,6 +13,8 @@ interface NavbarProps {
 
 const NAV_LINKS = [
   { to: "/", label: "Index" },
+  { to: "/signal", label: "Signal" },
+  { to: "/playbook", label: "Playbook" },
   { to: "/feed", label: "Field log" },
   { to: "/team", label: "Builders" },
   { to: "/media", label: "Films" },
