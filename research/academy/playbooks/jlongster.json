@@ -78,7 +78,7 @@
   ],
   "antiPatterns": [
     "Tidying a fragile draft by hand after every change.",
-    "Replacing the app itself with a pretend version when trying to trip it up."
+    "Checking a race for the same booking by making one person wait until the other has finished."
   ],
   "tryThis": "In a throwaway booking app, let two people race for one seat. Temporarily allow a double booking, replay the failure, then restore the rule.",
   "updatedAt": "2026-12-20"
