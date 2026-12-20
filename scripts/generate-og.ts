@@ -29,22 +29,37 @@ const SYSTEM_FONT_CANDIDATES = [
 
 const AVAILABLE_FONTS = SYSTEM_FONT_CANDIDATES.filter((p) => fs.existsSync(p));
 
+function sniffMime(buf: Buffer, ext: string): string | null {
+  if (buf.length >= 4 && buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47) {
+    return "image/png";
+  }
+  if (buf.length >= 3 && buf[0] === 0xff && buf[1] === 0xd8 && buf[2] === 0xff) {
+    return "image/jpeg";
+  }
+  if (
+    buf.length >= 12 &&
+    buf.toString("ascii", 0, 4) === "RIFF" &&
+    buf.toString("ascii", 8, 12) === "WEBP"
+  ) {
+    return "image/webp";
+  }
+  return ext === ".png"
+    ? "image/png"
+    : ext === ".webp"
+      ? "image/webp"
+      : ext === ".jpg" || ext === ".jpeg"
+        ? "image/jpeg"
+        : null;
+}
+
 function loadImageAsDataUri(relPath: string | null | undefined): string | undefined {
   if (!relPath) return undefined;
   const clean = relPath.startsWith("/") ? relPath.slice(1) : relPath;
   const full = path.join(PUBLIC, clean);
   if (!fs.existsSync(full)) return undefined;
-  const ext = path.extname(full).toLowerCase();
-  const mime =
-    ext === ".png"
-      ? "image/png"
-      : ext === ".webp"
-        ? "image/webp"
-        : ext === ".jpg" || ext === ".jpeg"
-          ? "image/jpeg"
-          : null;
-  if (!mime) return undefined;
   const buf = fs.readFileSync(full);
+  const mime = sniffMime(buf, path.extname(full).toLowerCase());
+  if (!mime) return undefined;
   return `data:${mime};base64,${buf.toString("base64")}`;
 }
 

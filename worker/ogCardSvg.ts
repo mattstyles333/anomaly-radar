@@ -232,7 +232,11 @@ export function renderProductOgSvg(input: ProductCardInput): string {
 
 export function renderBuilderOgSvg(input: BuilderCardInput): string {
   const { builder, productNames, avatarDataUri } = input;
-  const bioLines = wrapText(builder.bio || builder.role, 46, 3);
+  const distinctBio =
+    builder.bio && builder.bio.trim().toLowerCase() !== builder.role.trim().toLowerCase()
+      ? builder.bio
+      : "";
+  const bioLines = distinctBio ? wrapText(distinctBio, 46, 3) : [];
   const worksLine = productNames.slice(0, 5).join("  ·  ");
 
   const avatarSvg = avatarDataUri
@@ -288,7 +292,7 @@ export function renderPageOgSvg(input: PageCardInput): string {
       route: "/FEED",
     },
     team: {
-      eyebrow: "DIRECTORY · 19 MONOGRAPHS",
+      eyebrow: `DIRECTORY · ${catalog.stats.buildersCount} MONOGRAPHS`,
       title: "The builders.",
       subtitle:
         "Founders, systems engineers, and designers shipping OpenCode, Rune, Blood, Darkline, Hex, and Baku.",

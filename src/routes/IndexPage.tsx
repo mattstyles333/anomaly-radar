@@ -57,12 +57,17 @@ const ERA_GROUPS: Array<{
       [
         "darkline",
         "opencode",
+        "bpsx",
+        "blood-boy",
         "baku",
         "blood",
         "blood-motion",
+        "blood-gpu",
+        "bpm",
         "tear",
         "openmono",
         "hex",
+        "anomaly-arcade",
       ].includes(p.slug),
   },
   {

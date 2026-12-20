@@ -1,0 +1,212 @@
+{
+  "metadata": {
+    "source": "X (Twitter) via Aside Browser (personal profile) — primary-source verified via publish.x.com/oembed",
+    "collectedAt": "2026-12-20",
+    "note": "Verified Dec 18-20, 2026 Anomaly & Blood dispatches (every tweet URL confirmed HTTP 200)"
+  },
+  "accounts": [
+    {
+      "handle": "@opencode",
+      "realName": "OpenCode",
+      "posts": [
+        {
+          "productName": "OpenCode Go",
+          "summary": "Kimi K3.1 Pro Fast and GLM-5.3 Fast launched on OpenCode Go subscriptions (following OpenCode API launch the day before).",
+          "date": "2026-12-20",
+          "tweetUrl": "https://x.com/opencode/status/2134566744224362592",
+          "externalLinks": ["https://opencode.ai/console/go"],
+          "mediaType": "none"
+        },
+        {
+          "productName": "OpenCode v2.6.6",
+          "summary": "OpenCode v2.6.6 released with a redesigned sidebar (collapsible Pinned/Projects headers), experimental GUI plugins on Web and remote servers, infinite scroll in the Media panel, and major Rune desktop performance/idle optimizations.",
+          "date": "2026-12-20",
+          "tweetUrl": "https://x.com/opencode/status/2134520605877604531",
+          "externalLinks": [
+            "https://opencode.ai/changelog/v2.6.6",
+            "https://github.com/anomalyco/opencode/releases/tag/v2.6.6"
+          ],
+          "mediaType": "image"
+        },
+        {
+          "productName": "OpenCode Console & API",
+          "summary": "Kimi K3.1 Pro Fast and GLM-5.3 Fast went live on the OpenCode API.",
+          "date": "2026-12-19",
+          "tweetUrl": "https://x.com/opencode/status/2134193080353837127",
+          "externalLinks": ["https://opencode.ai/console/models"],
+          "mediaType": "none"
+        }
+      ]
+    },
+    {
+      "handle": "@thdxr",
+      "realName": "Dax Raad",
+      "posts": [
+        {
+          "productName": "OpenCode (Blood Server Rewrite)",
+          "summary": "Dax revealed the team rewrote the entire OpenCode server in Blood; even unoptimized, the full server powering a live desktop client uses only 10 MB of RAM.",
+          "date": "2026-12-20",
+          "tweetUrl": "https://x.com/thdxr/status/2134550365203030028",
+          "externalLinks": [],
+          "mediaType": "none"
+        },
+        {
+          "productName": "Blood",
+          "summary": "Dax teased that the Blood programming language may publicly launch on Monday (Dec 21, 2026).",
+          "date": "2026-12-19",
+          "tweetUrl": "https://x.com/thdxr/status/2134359947844472950",
+          "externalLinks": [],
+          "mediaType": "none"
+        },
+        {
+          "productName": "OpenCode",
+          "summary": "OpenCode added LiteLLM Enterprise integration with company SSO (e.g. Okta), automatic user/team mapping, and automatic team gateway connection.",
+          "date": "2026-12-18",
+          "tweetUrl": "https://x.com/thdxr/status/2134001354909909157",
+          "externalLinks": [],
+          "mediaType": "none"
+        }
+      ]
+    },
+    {
+      "handle": "@kitlangton",
+      "realName": "Kit Langton",
+      "posts": [
+        {
+          "productName": "bpsx",
+          "summary": "Launched bpsx (https://psx.kitlangton.com): clean-room 32-bit PS1 disc console emulator in pure zero-unsafe Blood compiled to 117 KB gzipped WebAssembly, passing 55,000/55,000 R3000 CPU tests and 1,150/1,150 GTE tests with 3 original bare-metal 3D games.",
+          "date": "2026-12-19",
+          "tweetUrl": "https://x.com/kitlangton/status/2134431989038272753",
+          "externalLinks": ["https://psx.kitlangton.com/"],
+          "mediaType": "video"
+        },
+        {
+          "productName": "Blood Boy (bgba)",
+          "summary": "Launched Blood Boy (https://gba.kitlangton.com): clean-room 32-bit Game Boy Advance emulator in pure zero-unsafe Blood compiling to 66 KB gzipped WebAssembly plus a native macOS app with 3 built-in games.",
+          "date": "2026-12-19",
+          "tweetUrl": "https://x.com/kitlangton/status/2134204572772270321",
+          "externalLinks": ["https://gba.kitlangton.com/"],
+          "mediaType": "video"
+        }
+      ]
+    },
+    {
+      "handle": "@kmdrfx",
+      "realName": "Sebastian Herrlinger",
+      "posts": [
+        {
+          "productName": "Darkline",
+          "summary": "Darkline v1.2.0 shipped with vertical tabs (collapsible rail, hover-to-expand, RTL support) and named coloured collapsible tab groups.",
+          "date": "2026-12-20",
+          "tweetUrl": "https://x.com/kmdrfx/status/2134466938830983624",
+          "externalLinks": ["https://github.com/anomalyco/darkline"],
+          "mediaType": "video"
+        },
+        {
+          "productName": "Darkline",
+          "summary": "Launched Darkline Web Mobile — mobile-browser PDF viewing and editing ahead of native iOS and Android releases.",
+          "date": "2026-12-19",
+          "tweetUrl": "https://x.com/kmdrfx/status/2134412270595621198",
+          "externalLinks": ["https://anoma.ly/darkline/"],
+          "mediaType": "video"
+        },
+        {
+          "productName": "Blood",
+          "summary": "Pinned Blood teaser video noting Kit Langton said Blood is almost ready for public release.",
+          "date": "2026-12-19",
+          "tweetUrl": "https://x.com/kmdrfx/status/2134277837678850233",
+          "externalLinks": ["https://blood-lang.org"],
+          "mediaType": "video"
+        },
+        {
+          "productName": "Baku",
+          "summary": "Demoed a new Baku Render Farm monitoring UI written in Blood — actively rendering a Blood promotional video while agents drive headless Blender.",
+          "date": "2026-12-19",
+          "tweetUrl": "https://x.com/kmdrfx/status/2134144397058916495",
+          "externalLinks": ["https://anoma.ly/baku"],
+          "mediaType": "video"
+        }
+      ]
+    },
+    {
+      "handle": "@ryanvogel",
+      "realName": "Ryan Vogel",
+      "posts": [
+        {
+          "productName": "Nightmail",
+          "summary": "Shipped Subtenants in Nightmail alongside Nightmail's own inbound mail infrastructure (20k received + 5k free sends/mo).",
+          "date": "2026-12-19",
+          "tweetUrl": "https://x.com/ryanvogel/status/2134365938619388413",
+          "externalLinks": ["https://nightmail.dev"],
+          "mediaType": "video"
+        },
+        {
+          "productName": "Crypt",
+          "summary": "Rewriting Crypt (anoma.ly/crypt) in Blood + Rune reached 96% completion, shrinking app size by more than 11x with instant startup ahead of launch.",
+          "date": "2026-12-19",
+          "tweetUrl": "https://x.com/ryanvogel/status/2134333425834410338",
+          "externalLinks": ["https://anoma.ly/crypt"],
+          "mediaType": "image"
+        },
+        {
+          "productName": "IsoCast",
+          "summary": "Previewed beyond-OBS features coming to IsoCast alongside v0.0.11 (Studio Mode, FLIP layout animations, custom WGSL filters/transitions, GPU frame history ring buffer, and Blood Motion integration).",
+          "date": "2026-12-19",
+          "tweetUrl": "https://x.com/ryanvogel/status/2134100429298364910",
+          "externalLinks": ["https://isocast.com"],
+          "mediaType": "video"
+        },
+        {
+          "productName": "Nightmail",
+          "summary": "Launched realtime collaborative Nightmail campaign editor that live-updates as teammates or AI agents edit.",
+          "date": "2026-12-18",
+          "tweetUrl": "https://x.com/ryanvogel/status/2134068826564174054",
+          "externalLinks": ["https://nightmail.dev"],
+          "mediaType": "video"
+        }
+      ]
+    },
+    {
+      "handle": "@adamhearn",
+      "realName": "Adam Hearn",
+      "posts": [
+        {
+          "productName": "Blood",
+          "summary": "Shared internal engine previews teasing Blood's next-gen engine work: 'we will have the best reality engine if i have any say in it'.",
+          "date": "2026-12-19",
+          "tweetUrl": "https://x.com/adamhearn/status/2134422770796888167",
+          "externalLinks": [],
+          "mediaType": "image"
+        }
+      ]
+    },
+    {
+      "handle": "@iamdavidhill",
+      "realName": "David Hill",
+      "posts": [
+        {
+          "productName": "Baku",
+          "summary": "David Hill showcased app icon and 3D character design explorations built completely programmatically via code using Baku.",
+          "date": "2026-12-18",
+          "tweetUrl": "https://x.com/iamdavidhill/status/2134046541732356313",
+          "externalLinks": ["https://anoma.ly/baku/"],
+          "mediaType": "none"
+        }
+      ]
+    },
+    {
+      "handle": "@jlongster",
+      "realName": "James Long",
+      "posts": [
+        {
+          "productName": "Tear",
+          "summary": "Tear crossed 2,000+ GitHub stars in its first week; James Long published a walkthrough video explaining deterministic simulation testing (DST) for agent-written code.",
+          "date": "2026-12-18",
+          "tweetUrl": "https://x.com/jlongster/status/2134006485415866524",
+          "externalLinks": ["https://github.com/anomalyco/tear"],
+          "mediaType": "video"
+        }
+      ]
+    }
+  ]
+}

@@ -37,6 +37,9 @@ const ghData = readJson<any>("research/github_and_sites.json");
 const foundersData = readJson<any>("research/x_founders_core.json");
 const labsData = readJson<any>("research/x_labs_builders.json");
 const engData = readJson<any>("research/x_engineers.json");
+const dec20Data = fs.existsSync(path.join(ROOT, "research/x_dec20_update.json"))
+  ? readJson<any>("research/x_dec20_update.json")
+  : { accounts: [] };
 
 const GITHUB_TO_X: Record<string, string> = {
   thdxr: "thdxr",
@@ -57,6 +60,7 @@ const GITHUB_TO_X: Record<string, string> = {
   simonklee: "simonklee",
   Tarquinen: "Tarquinen",
   nexxeln: "nexxeln",
+  arvsrn: "arvsrn",
 };
 
 const X_TO_GITHUB: Record<string, string> = Object.fromEntries(
@@ -65,7 +69,7 @@ const X_TO_GITHUB: Record<string, string> = Object.fromEntries(
 
 const CURATED_BUILDERS: Record<
   string,
-  { name: string; role: string; githubLogin?: string; isOrg?: boolean }
+  { name: string; role: string; bioOverride?: string; githubLogin?: string; xHandleOverride?: string; isOrg?: boolean }
 > = {
   anomalyco: { name: "Anomaly", role: "Parent Lab & Studio", isOrg: true },
   opencode: { name: "OpenCode", role: "Flagship Coding Agent", isOrg: true },
@@ -86,8 +90,9 @@ const CURATED_BUILDERS: Record<
   adamhearn: { name: "Adam Hearn", role: "Systems & Effects · Wrath, Blood Compilers", githubLogin: "hearnadam" },
   Gsimone: { name: "gsimone", role: "Product Engineer · Blood GPU, Blood Motion, Parabox", githubLogin: "gsimone" },
   alan__rice: { name: "Alan Rice", role: "Software & Growth · OpenCode Go & Subscriptions" },
-  Tarquinen: { name: "Dan Smolsky", role: "Mobile Engineer · OpenCode iOS & Android", githubLogin: "Tarquinen" },
+  Tarquinen: { name: "Dan Smolsky", role: "Core & Mobile Engineer · OpenCode, iOS & Android", bioOverride: "Core & mobile engineer @opencode @anomalyco", githubLogin: "Tarquinen", xHandleOverride: "DanielSmolsky" },
   nexxeln: { name: "Shoubhit Dash", role: "Systems Engineer · Rift", githubLogin: "nexxeln" },
+  arvsrn: { name: "Aarav Sareen", role: "Design Engineer · OpenCode UI & Browse", bioOverride: "Design engineer @opencode @anomalyco", githubLogin: "arvsrn" },
 };
 
 interface ProductOverride {
@@ -133,6 +138,7 @@ const PRODUCT_META: Record<string, ProductOverride> = {
     video: "/assets/videos/opencode-native-tui.mp4",
     xUrl: "https://x.com/opencode/status/2133552919609778442",
     stackLayer: "flagship",
+    extraBuilders: ["arvsrn"],
     highlights: [
       "234k+ GitHub stars · 56T+ daily tokens · 500k+ OpenCode Go subscribers",
       "Dec 17 2026: Zero-Electron native Desktop rewrite built from scratch on Rune",
@@ -205,6 +211,7 @@ const PRODUCT_META: Record<string, ProductOverride> = {
     video: "/assets/videos/hex-demo.mp4",
     xUrl: "https://x.com/anomalyco/status/2130768595273560560",
     stackLayer: "apps",
+    extraBuilders: ["Neriousy"],
     highlights: [
       "11k+ stars · ~100k DAU · offline Whisper & Parakeet models",
       "Ships with tiny local non-LLM tagger cleanup model + annotate mode + full agent CLI/MCP",
@@ -356,6 +363,7 @@ const PRODUCT_META: Record<string, ProductOverride> = {
     logo: "/assets/logos/browse.svg",
     gallery: ["/assets/products/browse.png", "/assets/products/browse-how.png"],
     stackLayer: "runtime",
+    extraBuilders: ["arvsrn"],
     highlights: [
       "1.5k+ stars · built by Dax Raad, Ryan Vogel, and Aiden Cline",
       "Gives OpenCode direct access to your real logged-in browser sessions",
@@ -788,21 +796,21 @@ const EXTRA_PRODUCTS: ProductItem[] = [
   },
   {
     slug: "blood-cli-suite",
-    name: "Blood CLI Suite (bgrep / bdu / bfd)",
-    tagline: "Blazing-fast core CLI tools (bgrep, bdu, bfd, bawk, bjq) written in Blood to benchmark the self-hosting compiler.",
+    name: "Blood CLI Suite & blood-tools",
+    tagline: "Zero-unsafe Blood drop-in Unix tools (bgrep, bdu, bfd, bawk, bjq, bcsv, bdiff, bsort, btoml) + PATH-shim switcher.",
     description:
-      "Kit Langton's real-world benchmark suite of Unix power tools written in Anomaly's Blood language, proving zero-unsafe systems performance and ergonomics.",
+      "Kit Langton's suite of pure-Blood Unix power tools distributed via anomalyco/homebrew-tap and blood-lang.org, proving zero-unsafe systems performance with SHA-256 verified native binaries and the `blood-tools` PATH-shim switcher.",
     category: "Systems & Blood",
     status: "new",
     stars: 0,
     forks: 0,
     language: "Blood",
-    license: null,
-    latestRelease: "v0.1",
+    license: "MIT",
+    latestRelease: "v0.2.1",
     pushedAt: "2026-12-17T18:00:00Z",
     createdAt: "2026-12-11T00:00:00Z",
     homepage: "https://blood-lang.org/bgrep",
-    githubUrl: "https://github.com/anomalyco/blood",
+    githubUrl: "https://github.com/anomalyco/homebrew-tap",
     xUrl: "https://x.com/kitlangton",
     builders: [{ handle: "kitlangton", name: "Kit Langton" }],
     wordmark: null,
@@ -811,10 +819,10 @@ const EXTRA_PRODUCTS: ProductItem[] = [
     gallery: [assetExists("/assets/products/blood.png")].filter(Boolean) as string[],
     video: null,
     highlights: [
-      "Includes bgrep, bdu, bfd, bawk, and bjq",
-      "Real-world systems showcase for Blood's value semantics and typed effects",
+      "Ships bgrep, bdu, bfd, bawk, bjq, bcsv, bdiff, bsort & btoml in pure zero-unsafe Blood",
+      "Includes `blood-tools` v0.2.1 PATH-shim switcher (`brew install anomalyco/tap/blood-tools`)",
     ],
-    topics: ["blood", "cli", "systems", "benchmarks"],
+    topics: ["blood", "cli", "homebrew", "systems", "benchmarks"],
     stackLayer: "foundation",
   },
   {
@@ -936,6 +944,327 @@ const EXTRA_PRODUCTS: ProductItem[] = [
     highlights: ["Built on the plane to the Anomaly offsite by @kmdrfx"],
     topics: ["game", "multiplayer"],
     stackLayer: "labs",
+  },
+  // Newly discovered Anomaly team projects (Dec 20, 2026 X + GitHub + anoma.ly sweep)
+  {
+    slug: "bpsx",
+    name: "bpsx",
+    tagline: "Clean-room 32-bit PlayStation 1 emulator written in pure, zero-unsafe Blood — 117 KB gzipped WebAssembly + macOS.",
+    description:
+      "An MIT-licensed clean-room R3000A 32-bit disc console emulator written entirely in safe Blood with zero unsafe blocks and zero per-frame heap allocations. Ships an interactive 3D WebGL2 pop-open-lid console in the browser, an embeddable C11 library, a native macOS Metal/CoreAudio shell, and 3 built-in bare-metal 3D games (CRIMSON DROP, RED VECTOR, BLOOD VIGIL).",
+    category: "Labs & Arcade",
+    status: "new",
+    featured: true,
+    stars: 0,
+    forks: 0,
+    language: "Blood",
+    license: "MIT",
+    latestRelease: "Web + macOS",
+    pushedAt: "2026-12-19T23:33:00Z",
+    createdAt: "2026-12-19T00:00:00Z",
+    homepage: "https://psx.kitlangton.com/",
+    githubUrl: null,
+    xUrl: "https://x.com/kitlangton/status/2134431989038272753",
+    builders: [{ handle: "kitlangton", name: "Kit Langton" }],
+    wordmark: null,
+    logo: assetExists("/assets/logos/blood.svg"),
+    heroImage: assetExists("/assets/products/bpsx.jpg"),
+    gallery: [assetExists("/assets/products/bpsx.jpg")].filter(Boolean) as string[],
+    video: null,
+    highlights: [
+      "~117 KB gzipped WASM compiled from pure zero-unsafe Blood with 0 per-frame heap allocations",
+      "Passes 55,000/55,000 SingleStepTests/r3000 CPU tests and 1,150/1,150 GTE tests",
+      "Ships 3 original bare-metal 3D executables (CRIMSON DROP, RED VECTOR, BLOOD VIGIL) plus native macOS Metal shell",
+    ],
+    topics: ["blood", "emulator", "psx", "wasm", "webgl2"],
+    stackLayer: "labs",
+  },
+  {
+    slug: "blood-boy",
+    name: "Blood Boy (bgba)",
+    tagline: "Clean-room 32-bit Game Boy Advance emulator written in pure safe Blood — 66 KB gzipped WebAssembly + macOS.",
+    description:
+      "A clean-room 32-bit handheld (GBA) emulator written in pure Blood with zero unsafe blocks, compiling to a 207 KB WASM module (66 KB gzipped) using 2.4 MiB RAM. Playable in the browser or as a native macOS app with arbitrary ROMs and 3 original built-in games (Zero RC, Blood Ball, Blood Ware).",
+    category: "Labs & Arcade",
+    status: "new",
+    featured: true,
+    stars: 0,
+    forks: 0,
+    language: "Blood",
+    license: "MIT",
+    latestRelease: "Web + macOS",
+    pushedAt: "2026-12-19T08:00:00Z",
+    createdAt: "2026-12-19T00:00:00Z",
+    homepage: "https://gba.kitlangton.com/",
+    githubUrl: null,
+    xUrl: "https://x.com/kitlangton/status/2134204572772270321",
+    builders: [{ handle: "kitlangton", name: "Kit Langton" }],
+    wordmark: null,
+    logo: assetExists("/assets/logos/blood.svg"),
+    heroImage: assetExists("/assets/products/blood-boy.jpg"),
+    gallery: [assetExists("/assets/products/blood-boy.jpg")].filter(Boolean) as string[],
+    video: null,
+    highlights: [
+      "207 KB raw / 66 KB gzipped WebAssembly compiled from pure zero-unsafe Blood using 2.4 MiB RAM",
+      "Ships as both interactive web handheld and native macOS app supporting arbitrary GBA ROMs",
+      "Includes 3 original built-in games: Zero RC, Blood Ball, and Blood Ware",
+    ],
+    topics: ["blood", "emulator", "gba", "wasm"],
+    stackLayer: "labs",
+  },
+  {
+    slug: "anomaly-arcade",
+    name: "Anomaly Arcade",
+    tagline: "Multiplayer browser game portal at anoma.ly/arcade with shared accounts, friends, party lobbies & 8 games.",
+    description:
+      "Anomaly's browser gaming hub uniting shared player profiles, friend invites, and party lobbies across eight browser games: Blackout, Getaway (cops-and-robbers chase), Carrier (3D naval combat), Tank You Very Much (tank brawl), Battle Golf, Boom, Mechline (3D mech arena), and Sod Off.",
+    category: "Labs & Arcade",
+    status: "new",
+    featured: true,
+    stars: 0,
+    forks: 0,
+    language: "TypeScript",
+    license: null,
+    latestRelease: "Live",
+    pushedAt: "2026-12-20T00:00:00Z",
+    createdAt: "2026-11-15T00:00:00Z",
+    homepage: "https://anoma.ly/arcade/",
+    githubUrl: null,
+    xUrl: "https://x.com/anomalyco",
+    builders: [
+      { handle: "anomalyco", name: "Anomaly" },
+      { handle: "thdxr", name: "Dax Raad" },
+    ],
+    wordmark: null,
+    logo: assetExists("/assets/brand/icon-512.png"),
+    heroImage: assetExists("/assets/products/anomaly-arcade.webp"),
+    gallery: [
+      assetExists("/assets/products/anomaly-arcade.webp"),
+      assetExists("/assets/products/anomaly-arcade-carrier.webp"),
+      assetExists("/assets/products/anomaly-arcade-tank.jpg"),
+    ].filter(Boolean) as string[],
+    video: null,
+    highlights: [
+      "Hosts 8 multiplayer browser games: Blackout, Getaway, Carrier, Tank You Very Much, Battle Golf, Boom, Mechline & Sod Off",
+      "Shared Arcade accounts, friend search by @username, and party lobbies where friends follow the host",
+      "Dogfoods Anomaly's own WebGPU pipelines and Knobs tuning panels live in the browser",
+    ],
+    topics: ["arcade", "webgpu", "multiplayer", "games"],
+    stackLayer: "labs",
+  },
+  {
+    slug: "opencode-console",
+    name: "OpenCode Console & Go",
+    tagline: "Anomaly's AI inference gateway (1Q+ tokens/mo), $10/mo flat-rate OpenCode Go subscriptions & enterprise SSO/SCIM.",
+    description:
+      "OpenCode Console is Anomaly's cloud platform for pay-as-you-go inference across 30+ providers, flat-rate OpenCode Go model subscriptions ($10/mo Go, $40/mo Go Plus, $20/seat Go Teams), and enterprise team governance with Okta/Entra/Google SSO, SCIM, budgets, and usage policies.",
+    category: "Flagship",
+    status: "flagship",
+    featured: true,
+    stars: 0,
+    forks: 0,
+    language: "TypeScript",
+    license: null,
+    latestRelease: "Live",
+    pushedAt: "2026-12-20T10:00:00Z",
+    createdAt: "2026-10-10T00:00:00Z",
+    homepage: "https://opencode.ai/console",
+    githubUrl: null,
+    xUrl: "https://x.com/fanjie/status/2128576826515607970",
+    builders: [
+      { handle: "fanjie", name: "Frank Wang" },
+      { handle: "thdxr", name: "Dax Raad" },
+      { handle: "jayair", name: "Jay V" },
+      { handle: "alan__rice", name: "Alan Rice" },
+    ],
+    wordmark: null,
+    logo: assetExists("/assets/logos/opencode.png"),
+    heroImage: assetExists("/assets/products/opencode-console.png"),
+    gallery: [
+      assetExists("/assets/products/opencode-console.png"),
+      assetExists("/assets/demos/opencode-go.jpg"),
+    ].filter(Boolean) as string[],
+    video: null,
+    highlights: [
+      "Serves 1 quadrillion+ tokens/month across frontier and fast open-weight models",
+      "OpenCode Go flat-rate subscriptions ($10/mo) surpassed 500,000+ subscribers with giftable passes",
+      "Enterprise workspace controls with Okta/Entra/Google SSO, SCIM, reservations, and LiteLLM integration",
+    ],
+    topics: ["opencode", "inference", "go", "enterprise", "gateway"],
+    stackLayer: "flagship",
+  },
+  {
+    slug: "opencode-data",
+    name: "OpenCode Data",
+    tagline: "Public real-time AI model usage rankings, trillion-token volumes, cache ratios & cost analytics across OpenCode.",
+    description:
+      "OpenCode Data is Anomaly's public analytics dashboard tracking which AI models developers actually use inside OpenCode. Updated hourly, it publishes live model leaderboards, trillion-token volumes, session costs, cache ratios, market share, and regional breakdowns.",
+    category: "Dev & Infra",
+    status: "active",
+    stars: 0,
+    forks: 0,
+    language: "TypeScript",
+    license: null,
+    latestRelease: "Live",
+    pushedAt: "2026-12-20T09:00:00Z",
+    createdAt: "2026-11-26T00:00:00Z",
+    homepage: "https://opencode.ai/data",
+    githubUrl: null,
+    xUrl: "https://x.com/opencode/status/2127442480757080548",
+    builders: [
+      { handle: "opencode", name: "OpenCode" },
+      { handle: "anomalyco", name: "Anomaly" },
+    ],
+    wordmark: null,
+    logo: assetExists("/assets/logos/opencode.png"),
+    heroImage: assetExists("/assets/products/opencode-data.jpg"),
+    gallery: [assetExists("/assets/products/opencode-data.jpg")].filter(Boolean) as string[],
+    video: null,
+    highlights: [
+      "Tracks live developer LLM usage at trillion-token scale updated hourly",
+      "Publishes open model leaderboards, cache hit ratios, token costs, and market share",
+      "One of OpenCode's four official core platform surfaces on opencode.ai",
+    ],
+    topics: ["opencode", "analytics", "models", "leaderboard"],
+    stackLayer: "infra",
+  },
+  {
+    slug: "opencode-ai",
+    name: "@opencode/ai",
+    tagline: "Unified multi-provider AI SDK across 38 language & media providers in TypeScript and Rust, plus Vercel AI SDK provider.",
+    description:
+      "@opencode/ai (npm) and opencode-ai (Cargo) provide one unified API to invoke language and media models and run tool-calling agent loops across 38 providers, paired with @opencode/ai-sdk-provider for Vercel AI SDK with per-response cost metadata.",
+    category: "Core Stack",
+    status: "new",
+    stars: 0,
+    forks: 0,
+    language: "TypeScript",
+    license: "MIT",
+    latestRelease: null,
+    pushedAt: "2026-12-09T15:59:53Z",
+    createdAt: "2026-12-08T13:41:50Z",
+    homepage: "https://opencode.ai/ai",
+    githubUrl: "https://github.com/anomalyco/opencode-ai-sdk-provider",
+    xUrl: null,
+    builders: [
+      { handle: "thdxr", name: "Dax Raad" },
+      { handle: "opencode", name: "OpenCode" },
+    ],
+    wordmark: null,
+    logo: assetExists("/assets/logos/opencode.png"),
+    heroImage: assetExists("/assets/products/opencode-sdk.webp"),
+    gallery: [assetExists("/assets/products/opencode-sdk.webp")].filter(Boolean) as string[],
+    video: null,
+    highlights: [
+      "Ships as both npm `@opencode/ai` and Cargo crate `opencode-ai` across 38 model providers",
+      "Built-in `ai.loop()` agent runner with typed tools and media model support",
+      "Companion `anomalyco/opencode-ai-sdk-provider` integrates OpenCode & Go directly with Vercel AI SDK",
+    ],
+    topics: ["opencode", "ai-sdk", "sdk", "typescript", "rust"],
+    stackLayer: "runtime",
+  },
+  {
+    slug: "opentui-index",
+    name: "OpenTUI Package Index",
+    tagline: "Official package directory and community registry powering opentui.com/packages.",
+    description:
+      "The official OpenTUI package index maintained under @anomalyco, cataloging terminal UI components, renderers, math/motion libraries, and plugins built on OpenTUI.",
+    category: "Core Stack",
+    status: "active",
+    stars: 26,
+    forks: 13,
+    language: "MDX",
+    license: null,
+    latestRelease: null,
+    pushedAt: "2026-12-20T02:23:09Z",
+    createdAt: "2026-08-14T13:32:29Z",
+    homepage: "https://opentui.com/packages",
+    githubUrl: "https://github.com/anomalyco/opentui-index",
+    xUrl: null,
+    builders: [
+      { handle: "anomalyco", name: "Anomaly" },
+      { handle: "simonklee", name: "Simon Klee" },
+    ],
+    wordmark: null,
+    logo: assetExists("/assets/logos/opentui.svg"),
+    heroImage: assetExists("/assets/products/opentui.png"),
+    gallery: [assetExists("/assets/products/opentui.png")].filter(Boolean) as string[],
+    video: null,
+    highlights: [
+      "Official @anomalyco registry powering opentui.com/packages",
+      "Continuously updated with community and first-party OpenTUI components",
+    ],
+    topics: ["opentui", "registry", "tui"],
+    stackLayer: "ui",
+  },
+  {
+    slug: "blood-gpu",
+    name: "blood-gpu",
+    tagline: "Real-time WebGPU graphics & shader library written for Anomaly's Blood systems language.",
+    description:
+      "A real-time GPU rendering pipeline for Blood built by Gianmarco Simone (@Gsimone) and integrated into Blood Motion by Ryan Vogel (@ryanvogel), powering interactive games like Parabox and agent-rendered CGI launch films.",
+    category: "Systems & Blood",
+    status: "new",
+    stars: 0,
+    forks: 0,
+    language: "Blood",
+    license: null,
+    latestRelease: "Internal Preview",
+    pushedAt: "2026-12-17T00:00:00Z",
+    createdAt: "2026-12-14T00:00:00Z",
+    homepage: "https://blood-lang.org",
+    githubUrl: null,
+    xUrl: "https://x.com/ryanvogel/status/2132655630506680821",
+    builders: [
+      { handle: "Gsimone", name: "gsimone" },
+      { handle: "ryanvogel", name: "Ryan Vogel" },
+    ],
+    wordmark: null,
+    logo: assetExists("/assets/logos/blood.svg"),
+    heroImage: assetExists("/assets/demos/parabox.jpg"),
+    gallery: [assetExists("/assets/demos/parabox.jpg")].filter(Boolean) as string[],
+    video: null,
+    highlights: [
+      "Real-time WebGPU rendering and custom shader support natively inside Blood",
+      "Integrated into Blood Motion for VFX/launch videos and powers the Parabox puzzle demo",
+    ],
+    topics: ["blood", "webgpu", "graphics", "shaders"],
+    stackLayer: "foundation",
+  },
+  {
+    slug: "bpm",
+    name: "bpm",
+    tagline: "Interactive terminal process manager (sort, filter, navigate & signal) written in pure safe Blood via anomalyco/homebrew-tap.",
+    description:
+      "Shipped as prebuilt MIT-licensed binaries at anoma.ly/release/bpm via Anomaly's official Homebrew tap, bpm provides a fast interactive terminal process manager you can sort, filter, move through, and signal in pure safe Blood.",
+    category: "Systems & Blood",
+    status: "new",
+    stars: 0,
+    forks: 0,
+    language: "Blood",
+    license: "MIT",
+    latestRelease: "v0.1.3",
+    pushedAt: "2026-12-16T00:00:00Z",
+    createdAt: "2026-12-16T00:00:00Z",
+    homepage: "https://blood-lang.org",
+    githubUrl: "https://github.com/anomalyco/homebrew-tap/blob/master/bpm.rb",
+    xUrl: "https://x.com/kitlangton",
+    builders: [
+      { handle: "kitlangton", name: "Kit Langton" },
+      { handle: "anomalyco", name: "Anomaly" },
+    ],
+    wordmark: null,
+    logo: assetExists("/assets/logos/blood.svg"),
+    heroImage: assetExists("/assets/products/blood.png"),
+    gallery: [assetExists("/assets/products/blood.png")].filter(Boolean) as string[],
+    video: null,
+    highlights: [
+      "bpm v0.1.3: interactive safe-Blood process list for sorting, filtering, and signaling processes",
+      "Prebuilt MIT binaries hosted on anoma.ly/release/bpm for macOS arm64 & Linux arm64/x64",
+      "Distributed directly via `brew install anomalyco/tap/bpm`",
+    ],
+    topics: ["blood", "cli", "homebrew", "systems"],
+    stackLayer: "foundation",
   },
 ];
 
@@ -1068,9 +1397,17 @@ products.sort((a, b) => {
 const SLUG_KEYWORDS: Array<[string, RegExp]> = [
   ["darkline", /\bdarkline\b/i],
   ["baku", /\bbaku\b/i],
+  ["bpsx", /\bbpsx\b|psx\.kitlangton/i],
+  ["blood-boy", /\b(blood\s*boy|bgba)\b|gba\.kitlangton/i],
+  ["blood-gpu", /\bblood[\s-]?gpu\b/i],
+  ["bpm", /\bbpm\b/i],
   ["blood-motion", /\bblood[\s-]?motion\b/i],
-  ["blood-cli-suite", /\b(bgrep|bdu|bfd|bawk|bjq)\b/i],
+  ["blood-cli-suite", /\b(bgrep|bdu|bfd|bawk|bjq|blood-tools|bcsv|bdiff|bsort|btoml)\b/i],
   ["blood", /\bblood\b/i],
+  ["anomaly-arcade", /\b(anomaly arcade|getaway|tank you very much|mechline|battle golf)\b/i],
+  ["opencode-data", /\bopencode\.ai\/data\b|\bopencode data\b/i],
+  ["opencode-console", /\bopencode\s+(console|go|api)\b/i],
+  ["opencode-ai", /@opencode\/ai|opencode-ai-sdk-provider/i],
   ["tear", /\btear\b/i],
   ["psychoscript", /\b(psychoscript|normalscript|codemode)\b/i],
   ["openmono", /\bopenmono\b/i],
@@ -1109,17 +1446,20 @@ const SLUG_KEYWORDS: Array<[string, RegExp]> = [
 ];
 
 function inferProductSlug(productName: string, summary: string): string | null {
-  const hay = `${productName} ${summary}`;
   for (const [slug, rx] of SLUG_KEYWORDS) {
-    if (rx.test(hay)) return slug;
+    if (rx.test(productName)) return slug;
+  }
+  for (const [slug, rx] of SLUG_KEYWORDS) {
+    if (rx.test(summary)) return slug;
   }
   return null;
 }
 
 const productBySlug = new Map(products.map((p) => [p.slug, p]));
 
-// Collect ALL X accounts & dispatches across the 3 X worker JSONs
+// Collect ALL X accounts & dispatches across the X worker JSONs
 const allXAccounts: any[] = [
+  ...(dec20Data.accounts || []),
   ...(foundersData.accounts || []),
   ...(labsData.accounts || []),
   ...(engData.accounts || []),
@@ -1350,12 +1690,12 @@ for (const [handle, info] of Object.entries(CURATED_BUILDERS)) {
     githubLogin: ghLogin,
     name: info.name,
     role: info.role,
-    bio: xAcct?.bio || ghProfile?.bio || info.role,
+    bio: info.bioOverride || xAcct?.bio || ghProfile?.bio || info.role,
     avatar,
     followers,
     website: xAcct?.website || ghProfile?.blog || null,
     location: xAcct?.location || null,
-    xUrl: `https://x.com/${handle}`,
+    xUrl: `https://x.com/${info.xHandleOverride || handle}`,
     githubUrl: ghLogin ? `https://github.com/${ghLogin}` : handle === "anomalyco" ? "https://github.com/anomalyco" : null,
     productSlugs: ownedProducts,
     postCount,
@@ -1518,16 +1858,16 @@ const stackLayers: StackLayer[] = [
     id: "flagship",
     index: "01",
     name: "Flagship Coding Platform",
-    subtitle: "OpenCode · Desktop (Rune) · Terminal · Mobile · Go · Console",
+    subtitle: "OpenCode · Console & Go · Desktop (Rune) · Mobile · Drive",
     description:
-      "The center of gravity: 234k+ star open-source coding agent driving 56T+ daily tokens across native desktop, terminal, mobile, and multi-harness Console.",
-    productSlugs: ["opencode", "opencode-mobile", "opencode-console-cli", "opencode-drive", "opencode-plugin-lane"],
+      "The center of gravity: 234k+ star open-source coding agent driving 1Q+ monthly tokens across native desktop, terminal, mobile, OpenCode Go subscriptions, and multi-harness Console.",
+    productSlugs: ["opencode", "opencode-console", "opencode-mobile", "opencode-console-cli", "opencode-drive", "opencode-plugin-lane"],
   },
   {
     id: "apps",
     index: "02",
     name: "Native Apps & Agent-First Software",
-    subtitle: "Darkline · Hex · Baku · Nightmail · Crypt · IsoCast · Spaceman · Hokum · Clip · Flicks · Graft",
+    subtitle: "Darkline · Hex · Baku · Blood Motion · Nightmail · Crypt · IsoCast · Spaceman · Graft",
     description:
       "Why Anomaly feels impossible to keep up with: once they built Rune, Blood, and Psychoscript, their team started replacing legacy bloated desktop software (Adobe PDF, OBS, Plex, GitHub Desktop, Email, Dictation, Blender scripting) at warp speed.",
     productSlugs: ["darkline", "hex", "baku", "blood-motion", "nightmail", "crypt", "isocast", "spaceman", "hokum", "clip", "flicks", "graft", "grim", "bellhop", "radiant", "furiten"],
@@ -1536,37 +1876,37 @@ const stackLayers: StackLayer[] = [
     id: "ui",
     index: "03",
     name: "UI, Terminal & Typography Engines",
-    subtitle: "Rune · OpenTUI · OpenMono · Ghostty Web · Anomaly Rune UI · Knobs · Justice",
+    subtitle: "Rune · OpenTUI · OpenTUI Index · OpenMono · Ghostty Web · Knobs · Justice",
     description:
-      "Zero-Electron native rendering across GPU, CPU, terminal, and web — paired with Anomaly's own 90-style monospace typeface OpenMono.",
-    productSlugs: ["rune", "opentui", "openmono", "ghostty-web", "anomaly-rune-ui", "knobs", "justice"],
+      "Zero-Electron native rendering across GPU, CPU, terminal, and web — paired with Anomaly's own 90-style monospace typeface OpenMono and official OpenTUI package registry.",
+    productSlugs: ["rune", "opentui", "opentui-index", "openmono", "ghostty-web", "anomaly-rune-ui", "knobs", "justice"],
   },
   {
     id: "runtime",
     index: "04",
     name: "Agent Runtimes, Tools & Verification",
-    subtitle: "Psychoscript · Tear · Browse · models.dev · Strobe · Terminal Control · Phonecall",
+    subtitle: "Psychoscript · Tear · @opencode/ai · Browse · models.dev · Strobe · Terminal Control · Phonecall",
     description:
-      "How Anomaly makes agents reliable in the real world: resumable sandboxed JS (Psychoscript), deterministic fault-injection testing (Tear), real-browser MCP (Browse), profiling (Strobe), and live model specs (models.dev).",
-    productSlugs: ["psychoscript", "tear", "browse", "models.dev", "strobe", "terminal-control", "phonecall"],
+      "How Anomaly makes agents reliable in the real world: resumable sandboxed JS (Psychoscript), deterministic fault-injection testing (Tear), unified 38-provider SDK (@opencode/ai), real-browser MCP (Browse), profiling (Strobe), and live model specs (models.dev).",
+    productSlugs: ["psychoscript", "tear", "opencode-ai", "browse", "models.dev", "strobe", "terminal-control", "phonecall"],
   },
   {
     id: "foundation",
     index: "05",
     name: "Blood Language & Systems Foundation",
-    subtitle: "Blood · Blood CLI · bpack · Casket · Thorn · Deadbolt · Rift · Wrath",
+    subtitle: "Blood · blood-gpu · Blood CLI · bpm · bpack · Casket · Thorn · Deadbolt · Rift · Wrath",
     description:
-      "Anomaly's boldest vertical bet: a safe, zero-unsafe systems programming language with typed algebraic effects & a self-hosting compiler — already powering rootless Docker builds (bpack), sandboxing (Casket), and package management (Thorn).",
-    productSlugs: ["blood", "blood-cli-suite", "bpack", "casket", "thorn", "deadbolt", "rift", "wrath"],
+      "Anomaly's boldest vertical bet: a safe, zero-unsafe systems programming language with typed algebraic effects & a self-hosting compiler — already powering GPU rendering (blood-gpu), process & CLI tools (bpm, bgrep, blood-tools), rootless Docker builds (bpack), sandboxing (Casket), and package management (Thorn).",
+    productSlugs: ["blood", "blood-gpu", "blood-cli-suite", "bpm", "bpack", "casket", "thorn", "deadbolt", "rift", "wrath"],
   },
   {
     id: "infra",
     index: "06",
-    name: "Cloud, Auth & Labs / Arcade",
-    subtitle: "SST · OpenAuth · OpenTunnel · Thermite · Torpedo · Rebase · BLACKOUT · Antarctica",
+    name: "Cloud, Analytics & Labs / Arcade",
+    subtitle: "SST · OpenAuth · OpenCode Data · Anomaly Arcade · bpsx · Blood Boy · Rebase · Antarctica",
     description:
-      "From SST & OpenAuth cloud primitives to wild Labs & Entertainment bets like Rebase live trivia, BLACKOUT WebGPU stealth shooter, TextJS console apps, and biking Antarctica.",
-    productSlugs: ["sst", "openauth", "opentunnel", "thermite", "torpedo", "jobmail", "rebase", "antarctica", "blackout", "textjs", "parabox", "bank", "fiend", "bon-voyage"],
+      "From SST, OpenAuth, and live trillion-token analytics (OpenCode Data) to wild Labs & Arcade bets like pure-Blood PS1/GBA emulators (bpsx, Blood Boy), Anomaly Arcade's 8 multiplayer games, Rebase live trivia, and biking Antarctica.",
+    productSlugs: ["sst", "openauth", "opencode-data", "opentunnel", "thermite", "torpedo", "jobmail", "anomaly-arcade", "bpsx", "blood-boy", "blackout", "rebase", "antarctica", "textjs", "parabox", "bank", "fiend", "bon-voyage"],
   },
 ];
 
