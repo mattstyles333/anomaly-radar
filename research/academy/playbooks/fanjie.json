@@ -1,0 +1,32 @@
+{
+  "handle": "fanjie",
+  "name": "Frank Wang",
+  "oneLine": "Two lessons from Frank’s public posts on the cost of AI subscriptions and how to divide work between models.",
+  "principles": [
+    {
+      "id": "price-the-gap",
+      "claim": "For a $10 plan offering $100 of AI use, separate subsidies from spare capacity and cheaper ways to run models.",
+      "quote": "inference providers have spotty capacity, manage a pool of cheap inferences",
+      "topic": "product",
+      "whenThen": "When pricing a generous allowance, estimate what you save by switching providers or running models more efficiently. How much must you still cover?",
+      "sources": [
+        { "url": "https://x.com/fanjie/status/2128576826515607970", "title": "Frank on how $10 for $100 works", "date": "2026-12-03", "kind": "x" }
+      ]
+    },
+    {
+      "id": "split-model-roles",
+      "claim": "Choose one AI model to divide up a job and another to do the pieces.",
+      "quote": "using kk3.1 to orchestrate + dsv4.1 for sub-agent will get you pretty far",
+      "topic": "agents",
+      "whenThen": "When a task splits into several jobs, try Frank’s pairing: Kimi K3.1 to coordinate and DeepSeek V4.1 for the individual jobs.",
+      "sources": [
+        { "url": "https://x.com/fanjie/status/2125474357522620544", "title": "Frank on pairing a lead model with sub-agents", "date": "2026-11-25", "kind": "x" }
+      ]
+    }
+  ],
+  "antiPatterns": [
+    "Assuming the entire gap between the subscription price and the advertised allowance comes out of the seller’s pocket."
+  ],
+  "tryThis": "Pick a report you need this week. Have one model split it into independent questions, give each to a second model and return the answers to the first for assembly.",
+  "updatedAt": "2026-12-20"
+}

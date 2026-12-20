@@ -1,0 +1,54 @@
+{
+  "handle": "jayair",
+  "name": "Jay V",
+  "oneLine": "Give customers room to grow, customise and even leave. Share the maintenance work that competitors have in common.",
+  "principles": [
+    {
+      "id": "three-stages",
+      "claim": "Design advanced features for three stages: skip them, switch them on, then make them your own.",
+      "quote": "You can start with the simplest setup, without using a Router. Then grow to adding it. And eventually customize it. All through code.",
+      "topic": "design",
+      "whenThen": "When adding a powerful option, walk through how a beginner skips it, a growing team adds it and an expert changes its behaviour.",
+      "sources": [
+        { "url": "https://sst.dev/blog/frontends-are-hard/", "title": "Jay · Frontends are hard", "date": "2025-05-02", "kind": "blog" }
+      ]
+    },
+    {
+      "id": "share-upkeep",
+      "claim": "Publish the part every rival has to keep updating so competitors can maintain it together.",
+      "quote": "Now providers like Cloudflare, and even Netlify and Vercel, can contribute to the project and help keep it up to date.",
+      "topic": "product",
+      "whenThen": "When every provider must adapt to the same outside changes, separate that work from your service and invite rivals to maintain it with you.",
+      "sources": [
+        { "url": "https://sst.dev/blog/frontends-are-hard/", "title": "Jay · Why SST opened up its adapters", "date": "2025-05-02", "kind": "blog" },
+        { "url": "https://sst.dev/blog/opennext-community/", "title": "Jay · Cloudflare and Netlify join OpenNext", "date": "2024-09-24", "kind": "blog" }
+      ]
+    },
+    {
+      "id": "design-for-departure",
+      "claim": "Choose foundations that customers can keep using if your company disappears.",
+      "quote": "We chose this architecture because we did not want you to be locked in to us in case something happened.",
+      "topic": "product",
+      "whenThen": "When choosing what to build on, ask what customers could still run on their own if you stopped supporting the product tomorrow.",
+      "sources": [
+        { "url": "https://sst.dev/blog/moving-away-from-cdk/", "title": "Jay · Moving away from CDK", "date": "2024-01-29", "kind": "blog" }
+      ]
+    },
+    {
+      "id": "outgrow-the-meter",
+      "claim": "Change what you bill for when customers can use a whole new part of the product without being counted.",
+      "quote": "So a Lambda specific metric doesn’t really make sense anymore. We think the number of active resources will be more representative of your usage.",
+      "topic": "product",
+      "whenThen": "When a new service bypasses the old billing unit, look for something customers use across both services and compare the resulting bills.",
+      "sources": [
+        { "url": "https://sst.dev/blog/console-pricing-update/", "title": "Jay · Console pricing update", "date": "2025-01-23", "kind": "blog" }
+      ]
+    }
+  ],
+  "antiPatterns": [
+    "Making first-time users configure an option they may never need.",
+    "Billing a broader product solely by use of its original feature."
+  ],
+  "tryThis": "Take one advanced setting this week. Show how to finish a first job without it, add it to that same job and then replace its default behaviour. Mark any step that forces a restart.",
+  "updatedAt": "2026-12-20"
+}
