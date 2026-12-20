@@ -142,7 +142,7 @@ export function TeamPage({ dataset }: TeamPageProps) {
     <div className="animate-view-enter mx-auto max-w-[1380px] px-5 sm:px-8">
       <section className="border-b border-white/[0.12] pt-12 pb-8">
         <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
-          <h1 className="anomaly-display text-4xl sm:text-6xl text-white">
+          <h1 className="anomaly-display text-balance text-4xl sm:text-6xl text-white">
             The builders, ranked by what they ship.
           </h1>
           <div className="max-w-sm space-y-2 text-[13px] leading-relaxed text-white/48 md:text-right">
@@ -177,7 +177,7 @@ export function TeamPage({ dataset }: TeamPageProps) {
                   <tr>
                     <th className="pr-2">#</th>
                     <th>Name</th>
-                    <th className="w-1/2 py-2">
+                    <th className="w-1/2 py-2 text-left">
                       {components.map((key, i) => (
                         <span key={key} className="inline-block whitespace-nowrap">
                           {i > 0 && " · "}<span className={`inline-block h-2 w-2 ${shades[key]}`} /> {i ? key : "PRs"}
@@ -192,7 +192,7 @@ export function TeamPage({ dataset }: TeamPageProps) {
                     const s = byHandle.get(handle);
                     return s && (
                       <tr key={handle} className="border-t border-(--rule)">
-                        <td>{s.rank}</td>
+                        <td className="pr-2">{s.rank}</td>
                         <th scope="row" className="py-1 pr-2 font-normal text-(--ink)">{name}</th>
                         <td>
                           <div className="flex h-1.5">
