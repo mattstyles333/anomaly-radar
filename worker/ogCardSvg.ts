@@ -18,7 +18,7 @@ export interface BuilderCardInput {
 }
 
 export interface PageCardInput {
-  page: "index" | "graph" | "feed" | "team" | "media" | "stack";
+  page: "index" | "graph" | "signal" | "playbook" | "feed" | "team" | "media" | "stack";
   catalog: WorkerCatalog;
 }
 
@@ -284,6 +284,18 @@ export function renderPageOgSvg(input: PageCardInput): string {
       title: "Builder × Project Graph.",
       subtitle: `Explore how ${catalog.stats.buildersCount} builders collaborate across ${catalog.stats.indexedProducts} releases and 6 architectural layers.`,
       route: "/GRAPH",
+    },
+    signal: {
+      eyebrow: "ANOMALY ACADEMY",
+      title: "Signal",
+      subtitle: "What changed that matters, across every Anomaly product",
+      route: "/SIGNAL",
+    },
+    playbook: {
+      eyebrow: "ANOMALY ACADEMY",
+      title: "Playbook",
+      subtitle: "How Anomaly's builders think, in their own words",
+      route: "/PLAYBOOK",
     },
     feed: {
       eyebrow: "CHRONOLOGICAL DISPATCHES",

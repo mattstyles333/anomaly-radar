@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "cf dev",
-    "build": "tsc -b && cf build",
+    "compile-academy": "bun run scripts/compile-academy.ts",
+    "build": "bun run compile-academy && tsc -b && cf build",
     "preview": "vite preview",
     "compile-data": "bun run scripts/compile-data.ts",
     "generate-og": "bun run scripts/generate-og.ts",

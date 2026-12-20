@@ -15,6 +15,8 @@ const GROUPS: Array<{
     title: "Jump to view",
     items: [
       { keys: ["g", "i"], label: "Index" },
+      { keys: ["g", "n"], label: "Signal" },
+      { keys: ["g", "p"], label: "Playbook" },
       { keys: ["g", "f"], label: "Field log" },
       { keys: ["g", "t"], label: "Builders" },
       { keys: ["g", "m"], label: "Films & stills" },
