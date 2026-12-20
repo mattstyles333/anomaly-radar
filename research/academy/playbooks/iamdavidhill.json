@@ -11,10 +11,22 @@
       "whenThen": "When designing icons for a fixed grid, leave out shapes that need a neighbour’s space to be legible.",
       "sources": [
         {
-          "url": "https://raw.githubusercontent.com/anomalyco/openmono/HEAD/README.md",
+          "url": "https://raw.githubusercontent.com/anomalyco/openmono/3e81b217cd/README.md",
           "title": "OpenMono: Ligatures and OpenMono Nerd",
           "kind": "docs",
           "date": null
+        },
+        {
+          "url": "https://github.com/anomalyco/openmono/commit/3e81b217cd",
+          "title": "David Hill’s original release and documentation",
+          "date": null,
+          "kind": "github"
+        },
+        {
+          "url": "https://github.com/anomalyco/openmono/pull/19",
+          "title": "Hill on fitting symbols to a terminal grid",
+          "date": null,
+          "kind": "github"
         }
       ]
     },
@@ -26,10 +38,22 @@
       "whenThen": "When two combinations mean different things, give each a visible difference or leave the original marks alone.",
       "sources": [
         {
-          "url": "https://raw.githubusercontent.com/anomalyco/openmono/HEAD/README.md",
+          "url": "https://raw.githubusercontent.com/anomalyco/openmono/3e81b217cd/README.md",
           "title": "OpenMono: Ligatures and OpenMono Nerd",
           "kind": "docs",
           "date": null
+        },
+        {
+          "url": "https://github.com/anomalyco/openmono/commit/3e81b217cd",
+          "title": "David Hill’s original release and documentation",
+          "date": null,
+          "kind": "github"
+        },
+        {
+          "url": "https://github.com/anomalyco/openmono/pull/5",
+          "title": "Hill on distinguishing a ballot mark from the letter X",
+          "date": null,
+          "kind": "github"
         }
       ]
     }

@@ -1,7 +1,7 @@
 {
   "handle": "jlongster",
   "name": "James Long",
-  "oneLine": "Long writes rough drafts, keeps data close to the reader and makes elusive bugs small enough to replay.",
+  "oneLine": "Long writes rough drafts, keeps data close to the reader and deliberately trips up his own checks.",
   "principles": [
     {
       "id": "rough-draft",
@@ -34,32 +34,44 @@
       ]
     },
     {
-      "id": "shuffle",
-      "claim": "Shuffle real user actions thousands of ways and check what must stay true after every move.",
-      "quote": "You describe the actions a user or client can take, and tear runs them in thousands of orders against the real code, checking your invariants after every step.",
+      "id": "overlap",
+      "claim": "If two people can act at once, let them collide even in the very first trial.",
+      "quote": "A test that runs one call at a time can't find the race you're most likely there for.",
       "topic": "quality",
-      "whenThen": "When two people can claim the same booking, vary who acts first and check after each move that at most one owns it.",
+      "whenThen": "When two people can claim the same booking, let their attempts overlap and check that only one succeeds.",
       "sources": [
         {
-          "url": "https://raw.githubusercontent.com/anomalyco/tear/HEAD/README.md",
-          "title": "Tear: What you get",
+          "url": "https://raw.githubusercontent.com/anomalyco/tear/1ab5c8bdaf/skills/tear/SKILL.md",
+          "title": "Tear: Work in passes",
           "kind": "docs",
           "date": null
+        },
+        {
+          "url": "https://github.com/anomalyco/tear/commit/1ab5c8bdaf",
+          "title": "James Long’s original release and documentation",
+          "date": null,
+          "kind": "github"
         }
       ]
     },
     {
-      "id": "shortest-replay",
-      "claim": "Before debugging a long run, find the shortest sequence that still breaks.",
-      "quote": "When something fails, tear cuts it down to the smallest input or the shortest sequence of steps that still fails, so you start debugging from something you can read.",
+      "id": "plant-a-bug",
+      "claim": "Plant a bug on purpose and replay the failure before trusting a new check.",
+      "quote": "Run it, plant a bug to prove it fails, replay the token, revert.",
       "topic": "quality",
-      "whenThen": "When a failure takes a hundred steps, replay it with chunks removed until every remaining step matters.",
+      "whenThen": "When a new check passes, deliberately break the rule, reproduce the failure and undo the break.",
       "sources": [
         {
-          "url": "https://raw.githubusercontent.com/anomalyco/tear/HEAD/README.md",
-          "title": "Tear: What you get",
+          "url": "https://raw.githubusercontent.com/anomalyco/tear/1ab5c8bdaf/skills/tear/SKILL.md",
+          "title": "Tear: Work in passes",
           "kind": "docs",
           "date": null
+        },
+        {
+          "url": "https://github.com/anomalyco/tear/commit/1ab5c8bdaf",
+          "title": "James Long’s original release and documentation",
+          "date": null,
+          "kind": "github"
         }
       ]
     }
@@ -68,6 +80,6 @@
     "Tidying a fragile draft by hand after every change.",
     "Replacing the app itself with a pretend version when trying to trip it up."
   ],
-  "tryThis": "Pick a shared list. Shuffle add, edit and delete between two people. Check after each move that a deleted item stays gone. If it comes back, shorten the replay.",
+  "tryThis": "In a throwaway booking app, let two people race for one seat. Temporarily allow a double booking, replay the failure, then restore the rule.",
   "updatedAt": "2026-12-20"
 }
