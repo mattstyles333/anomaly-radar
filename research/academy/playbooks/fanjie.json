@@ -1,42 +1,32 @@
 {
   "handle": "fanjie",
   "name": "Frank Wang",
-  "oneLine": "Ask what pays for a cheap model and who gets counted twice in a launch chart.",
+  "oneLine": "Two lessons from Frank’s public posts on the cost of AI subscriptions and how to divide work between models.",
   "principles": [
     {
       "id": "price-the-gap",
-      "claim": "A $10 plan with $100 of usage can mean a subsidy, spare capacity across providers or cheaper model runs.",
+      "claim": "For a $10 plan offering $100 of AI use, separate subsidies from spare capacity and cheaper ways to run models.",
       "quote": "inference providers have spotty capacity, manage a pool of cheap inferences",
       "topic": "product",
-      "whenThen": "When pricing a generous allowance, separate what you pay out of pocket from savings made by switching providers or running models more efficiently.",
-      "sources": [{"url":"https://x.com/fanjie/status/2128576826515607970","title":"Frank on how $10 for $100 works","date":null,"kind":"x"}]
+      "whenThen": "When pricing a generous allowance, estimate what you save by switching providers or running models more efficiently. How much must you still cover?",
+      "sources": [
+        { "url": "https://x.com/fanjie/status/2128576826515607970", "title": "Frank on how $10 for $100 works", "date": "2026-12-03", "kind": "x" }
+      ]
     },
     {
       "id": "split-model-roles",
-      "claim": "Choose the model that divides up the work separately from the models that do each part.",
+      "claim": "Choose one AI model to divide up a job and another to do the pieces.",
       "quote": "using kk3.1 to orchestrate + dsv4.1 for sub-agent will get you pretty far",
       "topic": "agents",
       "whenThen": "When a task splits into several jobs, try Frank’s pairing: Kimi K3.1 to coordinate and DeepSeek V4.1 for the individual jobs.",
-      "sources": [{"url":"https://x.com/fanjie/status/2125474357522620544","title":"Frank on pairing a lead model with sub-agents","date":null,"kind":"x"}]
-    },
-    {
-      "id": "count-returners-once",
-      "claim": "Adding weekly audiences turns a returning user into another first-time user.",
-      "quote": "This replaces the sum with an estimate built from the daily and weekly distinct counts the site already loads.",
-      "topic": "quality",
-      "whenThen": "When asked how many people tried a model since launch, account for return visits and call the result an estimate if you only have daily and weekly totals.",
-      "sources": [{"url":"https://github.com/anomalyco/opencode/pull/66553","title":"OpenCode #66553 · Estimating users since launch","date":"2026-11-26","kind":"github"}]
-    },
-    {
-      "id": "check-the-quiet-days",
-      "claim": "A handful of quiet days before launch made a new estimate silently revert to the old, inflated total.",
-      "quote": "Its data starts with days of 1, 0, 0, 0, 1 users before real usage begins.",
-      "topic": "quality",
-      "whenThen": "When a corrected chart still shows the old number, replay its first few days and check whether the calculation gave up and used the old sum.",
-      "sources": [{"url":"https://github.com/anomalyco/opencode/pull/66561","title":"OpenCode #66561 · LongCat’s sparse early access","date":"2026-11-26","kind":"github"}]
+      "sources": [
+        { "url": "https://x.com/fanjie/status/2125474357522620544", "title": "Frank on pairing a lead model with sub-agents", "date": "2026-11-25", "kind": "x" }
+      ]
     }
   ],
-  "antiPatterns": ["Adding weekly unique users to report an all-time audience.", "Letting a failed estimate quietly display the sum it was meant to replace."],
-  "tryThis": "Pick a launch chart this week. Trace someone who visited in two weeks, then replay the chart from its first nearly empty day. Does the label still fit?",
+  "antiPatterns": [
+    "Assuming the entire gap between the subscription price and the advertised allowance comes out of the seller’s pocket."
+  ],
+  "tryThis": "Pick a report you need this week. Have one model split it into independent questions, give each to a second model and return the answers to the first for assembly.",
   "updatedAt": "2026-12-20"
 }
