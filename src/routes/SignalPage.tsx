@@ -59,8 +59,8 @@ export function SignalPage() {
   return <div data-zoom className="mx-auto max-w-[1380px] touch-pan-x touch-pan-y px-5 sm:px-8">
     <header className="grid gap-3 py-8">
       <div className="anomaly-eyebrow">Signal{total ? ` · ${number(total)} changes · ${data.products.size} products · since ${index?.months.at(-1)?.month.slice(0, 4)}` : ""}</div>
-      <h1 className="anomaly-display text-4xl text-balance sm:text-6xl">What changed.</h1>
-      <p className="text-sm text-(--ink-secondary)">From major launches to individual changes. Choose how much to see.</p>
+      <h1 className="anomaly-display text-4xl text-balance sm:text-6xl">What changed that matters.</h1>
+      <p className="text-sm text-(--ink-secondary)">Every Anomaly launch, release and tease, sorted into four depths. Start with the highlights; go deeper when you want the detail.</p>
     </header>
     <Controls depth={depth} change={change} filters={{ product, who, q }} update={update} data={data} counts={counts} range={range} />
     <div className="grid gap-4 py-8 lg:grid-cols-[168px_minmax(0,1fr)] lg:gap-8 xl:grid-cols-[168px_minmax(0,1fr)_280px]">
