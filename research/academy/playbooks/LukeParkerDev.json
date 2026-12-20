@@ -1,0 +1,42 @@
+{
+  "handle": "LukeParkerDev",
+  "name": "Luke Parker",
+  "oneLine": "Trace what the browser pays for before the first interaction, including copies the compiler makes.",
+  "principles": [
+    {
+      "id": "saved-state-counts",
+      "claim": "A saved tab can be the first user of a feature.",
+      "quote": "Web users no longer download or compile two opt-in shell subsystems on first load when they are not active:",
+      "topic": "shipping",
+      "whenThen": "When deferring a feature until someone asks for it, count restoring saved work as a request too.",
+      "sources": [{"url":"https://github.com/anomalyco/opencode/pull/74083","title":"Loading speech and snoozed tabs on demand","kind":"github","date":null}]
+    },
+    {
+      "id": "web-only-detour",
+      "claim": "Let desktop call the same feature directly, even if the browser has to fetch it first.",
+      "quote": null,
+      "topic": "tools",
+      "whenThen": "When splitting a web download, check whether the installed app now waits for code it already has.",
+      "sources": [{"url":"https://github.com/anomalyco/opencode/pull/74083","title":"Direct calls in native and unsplit builds","kind":"github","date":null}]
+    },
+    {
+      "id": "count-compiled-copies",
+      "claim": "Count how many times shared code gets compiled, not just how many lines you wrote.",
+      "quote": null,
+      "topic": "tools",
+      "whenThen": "When a cache gets compiled separately for each kind of key, pull out the bookkeeping that never looks at a key.",
+      "sources": [{"url":"https://github.com/anomalyco/rune/pull/10797","title":"Sharing bookkeeping across Rune caches","kind":"github","date":null}]
+    },
+    {
+      "id": "follow-the-glyph",
+      "claim": "Before giving up on fast text layout, trace what the font already changed.",
+      "quote": null,
+      "topic": "quality",
+      "whenThen": "When brackets beside digits trigger slower layout, follow nested font rules to see which bracket shape reaches the next rule.",
+      "sources": [{"url":"https://github.com/anomalyco/rune/pull/10855","title":"Tracing Inter’s bracket substitutions","kind":"github","date":null}]
+    }
+  ],
+  "antiPatterns": ["Waiting for a click to wake a feature that already has saved work.", "Measuring code savings only in lines deleted."],
+  "tryThis": "Open the app with a clean profile, then with one snoozed tab. Compare the downloads and check that the tab still wakes on time.",
+  "updatedAt": "2026-12-20"
+}

@@ -1,0 +1,42 @@
+{
+  "handle": "kmdrfx",
+  "name": "Sebastian Herrlinger",
+  "oneLine": "Reopen the finished PDF to judge a write. Scroll back over the same pixels to judge a renderer.",
+  "principles": [
+    {
+      "id": "read-the-output",
+      "claim": "The form is filled only if the saved file gives the value back.",
+      "quote": "The CLI and MCP now report only what was written.",
+      "topic": "quality",
+      "whenThen": "When a form tool reports success, reopen its output and compare the fields with the values it claims to have written.",
+      "sources": [{"url":"https://github.com/anomalyco/darkline/pull/447","title":"Successful commands that produced empty forms","kind":"github","date":null}]
+    },
+    {
+      "id": "one-bad-script",
+      "claim": "A broken document script should get one named error, not another chance to break every field.",
+      "quote": null,
+      "topic": "quality",
+      "whenThen": "When a startup script fails, report which one failed and let the remaining field handlers run.",
+      "sources": [{"url":"https://github.com/anomalyco/darkline/pull/447","title":"Isolating failures in PDF startup scripts","kind":"github","date":null}]
+    },
+    {
+      "id": "price-the-zoom",
+      "claim": "Budget a zoomed page in screen tiles, not pages.",
+      "quote": "At high zoom a small input PDF still spans many device-pixel tiles.",
+      "topic": "design",
+      "whenThen": "When scrolling back uploads the same pixels twice, keep nearby tiles ready for reuse within a limit based on their actual screen size.",
+      "sources": [{"url":"https://github.com/anomalyco/darkline/pull/436","title":"Scrolling a short PDF at high zoom","kind":"github","date":null}]
+    },
+    {
+      "id": "warm-renderer",
+      "claim": "A changing liquid surface needn’t restart the whole renderer.",
+      "quote": "Keep the Cycles session alive.",
+      "topic": "tools",
+      "whenThen": "When rendering successive surfaces in the same scene, mark just the changing object for refresh between successful renders.",
+      "sources": [{"url":"https://github.com/anomalyco/baku/pull/365","title":"Streaming surfaces into a running Cycles session","kind":"github","date":null}]
+    }
+  ],
+  "antiPatterns": ["Counting requested field changes as completed writes.", "Assuming a one-page document is cheap to scroll."],
+  "tryThis": "Fill a scripted PDF twice, once with scripts disabled. Reopen both outputs and compare the saved fields against each run’s success report.",
+  "updatedAt": "2026-12-20"
+}

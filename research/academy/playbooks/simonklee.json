@@ -1,0 +1,42 @@
+{
+  "handle": "simonklee",
+  "name": "Simon Klee",
+  "oneLine": "Make a long session cheap to revisit and easy to read while the agent is still working.",
+  "principles": [
+    {
+      "id": "moving-window",
+      "claim": "Jumping to the start of a conversation shouldn’t mean keeping the entire journey in memory.",
+      "quote": "The store now keeps one contiguous window of pages per session.",
+      "topic": "tools",
+      "whenThen": "When someone scrolls through a long session, drop distant pages at boundaries the server can fetch again.",
+      "sources": [{"url":"https://github.com/anomalyco/opencode/pull/69168","title":"A moving window over native session history","kind":"github","date":null}]
+    },
+    {
+      "id": "weigh-history",
+      "claim": "A history limit measured in prompts says little about the cost of screenshots.",
+      "quote": "Prompt history and the stash kept every pasted image inline as base64.",
+      "topic": "tools",
+      "whenThen": "When screenshots dominate saved prompts, put the images on disk and keep references in history.",
+      "sources": [{"url":"https://github.com/anomalyco/opencode/pull/69123","title":"Storing prompt images separately","kind":"github","date":null}]
+    },
+    {
+      "id": "price-one-letter",
+      "claim": "Measure the cost of typing one letter after attaching a large image.",
+      "quote": "Typing with images attached deep-cloned every attachment on each key",
+      "topic": "quality",
+      "whenThen": "When typing gets slower after a paste, trace whether each edit copies attachments that haven’t changed.",
+      "sources": [{"url":"https://github.com/anomalyco/opencode/pull/69123","title":"Tracking attachment copies per keystroke","kind":"github","date":null}]
+    },
+    {
+      "id": "quiet-history",
+      "claim": "Keep the conversation in the transcript and put live work on one expandable line.",
+      "quote": null,
+      "topic": "design",
+      "whenThen": "When tool activity crowds out the answer, move it into a live status line that yields to questions and permission requests.",
+      "sources": [{"url":"https://github.com/anomalyco/opencode/pull/70924","title":"Quiet transcript and live work indicator","kind":"github","date":null}]
+    }
+  ],
+  "antiPatterns": ["Treating a prompt count as a memory budget.", "Leaving a permanent row in the conversation for every passing tool update."],
+  "tryThis": "Watch memory while typing the same sentence twice, first in an empty prompt and then with screenshots attached. Look for a jump on every key.",
+  "updatedAt": "2026-12-20"
+}

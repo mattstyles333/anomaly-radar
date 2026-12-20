@@ -1,0 +1,42 @@
+{
+  "handle": "rekram11",
+  "name": "Aiden Cline",
+  "oneLine": "Read a model catalogue as a set of promises about what a caller can choose, reach and pay.",
+  "principles": [
+    {
+      "id": "silence-or-none",
+      "claim": "A provider saying nothing about reasoning is different from offering no controls.",
+      "quote": null,
+      "topic": "agents",
+      "whenThen": "When reasoning is mandatory with no choices, remove the old choices. When the provider omits the subject, keep the curated ones.",
+      "sources": [{"url":"https://github.com/anomalyco/models.dev/pull/17298","title":"Empty versus missing reasoning options","kind":"github","date":null}]
+    },
+    {
+      "id": "withdraw-the-warning",
+      "claim": "An import should be able to take back its own retirement warning.",
+      "quote": null,
+      "topic": "quality",
+      "whenThen": "When a provider explicitly clears an expiry date, remove the automatic warning and its comment but leave hand-written beta labels alone.",
+      "sources": [{"url":"https://github.com/anomalyco/models.dev/pull/17298","title":"Reversing OpenRouter deprecations","kind":"github","date":null}]
+    },
+    {
+      "id": "check-the-route",
+      "claim": "A model can appear in a public list without a single route to run it.",
+      "quote": null,
+      "topic": "agents",
+      "whenThen": "When importing new models without an API key, check who can serve each one before adding it to the picker.",
+      "sources": [{"url":"https://github.com/anomalyco/models.dev/pull/17298","title":"Checking OpenRouter endpoints on public imports","kind":"github","date":null}]
+    },
+    {
+      "id": "date-the-discount",
+      "claim": "Give the discount an end date instead of scheduling a price rise back to normal.",
+      "quote": "Previously the promo price was the base, with a multiplier that raised it after the promotion ended.",
+      "topic": "product",
+      "whenThen": "When a provider runs a promotion, publish the standard price as the base and apply the discount only inside its date window.",
+      "sources": [{"url":"https://github.com/anomalyco/models.dev/pull/17168","title":"Databricks list prices and promotion windows","kind":"github","date":null}]
+    }
+  ],
+  "antiPatterns": ["Keeping an old effort slider after the provider makes reasoning fixed.", "Publishing a temporary offer as the list price."],
+  "tryThis": "Take one model with an effort selector. Import a record that omits reasoning, then one that mandates it without options. Check which import removes the selector.",
+  "updatedAt": "2026-12-20"
+}

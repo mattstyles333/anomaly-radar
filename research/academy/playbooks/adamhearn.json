@@ -1,0 +1,42 @@
+{
+  "handle": "adamhearn",
+  "name": "Adam Hearn",
+  "oneLine": "Spell out what a device report means before deciding what the system should remember.",
+  "principles": [
+    {
+      "id": "known-or-live",
+      "claim": "Remembering a device exists is different from knowing it’s online after a restart.",
+      "quote": "separate durable device inventory from per-launch liveness.",
+      "topic": "quality",
+      "whenThen": "When the service restarts, restore the device list but wait for each connection to claim its devices again.",
+      "sources": [{"url":"https://github.com/anomalyco/wrath/pull/108","title":"Persistent device records and fresh claims on launch","kind":"github","date":null}]
+    },
+    {
+      "id": "replace-the-total",
+      "claim": "A corrected daily energy total replaces the old reading. It isn’t more energy.",
+      "quote": "provider-reported, strictly unsigned home-local calendar-day totals that replace rather than add",
+      "topic": "product",
+      "whenThen": "When a supplier sends another total for the same local day, overwrite that day’s figure and keep interval readings separate.",
+      "sources": [{"url":"https://github.com/anomalyco/wrath/pull/120","title":"Daily totals versus interval readings in Wrath","kind":"github","date":null}]
+    },
+    {
+      "id": "one-rounding-rule",
+      "claim": "A lighting command and the lamp’s reply need the same rounding rule.",
+      "quote": null,
+      "topic": "quality",
+      "whenThen": "When two lighting integrations disagree by one step, check whether one cuts off fractions while the other rounds to the nearest value.",
+      "sources": [{"url":"https://github.com/anomalyco/wrath/pull/104","title":"Sharing the colour temperature conversion","kind":"github","date":null}]
+    },
+    {
+      "id": "receive-only",
+      "claim": "A plugin can listen to device messages without getting permission to send commands.",
+      "quote": null,
+      "topic": "tools",
+      "whenThen": "When a plugin only consumes sensor readings, give it a way to receive messages without exposing a way to publish them.",
+      "sources": [{"url":"https://github.com/anomalyco/wrath/pull/136","title":"Receive-only MQTT for single-file plugins","kind":"github","date":null}]
+    }
+  ],
+  "antiPatterns": ["Adding repeated daily totals together.", "Treating yesterday’s device inventory as proof of a live connection."],
+  "tryThis": "Replay a day’s energy total twice, then send a correction. Check that the day shows only the corrected figure, even after a restart.",
+  "updatedAt": "2026-12-20"
+}

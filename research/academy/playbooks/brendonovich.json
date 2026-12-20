@@ -1,0 +1,42 @@
+{
+  "handle": "brendonovich",
+  "name": "Brendan Allan",
+  "oneLine": "Keep the user’s target steady when the app starts listening, finishes loading or switches to touch.",
+  "principles": [
+    {
+      "id": "anchor-the-notice",
+      "claim": "A microphone notice belongs above the mic, where it won’t move the typing area.",
+      "quote": "Moves dictation preparation and failure UI out of the composer's below-toolbar row so the composer never changes height.",
+      "topic": "design",
+      "whenThen": "When dictation starts or fails, float the notice by the control that triggered it instead of inserting a row into the editor.",
+      "sources": [{"url":"https://github.com/anomalyco/opencode/pull/72014","title":"Dictation notices anchored above the microphone","kind":"github","date":null}]
+    },
+    {
+      "id": "last-tap-wins",
+      "claim": "The last tap chooses the file, even if the first file finishes loading last.",
+      "quote": "Add Open file to the expanded summary and select its requested Files tab immediately, without waiting for loading or allowing delayed responses to steal selection.",
+      "topic": "design",
+      "whenThen": "When someone opens a file from a change summary, select its tab immediately and let late replies fill content without changing selection.",
+      "sources": [{"url":"https://github.com/anomalyco/opencode/pull/46390","title":"Opening files from mobile change summaries","kind":"github","date":null}]
+    },
+    {
+      "id": "no-hover",
+      "claim": "A touch user needs to see the copy button before touching anything.",
+      "quote": null,
+      "topic": "design",
+      "whenThen": "When the device can’t hover, leave transcript actions visible while keeping keyboard and hover shortcuts on desktop.",
+      "sources": [{"url":"https://github.com/anomalyco/opencode/pull/46391","title":"Transcript controls on non-hover devices","kind":"github","date":null}]
+    },
+    {
+      "id": "shrink-the-hint",
+      "claim": "Shrink the placeholder separately so tapping into a compact field doesn’t zoom the page.",
+      "quote": "Keep touch input placeholders compact at 13px while actual entered text remains 16px to avoid iOS focus zoom.",
+      "topic": "design",
+      "whenThen": "When a hint feels too large on mobile, reduce the hint’s size and check the focused field on iOS.",
+      "sources": [{"url":"https://github.com/anomalyco/opencode/pull/46391","title":"Touch input sizing on iOS","kind":"github","date":null}]
+    }
+  ],
+  "antiPatterns": ["Letting network completion order pick the active tab.", "Hiding touch actions behind a mouse gesture."],
+  "tryThis": "Throttle the connection on a phone. Open a large file and immediately tap a small one. Watch which tab is selected when the large file finally arrives.",
+  "updatedAt": "2026-12-20"
+}
