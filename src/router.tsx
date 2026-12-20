@@ -4,6 +4,7 @@ import {
   createRootRoute,
   createRoute,
   createRouter,
+  lazyRouteComponent,
   Outlet,
   useNavigate,
   useRouter,
@@ -28,7 +29,6 @@ import {
   safeDecodeURIComponent,
 } from "./lib/productNavContext";
 import { itemParser } from "./lib/urlState";
-import { SignalPage } from "./routes/SignalPage";
 import { PlaybookPage } from "./routes/PlaybookPage";
 import { FeedPage } from "./routes/FeedPage";
 import { GraphPage } from "./routes/GraphPage";
@@ -62,7 +62,7 @@ function RootShell() {
     return m?.[1] ? safeDecodeURIComponent(m[1]) : null;
   }, [pathname]);
 
-  const effectiveSlug = selectedSlug || productQuerySlug || pathProductSlug;
+  const effectiveSlug = selectedSlug || (pathname === "/signal" ? null : productQuerySlug) || pathProductSlug;
   const pushedDrawerOriginRef = useRef<{
     index: number;
     pathname: string;
@@ -103,14 +103,14 @@ function RootShell() {
           pathname,
         };
         setProductParams(
-          { item: mode.slug, product: null },
+          { item: mode.slug, ...(pathname === "/signal" ? {} : { product: null }) },
           { history: "push", scroll: false },
         );
         return;
       }
 
       setProductParams(
-        { item: mode.slug, product: null },
+        { item: mode.slug, ...(pathname === "/signal" ? {} : { product: null }) },
         { history: "replace", scroll: false },
       );
     },
@@ -152,7 +152,7 @@ function RootShell() {
     }
 
     setProductParams(
-      { item: null, product: null },
+      { item: null, ...(pathname === "/signal" ? {} : { product: null }) },
       { history: "replace", scroll: false },
     );
   }, [pathProductSlug, pathname, router, navigate, setProductParams]);
@@ -416,7 +416,7 @@ const productDeepLinkRoute = createRoute({
 const signalRoute = createRoute({
   getParentRoute: () => rootRoute,
   path: "/signal",
-  component: SignalPage,
+  component: lazyRouteComponent(() => import("./routes/SignalPage"), "SignalPage"),
 });
 
 const playbookRoute = createRoute({
