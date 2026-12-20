@@ -53,7 +53,7 @@ describe("v1.1 live delta merge", () => {
           handle: "anomalyco",
           text: "Shipping phantom-probe today.",
           url: "https://x.com/anomalyco/status/999999999999",
-          createdAt: "2026-12-19T10:00:00.000Z",
+          createdAt: laterPush,
         },
       ],
       builderActivity: {},
@@ -122,12 +122,14 @@ describe("v1.1 Cmd+K facet shorthand & dispatch search", () => {
 });
 
 describe("v1.1 Constellation Graph model", () => {
-  test("builds 19 builders + 57 releases with finite coordinates & symmetric edges", () => {
+  test("builds all human builders + indexed releases with finite coordinates & symmetric edges", () => {
     const graph = buildConstellationGraph(dataset);
     const builders = graph.nodes.filter((n) => n.kind === "builder");
     const products = graph.nodes.filter((n) => n.kind === "product");
+    const expectedBuilders = dataset.builders.filter((b) => !b.isOrg).length;
 
-    expect(builders.length).toBe(19);
+    expect(builders.length).toBe(expectedBuilders);
+    expect(builders.length).toBeGreaterThanOrEqual(19);
     expect(products.length).toBe(dataset.products.length);
     expect(graph.edges.length).toBeGreaterThan(50);
     expect(graph.stackRings.length).toBe(6);
