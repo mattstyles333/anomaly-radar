@@ -28,12 +28,15 @@ function Principle({ item, number }: { item: PlaybookPrinciple; number: number }
       </div>
       <h2 className="anomaly-heading text-2xl lg:text-3xl">{item.claim}</h2>
       <div className="flex min-w-0 flex-col gap-4 md:col-start-2 lg:col-start-3">
-        {item.quote && (
-          <blockquote className="border-l border-white/60 pl-4 font-mono-tech text-sm leading-relaxed whitespace-pre-line text-white/70">
-            {item.quote}
-          </blockquote>
-        )}
         {item.whenThen && <p className="leading-relaxed">{formatRule(item.whenThen)}</p>}
+        {item.quote && (
+          <details>
+            <summary className="cursor-pointer py-3 text-sm text-white/70 hover:text-white">Original quote</summary>
+            <blockquote className="border-l border-white/60 pl-4 font-mono-tech text-sm leading-relaxed whitespace-pre-line text-white/70">
+              {item.quote}
+            </blockquote>
+          </details>
+        )}
         <div className="flex flex-wrap gap-2">
           {item.sources.map(source => {
             const Icon = icons[source.kind];
@@ -101,7 +104,7 @@ function Manual({ book, builder }: { book: Playbook; builder?: BuilderProfile })
   return (
     <article>
       <header className="grid items-end gap-6 pb-8 lg:grid-cols-[1fr_auto]">
-        <div className="flex flex-col gap-4">
+        <div className="flex flex-col gap-3">
           <div className="flex items-center gap-4">
             {builder && <img className="portrait-mono size-16 shrink-0 rounded-full sm:size-24" src={builder.avatar} alt="" />}
             <div>
@@ -109,14 +112,15 @@ function Manual({ book, builder }: { book: Playbook; builder?: BuilderProfile })
               {builder && <p className="mt-2 text-sm text-white/70">{builder.role}</p>}
             </div>
           </div>
+          <p className="max-w-3xl text-sm text-(--ink-secondary)">{book.oneLine}</p>
           {builder && (
             <div className="flex flex-wrap gap-x-6 font-mono-tech text-sm">
               <a className={quietLink} href={builder.xUrl}>X @{builder.handle} ↗</a>
               {builder.githubUrl && <a className={quietLink} href={builder.githubUrl}>GitHub ↗</a>}
-              <Link className={quietLink} to="/team" search={{ builder: builder.handle }}>Team card →</Link>
+              <Link className={quietLink} to="/team" search={{ builder: builder.handle }}>Team →</Link>
+              <Link className={quietLink} to="/signal" search={{ who: builder.handle }}>Signal →</Link>
             </div>
           )}
-          <p className="max-w-3xl text-xl text-balance text-white/80 sm:text-2xl">{book.oneLine}</p>
         </div>
         <div className="flex flex-wrap gap-2">
           <button className={`${control} bg-white text-black hover:bg-white/80`} onClick={() => download(markdown)}>
@@ -184,7 +188,7 @@ export function PlaybookPage({ handle }: { handle?: string }) {
 
   return (
     <div aria-busy={!data && !isError} className="animate-view-enter mx-auto max-w-[1380px] px-5 pt-8 pb-12 text-white [overflow-wrap:anywhere] aria-busy:min-h-screen sm:px-8">
-      <div className="anomaly-eyebrow mb-4 flex min-h-11 items-center gap-6 text-white/70">
+      <div className="anomaly-eyebrow mb-3 flex items-center gap-6">
         {directory ? <>Playbook {builders.length > 0 && <a className={quietLink} href="#builders">{builders.length} builders ↓</a>}</>
           : <Link className={quietLink} to="/playbook">← All playbooks</Link>}
       </div>

@@ -74,7 +74,7 @@ export function Controls({ depth, change, filters, update, data, counts, range }
     </div>
     <div className="flex min-h-11 items-center justify-between gap-2 border-t border-(--rule) px-3 text-[11px] text-(--ink-secondary) md:min-h-6">
       <span>{hints[hint ?? depth]}</span>
-      {range && <span className="hidden min-[420px]:block">Counts: {range}</span>}
+      {range && <span className="hidden min-[420px]:block">Totals for {range}</span>}
       <span className="hidden md:block">[ ] depth · j/k move · / search</span>
       <button className="h-11 min-w-11 underline md:hidden" onClick={() => sheet.current?.showModal()}>Filter{Object.values(filters).some(Boolean) && " •"}</button>
     </div>

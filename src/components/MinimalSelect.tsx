@@ -53,7 +53,7 @@ export function MinimalSelect({
     <div ref={rootRef} className="relative inline-block">
       <button
         type="button"
-        aria-label={ariaLabel}
+        aria-label={`${ariaLabel}: ${active?.label ?? value}`}
         aria-haspopup="listbox"
         aria-expanded={open}
         aria-controls={listboxId}
