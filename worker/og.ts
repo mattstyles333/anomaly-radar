@@ -11,7 +11,7 @@ import {
   type PageCardInput,
 } from "./ogCardSvg";
 
-const SITE_ORIGIN = "https://anomaly.minpeter.com";
+import { SITE_ORIGIN } from "../src/site";
 
 export interface ResolvedOgMeta {
   title: string;
@@ -132,7 +132,7 @@ export function resolveOgMeta(
       .join(" · ");
 
     return {
-      title: `${product.name} — ANOMALY INDEX`,
+      title: `${product.name} — Anomaly Academy`,
       description: cleanSingleLine(
         `${product.tagline}${extras ? ` (${extras})` : ""}`,
       ),
@@ -148,7 +148,7 @@ export function resolveOgMeta(
     const builder = findBuilder(builderParam);
     if (builder) {
       return {
-        title: `${builder.name} (@${builder.handle}) — ANOMALY INDEX`,
+        title: `${builder.name} (@${builder.handle}) — Anomaly Academy`,
         description: cleanSingleLine(
           `${builder.role} · ${builder.productSlugs.length} indexed works across Anomaly. ${builder.bio}`,
         ).slice(0, 220),
@@ -166,37 +166,37 @@ export function resolveOgMeta(
   > = {
     "/graph": {
       page: "graph",
-      title: "Constellation Graph — ANOMALY INDEX",
+      title: "Constellation Graph — Anomaly Academy",
       description: `Interactive builder × project constellation exploring ${workerCatalog.stats.buildersCount} builders across ${workerCatalog.stats.indexedProducts} Anomaly releases.`,
     },
     "/signal": {
       page: "signal",
-      title: "Signal — ANOMALY INDEX",
+      title: "Signal — Anomaly Academy",
       description: "What changed that matters, across every Anomaly product",
     },
     "/playbook": {
       page: "playbook",
-      title: "Playbook — ANOMALY INDEX",
+      title: "Playbook — Anomaly Academy",
       description: "How Anomaly's builders think, in their own words",
     },
     "/feed": {
       page: "feed",
-      title: "Field Log — ANOMALY INDEX",
+      title: "Field Log — Anomaly Academy",
       description: `${workerCatalog.stats.dispatchesCount} chronological release dispatches, launch films, and engineering notes from @anomalyco and its builders.`,
     },
     "/team": {
       page: "team",
-      title: "Builders — ANOMALY INDEX",
+      title: "Builders — Anomaly Academy",
       description: `Directory of ${workerCatalog.stats.buildersCount} founders, systems engineers, and designers shipping across Anomaly and OpenCode.`,
     },
     "/media": {
       page: "media",
-      title: "Films & Stills — ANOMALY INDEX",
+      title: "Films & Stills — Anomaly Academy",
       description: `${workerCatalog.stats.videosCount} launch films and ${workerCatalog.stats.localAssetsCount} curated visual assets from Anomaly.`,
     },
     "/stack": {
       page: "stack",
-      title: "The Anomaly Stack — ANOMALY INDEX",
+      title: "The Anomaly Stack — Anomaly Academy",
       description:
         "Blood, Psychoscript, Tear, Rune, OpenTUI, OpenMono, and OpenCode — one vertical stack replacing legacy software.",
     },
@@ -215,7 +215,7 @@ export function resolveOgMeta(
 
   // 4. Default Index
   return {
-    title: "ANOMALY INDEX — Everything @anomalyco is Shipping",
+    title: "Anomaly Academy — Everything @anomalyco is Shipping",
     description: `Live field index of ${workerCatalog.stats.indexedProducts} products, ${workerCatalog.stats.buildersCount} builders, and ${workerCatalog.stats.dispatchesCount} dispatches shipped by Anomaly (@anomalyco).`,
     image: `${SITE_ORIGIN}/og/page/index.png`,
     url: `${SITE_ORIGIN}/`,

@@ -120,12 +120,12 @@ function baseFrame(topRightLabel: string, inner: string): string {
   <!-- Header bar -->
   <line x1="72" y1="104" x2="1128" y2="104" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
   <rect x="72" y="66" width="12" height="12" fill="#ffffff"/>
-  <text x="96" y="77" fill="#fafafa" font-family="${MONO_FONT}" font-size="14" font-weight="700" letter-spacing="2.4">ANOMALY INDEX</text>
+  <text x="96" y="77" fill="#fafafa" font-family="${MONO_FONT}" font-size="14" font-weight="700" letter-spacing="2.4">Anomaly Academy</text>
   <text x="1128" y="77" text-anchor="end" fill="#ffffff" fill-opacity="0.48" font-family="${MONO_FONT}" font-size="13" letter-spacing="1.8">${escapeXml(topRightLabel)}</text>
   ${inner}
   <!-- Footer bar -->
   <line x1="72" y1="528" x2="1128" y2="528" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
-  <text x="72" y="566" fill="#ffffff" fill-opacity="0.42" font-family="${MONO_FONT}" font-size="14" letter-spacing="0.8">anomaly.minpeter.com</text>
+  <text x="72" y="566" fill="#ffffff" fill-opacity="0.42" font-family="${MONO_FONT}" font-size="14" letter-spacing="0.8">${SITE_HOST}</text>
   <text x="1128" y="566" text-anchor="end" fill="#ffffff" fill-opacity="0.34" font-family="${MONO_FONT}" font-size="13" letter-spacing="1.2">LIVE FIELD ARCHIVE · @ANOMALYCO</text>
 </svg>`;
 }
@@ -392,3 +392,4 @@ export function renderPageOgSvg(input: PageCardInput): string {
 
   return baseFrame(`ROUTE · ${info.route}`, inner);
 }
+import { SITE_HOST } from "../src/site";

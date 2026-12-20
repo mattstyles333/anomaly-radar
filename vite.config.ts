@@ -2,9 +2,16 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import { cloudflare } from "@cloudflare/vite-plugin";
+import { SITE_ORIGIN } from "./src/site";
 
 export default defineConfig({
-  plugins: [react(), tailwindcss(), cloudflare()],
+  plugins: [
+    react(), tailwindcss(), cloudflare(),
+    {
+      name: "academy-origin",
+      transformIndexHtml: (html) => html.replaceAll("__SITE_ORIGIN__", SITE_ORIGIN),
+    },
+  ],
   server: {
     port: 5173,
   },

@@ -29,7 +29,7 @@ interface GithubRepoApi {
 async function ghFetch<T>(url: string): Promise<T | null> {
   const headers: Record<string, string> = {
     Accept: "application/vnd.github+json",
-    "User-Agent": "anomaly-radar-sync/1.1 (+https://anomaly.minpeter.com)",
+    "User-Agent": `anomaly-academy-sync/1.1 (+${SITE_ORIGIN})`,
     "X-GitHub-Api-Version": "2022-11-28",
   };
   if (TOKEN) headers.Authorization = `Bearer ${TOKEN}`;
@@ -199,3 +199,4 @@ main().catch((err) => {
   console.error("[sync] Fatal error:", err);
   process.exit(1);
 });
+import { SITE_ORIGIN } from "../src/site";
