@@ -414,7 +414,7 @@ export function IndexPage({
         }
       } else if (e.key === "Enter" && activeProduct) {
         const activeTag = document.activeElement?.tagName;
-        if (activeTag !== "A" && activeTag !== "BUTTON") {
+        if (activeTag !== "A" && activeTag !== "BUTTON" && activeTag !== "SUMMARY") {
           e.preventDefault();
           openProduct(activeProduct.slug);
         }
