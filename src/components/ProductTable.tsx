@@ -13,6 +13,7 @@ import type { BuilderProfile, ProductItem } from "../data/types";
 import { formatNumber, formatReleaseTag, formatShortDate } from "../lib/format";
 
 interface ProductTableProps {
+  ranked: boolean;
   products: ProductItem[];
   builderMap: Map<string, BuilderProfile>;
   onSelect: (slug: string) => void;
@@ -21,6 +22,7 @@ interface ProductTableProps {
 const columnHelper = createColumnHelper<ProductItem>();
 
 export function ProductTable({
+  ranked,
   products,
   builderMap,
   onSelect,
@@ -39,6 +41,11 @@ export function ProductTable({
             <div className="min-w-[240px]">
               <div className="flex items-center gap-2.5">
                 <ProductBrandTitle product={p} size="sm" active eager />
+                {ranked && p.academyRank != null && (
+                  <span className="font-mono-tech text-xs text-[var(--ink-secondary)]">
+                    #{p.academyRank}
+                  </span>
+                )}
                 {p.video && (
                   <span className="font-mono-tech text-[10px] uppercase tracking-[0.06em] text-white/35">
                     Film
@@ -123,13 +130,14 @@ export function ProductTable({
         ),
       }),
     ],
-    [builderMap],
+    [builderMap, ranked],
   );
 
   const table = useReactTable({
     data: products,
     columns,
-    state: { sorting },
+    enableSorting: !ranked,
+    state: { sorting: ranked ? [] : sorting },
     onSortingChange: setSorting,
     getCoreRowModel: getCoreRowModel(),
     getSortedRowModel: getSortedRowModel(),
