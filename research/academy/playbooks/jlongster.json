@@ -1,0 +1,42 @@
+{
+  "handle": "jlongster",
+  "name": "James Long",
+  "oneLine": "Keep the work in view: share the draft, exercise the real program and know what actually finished.",
+  "principles": [
+    {
+      "id": "one-system-to-maintain",
+      "claim": "For a large app, try running the real code under controlled conditions before modelling it all twice.",
+      "quote": "you'll never have to keep 2 systems in sync",
+      "topic": "quality",
+      "whenThen": "When a separate description of the app keeps falling behind, try Tear to replay the same sequence of events against the app itself.",
+      "sources": [{"url":"https://x.com/jlongster/status/2134006485415866524","title":"Tear and deterministic simulation","kind":"x","date":null},{"url":"https://raw.githubusercontent.com/anomalyco/tear/HEAD/README.md","title":"Tear guide","kind":"github","date":null}]
+    },
+    {
+      "id": "prove-the-restart",
+      "claim": "A test that requests a restart may never restart anything.",
+      "quote": "the host was never respawned, the server kept its old transcript",
+      "topic": "quality",
+      "whenThen": "When testing recovery, check that the old process actually died and the replacement took over before comparing their records.",
+      "sources": [{"url":"https://github.com/anomalyco/tear/pull/241","title":"Tear: the missing restart in a two-host chat","kind":"github","date":null}]
+    },
+    {
+      "id": "wait-for-jobs",
+      "claim": "An agent needs to tell a job that will finish from a server meant to stay up.",
+      "quote": "subagents are smarter about when they report back, and wait for background work to finish.",
+      "topic": "agents",
+      "whenThen": "When an agent starts a preview server and a build, have it wait for the build but leave the server running when it reports back.",
+      "sources": [{"url":"https://x.com/jlongster/status/2133640717981385197","title":"When OpenCode subagents report back","kind":"x","date":null}]
+    },
+    {
+      "id": "share-the-draft",
+      "claim": "Give people and agents a shared draft so feedback can arrive while the work is happening.",
+      "quote": "introducing Grim: a place to think with your agents",
+      "topic": "agents",
+      "whenThen": "When an agent is writing a long note, open the same Markdown file in Grim and steer the draft before it finishes.",
+      "sources": [{"url":"https://x.com/jlongster/status/2116574586045428063","title":"Introducing Grim","kind":"x","date":null},{"url":"https://raw.githubusercontent.com/anomalyco/grim/HEAD/README.md","title":"Grim: writing together","kind":"github","date":null}]
+    }
+  ],
+  "antiPatterns": ["Waiting for a preview server to exit before handing back work.", "Counting a restart request as proof of recovery."],
+  "tryThis": "Open a shared note with an agent. Change one assumption halfway through its draft and check whether the conclusion changes too.",
+  "updatedAt": "2026-12-20"
+}

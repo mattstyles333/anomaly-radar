@@ -1,0 +1,42 @@
+{
+  "handle": "adamdotdev",
+  "name": "Adam Elmore",
+  "oneLine": "Make the first interaction cheap, even when the rest of the system is doing expensive work.",
+  "principles": [
+    {
+      "id": "first-word-free",
+      "claim": "Show the start of an answer immediately. Group the rest into batches.",
+      "quote": "The first text or reasoning delta of every block waited out the 100ms batch timer before it was published.",
+      "topic": "design",
+      "whenThen": "When a reply arrives in pieces, show the first piece straight away and start the timer for grouping later pieces only then.",
+      "sources": [{"url":"https://github.com/anomalyco/opencode/pull/72486","title":"OpenCode: publish the first piece without waiting","kind":"github","date":null}]
+    },
+    {
+      "id": "leave-idle-work-asleep",
+      "claim": "Don't wake an idle workspace to ask a question only a running one can answer.",
+      "quote": "Pending permissions only exist in a live location's memory, so an empty list is correct when it isn't live.",
+      "topic": "tools",
+      "whenThen": "When listing requests for approval across agents, return an empty list for inactive workspaces instead of starting their plugins.",
+      "sources": [{"url":"https://github.com/anomalyco/opencode/pull/72908","title":"OpenCode: listing pending permissions","kind":"github","date":null}]
+    },
+    {
+      "id": "local-by-default",
+      "claim": "Let people open local work before they connect a shared account.",
+      "quote": "Artifacts leave experimental.",
+      "topic": "product",
+      "whenThen": "When adding shared documents, keep a local way to use the same tools and let connected users open team documents by name or link.",
+      "sources": [{"url":"https://github.com/anomalyco/opencode/pull/72503","title":"OpenCode: local and Console artifacts","kind":"github","date":null}]
+    },
+    {
+      "id": "stress-the-console",
+      "claim": "Find out what a humble logging tool can display by putting a whole application inside it.",
+      "quote": "I rebuilt OpenCode to run inside browser devtools with console.log statements!",
+      "topic": "tools",
+      "whenThen": "When exploring what the browser console can do, try rendering a working app there using only log messages.",
+      "sources": [{"url":"https://x.com/adamdotdev/status/2117348728046846376","title":"OpenCode inside browser developer tools","kind":"x","date":null}]
+    }
+  ],
+  "antiPatterns": ["Making the first word wait for a full batch.", "Starting every idle workspace just to draw an approval list."],
+  "tryThis": "Time the first visible word of a streamed reply. Let it skip the batch timer, keep later updates grouped and compare the wait.",
+  "updatedAt": "2026-12-20"
+}

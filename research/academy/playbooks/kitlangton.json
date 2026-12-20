@@ -1,0 +1,42 @@
+{
+  "handle": "kitlangton",
+  "name": "Kit Langton",
+  "oneLine": "Give the same tool several ways in: a person can pick a screen, an agent can fix a vocabulary, a test can swap a service.",
+  "principles": [
+    {
+      "id": "teach-from-misses",
+      "claim": "Give a dictation agent both the history of mistakes and the means to correct them.",
+      "quote": "Read my recent Hex dictation history, find the words it keeps mishearing, and add them to my vocabulary.",
+      "topic": "agents",
+      "whenThen": "When a name keeps coming out wrong, have the agent find recurring misses in past dictation and add the right spelling to the dictionary.",
+      "sources": [{"url":"https://x.com/kitlangton/status/2130938000846807366","title":"A prompt for Hex","kind":"x","date":null}]
+    },
+    {
+      "id": "swap-the-flags",
+      "claim": "Keep the real pricing rules in a test. Swap out the service that tells them which offers are on.",
+      "quote": "Recall that pricingLayer depends on FeatureFlags.",
+      "topic": "quality",
+      "whenThen": "When a price depends on a switch, give the pricing code a private set of switches you can flip without touching the live ones.",
+      "sources": [{"url":"https://kitlangton.com/posts/effect-services/","title":"Effect and the Near Inexpressible Majesty of Layers","kind":"blog","date":"2026-01-29"}]
+    },
+    {
+      "id": "pause-the-judge",
+      "claim": "Pause the layout checker for the same animations that pause window placement.",
+      "quote": "Spaceman already held off tiling during those animations, and now its arrangement journal pauses alongside it.",
+      "topic": "quality",
+      "whenThen": "When the desktop shrinks windows into thumbnails, wait for them to settle before reporting a misplaced window.",
+      "sources": [{"url":"https://github.com/anomalyco/spaceman/pull/983","title":"Spaceman: false alarms in Mission Control","kind":"github","date":null}]
+    },
+    {
+      "id": "bridge-the-picker-gap",
+      "claim": "A missing button can hide a working feature. Give people the shortcut while the picker catches up.",
+      "quote": "The engine already supports 3+ monitors in 0.3.3 via Option+Shift+Tab",
+      "topic": "shipping",
+      "whenThen": "When someone can't assign a third screen in settings, show the keys that work today and tell them where the picker will go.",
+      "sources": [{"url":"https://x.com/kitlangton/status/2124985443691499543","title":"Assigning a third display in Spaceman","kind":"x","date":null}]
+    }
+  ],
+  "antiPatterns": ["Reporting a window as misplaced while the desktop is still moving.", "Making a pricing check depend on today's live settings."],
+  "tryThis": "Pick a recurring dictation mistake. Ask Hex to find earlier examples, update the vocabulary and dictate the same sentence again.",
+  "updatedAt": "2026-12-20"
+}

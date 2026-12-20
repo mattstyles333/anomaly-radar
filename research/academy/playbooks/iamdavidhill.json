@@ -1,0 +1,42 @@
+{
+  "handle": "iamdavidhill",
+  "name": "David Hill",
+  "oneLine": "Judge a letter where it lives: on a pixel row, inside a terminal cell or under a held key.",
+  "principles": [
+    {
+      "id": "follow-the-corner",
+      "claim": "A digit that floats by a pixel can need a different corner, not a shift of the whole shape.",
+      "quote": "Now the corner sits on the line and the stroke arrives level, so the hinter treats it as an edge.",
+      "topic": "design",
+      "whenThen": "When a 6 sits high, inspect how the screen rounds its open stroke to pixels. Adjust the tip and check again across sizes and weights.",
+      "sources": [{"url":"https://github.com/anomalyco/openmono/pull/21","title":"OpenMono: getting 6 and 9 onto the lines","kind":"github","date":null}]
+    },
+    {
+      "id": "respect-the-cell",
+      "claim": "An arrow can have room to stretch in an editor and still collide with its neighbour in a terminal.",
+      "quote": "A terminal gives each of them one cell, so they overlap the next character.",
+      "topic": "design",
+      "whenThen": "When symbols overlap, compare the same row in the editor and terminal. Use the one-cell OpenMono Nerd version in the terminal.",
+      "sources": [{"url":"https://github.com/anomalyco/openmono/pull/19","title":"Why terminal symbols overlap","kind":"github","date":null}]
+    },
+    {
+      "id": "give-ink-a-clock",
+      "claim": "Make the rhythm of typing part of the typeface.",
+      "quote": "holding keys creates drips",
+      "topic": "design",
+      "whenThen": "When simulating wet ink, let a held key drip, a pause refill the pen and backspace smear the mark.",
+      "sources": [{"url":"https://x.com/iamdavidhill/status/2132612539468955715","title":"A generative typeface in Blood","kind":"x","date":null}]
+    },
+    {
+      "id": "copy-the-mark",
+      "claim": "Put a paste-ready logo on the logo itself.",
+      "quote": "The logo menu (right-click the OpenCode logo in the nav) now copies a logo's SVG markup to the clipboard instead of downloading the file.",
+      "topic": "product",
+      "whenThen": "When someone needs one mark for a layout, let them right-click it and copy the artwork. Keep a download for the full brand kit.",
+      "sources": [{"url":"https://github.com/anomalyco/opencode/pull/69234","title":"OpenCode: copy SVGs from the logo menu","kind":"github","date":null}]
+    }
+  ],
+  "antiPatterns": ["Assuming a wide editor symbol fits a terminal cell.", "Forcing a file download for a single logo."],
+  "tryThis": "Set 069→0 in your editor and terminal. Step through small text sizes and mark the first size where a digit floats or the arrow touches its neighbour.",
+  "updatedAt": "2026-12-20"
+}
