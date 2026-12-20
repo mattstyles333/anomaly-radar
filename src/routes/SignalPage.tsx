@@ -1,4 +1,6 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { useAnchorScroll } from "../components/signal/zoom";
+import { Coming } from "../components/signal/Coming";
 import { parseAsInteger, parseAsString, useQueryStates } from "nuqs";
 import { useSignalIndex } from "../data/academyQuery";
 import { useAnomalyDataset } from "../data/anomalyQuery";
@@ -12,10 +14,6 @@ const parsers = {
   who: parseAsString.withDefault(""),
   q: parseAsString.withDefault(""),
 };
-
-function useAnchorScroll(_depth: number) {
-  // s5b: capture the centre event before changing depth, restore it after layout.
-}
 
 function useVisibleMonths(months: Month[]) {
   const [visible, setVisible] = useState<Month[]>([]);
@@ -40,10 +38,7 @@ export function SignalPage() {
   const { data: index, isError, refetch } = useSignalIndex();
   const [{ depth: raw, product, who, q }, update] = useQueryStates(parsers);
   const depth = raw >= 0 && raw <= 3 ? raw : 1;
-  useAnchorScroll(depth);
-  const change = useCallback((next: number) => {
-    if (next >= 0 && next <= 3) void update({ depth: next });
-  }, [update]);
+  const { change, pinned } = useAnchorScroll(depth, update);
   const matches = useMemo(() => matcher({ product, who, q }, data), [product, who, q, data]);
   const filter = [product, who, q.trim()].filter(Boolean).join(" · ");
   const timeline = useMemo(() => (index?.months ?? []).map(month => ({
@@ -60,23 +55,23 @@ export function SignalPage() {
     {filter && <button className="min-h-11 underline" onClick={() => void update({ product: "", who: "", q: "" })}>Clear filters</button>}
   </div>, [filter, change, depth, update]);
   const total = index?.months.reduce((sum, m) => m.counts.reduce((s, n) => s + n, sum), 0);
-  return <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
+  return <div data-zoom className="mx-auto max-w-[1380px] touch-pan-x touch-pan-y px-5 sm:px-8">
     <header className="grid gap-3 py-8">
       <div className="anomaly-eyebrow">Signal{total ? ` · ${number(total)} changes · ${data.products.size} products · since ${index?.months.at(-1)?.month.slice(0, 4)}` : ""}</div>
       <h1 className="anomaly-display text-4xl text-balance sm:text-[56px]">What changed that matters.</h1>
       <p className="text-sm text-(--ink-secondary)">Every Anomaly launch, release and tease, sorted into four depths. Start with the highlights; go deeper when you want the detail.</p>
     </header>
     <Controls depth={depth} change={change} filters={{ product, who, q }} update={update} data={data} counts={counts} range={range} />
-    <div className="grid gap-8 py-8 lg:grid-cols-[168px_minmax(0,1fr)]">
-      <MonthList months={months} active={visible[0]?.month} />
-      <div className="min-w-0">
+    <div className="grid gap-4 py-8 lg:grid-cols-[168px_minmax(0,1fr)] lg:gap-8 xl:grid-cols-[168px_minmax(0,1fr)_280px]">
+      <MonthList months={months} visible={visible} depth={depth} />
+      <Coming events={index?.events} matches={matches} data={data} />
+      <div className="min-w-0 lg:col-start-2 xl:row-start-1">
         {isError ? <p role="alert">Couldn't load the Signal index. <button className="min-h-11 underline" onClick={() => void refetch()}>Retry</button></p>
           : !index ? <p role="status">Loading Signal…</p>
           : !timeline.length ? empty
           : timeline.map(({ month, events }) => <TimelineMonth key={month.month} month={month} index={events}
-              data={data} matches={matches} depth={depth} empty={empty} />)}
+              pinned={month.month === pinned} data={data} matches={matches} depth={depth} empty={empty} />)}
       </div>
-      {/* s5b: teased lane */}
     </div>
     {index && <p className="font-mono-tech border-t border-(--rule) py-8 text-xs text-(--ink-secondary)">
       Sources: GitHub releases, the opencode.ai changelog and posts on X. Updated {new Date(index.generatedAt).toLocaleString("en-GB", {

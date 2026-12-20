@@ -72,13 +72,13 @@ export function Controls({ depth, change, filters, update, data, counts, range }
         <span className="text-xl max-[420px]:sr-only">{number(counts[i] ?? 0)}</span>
       </button>)}
     </div>
-    <div className="flex items-center justify-between gap-2 border-t border-(--rule) px-3 text-[11px] text-(--ink-secondary)">
+    <div className="flex min-h-11 items-center justify-between gap-2 border-t border-(--rule) px-3 text-[11px] text-(--ink-secondary) md:min-h-6">
       <span>{hints[hint ?? depth]}</span>
       {range && <span className="hidden min-[420px]:block">Counts: {range}</span>}
       <span className="hidden md:block">[ ] depth · j/k move · / search</span>
       <button className="h-11 min-w-11 underline md:hidden" onClick={() => sheet.current?.showModal()}>Filter{Object.values(filters).some(Boolean) && " •"}</button>
     </div>
-    <div ref={desktop} className="hidden items-center gap-6 px-3 md:flex">{fields}</div>
+    <div ref={desktop} className="hidden min-h-11 items-center gap-6 px-3 md:flex">{fields}</div>
     <dialog ref={sheet} aria-label="Filter Signal" className="fixed inset-x-0 top-auto bottom-0 w-full max-w-full bg-(--surface-plate) p-5 text-white backdrop:bg-black/75">
       <div className="grid gap-3 text-sm">{fields}
         <button className="h-11 underline" onClick={() => sheet.current?.close()}>Done</button>

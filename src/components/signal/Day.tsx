@@ -41,7 +41,7 @@ export function Day({ day, data }: { day: ReturnType<typeof group>[number]; data
     {day.lines[0].event.tier > 1 && <time className="font-mono-tech block py-2 text-xs uppercase">{date}</time>}
     {day.lines.map(({ event: e, level }) => {
       if (e.tier === 3 && ++dense > 40 && !expanded) return null;
-      return <a key={e.id} data-signal={e.id} href={e.url} target="_blank" rel="noreferrer" title={e.title}
+      return <a key={e.id} data-signal={e.id} data-parent={e.parentId} href={e.url} target="_blank" rel="noreferrer" title={e.title}
         className={`ledger-row block scroll-mt-64 wrap-anywhere focus:bg-(--surface-plate) ${level ? "ml-6 border-l border-(--rule-subtle) pl-3" : ""}`}>
         {e.tier === 0 ? <div className="border-y border-(--rule) bg-(--surface-plate) p-8">
           <div className="anomaly-eyebrow">Era · {date} {day.date.slice(0, 4)}</div>
