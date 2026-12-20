@@ -10,9 +10,10 @@ interface Props {
   update: (values: Partial<Filters>) => void;
   data: Catalog;
   counts: number[];
+  range: string;
 }
 
-export function Controls({ depth, change, filters, update, data, counts }: Props) {
+export function Controls({ depth, change, filters, update, data, counts, range }: Props) {
   const sheet = useRef<HTMLDialogElement>(null);
   const desktop = useRef<HTMLDivElement>(null);
   const [hint, setHint] = useState<number>();
@@ -73,6 +74,7 @@ export function Controls({ depth, change, filters, update, data, counts }: Props
     </div>
     <div className="flex items-center justify-between gap-2 border-t border-(--rule) px-3 text-[11px] text-(--ink-secondary)">
       <span>{hints[hint ?? depth]}</span>
+      {range && <span className="hidden min-[420px]:block">Counts: {range}</span>}
       <span className="hidden md:block">[ ] depth · j/k move · / search</span>
       <button className="h-11 min-w-11 underline md:hidden" onClick={() => sheet.current?.showModal()}>Filter{Object.values(filters).some(Boolean) && " •"}</button>
     </div>

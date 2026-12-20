@@ -52,6 +52,7 @@ export function SignalPage() {
     (depth >= 2 && month.counts.slice(2, depth + 1).some(Boolean))), [index, matches, depth]);
   const months = useMemo(() => timeline.map(t => t.month), [timeline]);
   const visible = useVisibleMonths(months);
+  const range = visible.length > 1 ? `${visible.at(-1)?.month} – ${visible[0].month}` : visible[0]?.month ?? "";
   const counts = [0, 1, 2, 3].map(i => visible.reduce((sum, m) => sum + m.counts[i], 0));
   const empty = useMemo(() => <div className="space-x-4 wrap-anywhere">
     <p>{filter ? `Nothing at this depth for “${filter}”.` : "Nothing at this depth."}</p>
@@ -62,10 +63,10 @@ export function SignalPage() {
   return <div className="mx-auto max-w-[1380px] px-5 sm:px-8">
     <header className="grid gap-3 py-8">
       <div className="anomaly-eyebrow">Signal{total ? ` · ${number(total)} changes · ${data.products.size} products · since ${index?.months.at(-1)?.month.slice(0, 4)}` : ""}</div>
-      <h1 className="anomaly-display text-4xl sm:text-[56px]">What changed that matters.</h1>
+      <h1 className="anomaly-display text-4xl text-balance sm:text-[56px]">What changed that matters.</h1>
       <p className="text-sm text-(--ink-secondary)">Every Anomaly launch, release and tease, sorted into four depths. Start with the highlights; go deeper when you want the detail.</p>
     </header>
-    <Controls depth={depth} change={change} filters={{ product, who, q }} update={update} data={data} counts={counts} />
+    <Controls depth={depth} change={change} filters={{ product, who, q }} update={update} data={data} counts={counts} range={range} />
     <div className="grid gap-8 py-8 lg:grid-cols-[168px_minmax(0,1fr)]">
       <MonthList months={months} active={visible[0]?.month} />
       <div className="min-w-0">

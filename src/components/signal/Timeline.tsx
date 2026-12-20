@@ -56,7 +56,7 @@ export const TimelineMonth = memo(function TimelineMonth({ month: { month, count
     style={deep && (!near || query.isLoading) ? { height: estimate } : undefined}>
     <header className="mb-4 border-b border-(--rule) pb-4">
       <h2 className="anomaly-display text-[28px] sm:text-[40px]">{name}</h2>
-      <p className="font-mono-tech mt-2 text-xs leading-5 text-(--ink-secondary)">
+      <p className="font-mono-tech mt-2 text-xs leading-5 text-balance text-(--ink-secondary)">
         {counts.map((n, i) => `${number(n)} ${n === 1 && i < 2 ? labels[i].slice(0, -1) : labels[i]}`.toLowerCase()).join(" · ")}
       </p>
     </header>
