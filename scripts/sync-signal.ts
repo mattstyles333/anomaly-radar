@@ -3,6 +3,7 @@ import type { AnomalyDataset } from "../src/data/types";
 import { githubRepos, repositories, type Repo } from "./signal/sources/githubRepos";
 import { githubReleases, type Release } from "./signal/sources/githubReleases";
 import { xDispatches } from "./signal/sources/xDispatches";
+import { opencodeChangelog } from "./signal/sources/opencodeChangelog";
 import { snapshot } from "./signal/write";
 
 const dataset: AnomalyDataset = await Bun.file("src/data/generated.json").json();
@@ -45,10 +46,12 @@ await Promise.all(Array.from({ length: 4 }, async () => {
 const handles = new Map<string, string>();
 for (const builder of dataset.builders)
   if (builder.githubLogin) handles.set(builder.githubLogin.toLowerCase(), builder.handle);
-const events = xDispatches(dataset.dispatches);
+const { events, covered } = await opencodeChangelog(cache, process.argv.includes("--refresh"));
+events.push(...xDispatches(dataset.dispatches));
 for (const [name, product] of products) {
   const { repo, releases } = inputs.get(name)!;
-  events.push(...githubRepos(repo, product), ...githubReleases(repo, product, releases, handles));
+  const remaining = name === "opencode" ? releases.filter(r => !covered.has(r.tag_name)) : releases;
+  events.push(...githubRepos(repo, product), ...githubReleases(repo, product, remaining, handles));
 }
 const curation = await Bun.file("research/academy/curation.json").json();
 const { index, chunks } = snapshot(events, dataset.products, curation, dataset.generatedAt);

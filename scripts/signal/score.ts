@@ -36,7 +36,7 @@ export function scoreSignal(e: SignalEvent, ctx: Context): SignalTier {
   if (e.kind === "era") return 0;
   if (e.source === "github-repo") return core ? 0 : 1;
   if (e.source === "x") return e.kind === "post" ? 2 : 1;
-  if (e.kind !== "release") return e.tier;
+  if (e.source === "opencode-changelog" || e.kind !== "release") return e.tier;
   if (core && e.status === "shipped") {
     if (/@v?[1-9]\d*\.0\.0$/.test(e.id)) return 0;
     if (/@v?[1-9]\d*\.\d+\.0$/.test(e.id) || ctx.weeklyMinor.has(e.id)) return 1;
