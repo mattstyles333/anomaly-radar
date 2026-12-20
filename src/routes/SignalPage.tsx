@@ -6,7 +6,7 @@ import { useSignalIndex } from "../data/academyQuery";
 import { useAnomalyDataset } from "../data/anomalyQuery";
 import { Controls } from "../components/signal/Controls";
 import { MonthList, TimelineMonth } from "../components/signal/Timeline";
-import { catalog, matcher, number, type Month } from "../components/signal/model";
+import { catalog, matcher, monthName, number, type Month } from "../components/signal/model";
 
 const parsers = {
   depth: parseAsInteger.withDefault(1),
@@ -47,7 +47,8 @@ export function SignalPage() {
     (depth >= 2 && month.counts.slice(2, depth + 1).some(Boolean))), [index, matches, depth]);
   const months = useMemo(() => timeline.map(t => t.month), [timeline]);
   const visible = useVisibleMonths(months);
-  const range = visible.length > 1 ? `${visible.at(-1)?.month} – ${visible[0].month}` : visible[0]?.month ?? "";
+  const range = visible.length > 1 ? `${monthName(visible[visible.length - 1].month)} – ${monthName(visible[0].month)}`
+    : visible.length ? monthName(visible[0].month) : "";
   const counts = [0, 1, 2, 3].map(i => visible.reduce((sum, m) => sum + m.counts[i], 0));
   const empty = useMemo(() => <div className="space-x-4 wrap-anywhere">
     <p>{filter ? `Nothing at this depth for “${filter}”.` : "Nothing at this depth."}</p>
@@ -58,8 +59,8 @@ export function SignalPage() {
   return <div data-zoom className="mx-auto max-w-[1380px] touch-pan-x touch-pan-y px-5 sm:px-8">
     <header className="grid gap-3 py-8">
       <div className="anomaly-eyebrow">Signal{total ? ` · ${number(total)} changes · ${data.products.size} products · since ${index?.months.at(-1)?.month.slice(0, 4)}` : ""}</div>
-      <h1 className="anomaly-display text-4xl text-balance sm:text-[56px]">What changed that matters.</h1>
-      <p className="text-sm text-(--ink-secondary)">Every Anomaly launch, release and tease, sorted into four depths. Start with the highlights; go deeper when you want the detail.</p>
+      <h1 className="anomaly-display text-4xl text-balance sm:text-6xl">What changed.</h1>
+      <p className="text-sm text-(--ink-secondary)">From major launches to individual changes. Choose how much to see.</p>
     </header>
     <Controls depth={depth} change={change} filters={{ product, who, q }} update={update} data={data} counts={counts} range={range} />
     <div className="grid gap-4 py-8 lg:grid-cols-[168px_minmax(0,1fr)] lg:gap-8 xl:grid-cols-[168px_minmax(0,1fr)_280px]">

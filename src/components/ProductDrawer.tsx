@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { useNavigate } from "@tanstack/react-router";
+import { Link, useNavigate } from "@tanstack/react-router";
 import { Check, ChevronLeft, ChevronRight, Copy, Play, X } from "lucide-react";
 import { CinemaPlayer } from "./CinemaPlayer";
 import { ProductBrandTitle } from "./ProductBrandTitle";
@@ -146,12 +146,12 @@ export function ProductDrawer({
       >
         {/* Minimal sticky top bar with prev/next stepping */}
         <div className="sticky top-0 z-10 flex items-center justify-between gap-3 border-b border-white/[0.08] bg-[#060607]/95 px-5 py-3.5 backdrop-blur-md sm:px-6">
-          <div className="flex min-w-0 items-center gap-2.5 text-xs text-white/45">
+          <div className="flex min-w-0 items-center gap-2.5 text-xs text-white/60">
             <span className="anomaly-eyebrow truncate text-white/70">
               {renderedProduct.category}
             </span>
-            <span className="text-white/25">/</span>
-            <span className="font-mono-tech shrink-0 text-[11px] text-white/45">
+            <span className="text-white/60">/</span>
+            <span className="font-mono-tech shrink-0 text-[11px] text-white/60">
               {formatReleaseTag(renderedProduct.latestRelease) ||
                 formatShortDate(renderedProduct.pushedAt)}
             </span>
@@ -165,12 +165,12 @@ export function ProductDrawer({
                   onClick={() => onSelectSlug(prevProduct.slug)}
                   aria-label={`Previous: ${prevProduct.name}`}
                   title={`Previous (${prevProduct.name}) · ←`}
-                  className="flex h-7 w-7 cursor-pointer items-center justify-center text-white/45 transition-colors hover:bg-white/[0.06] hover:text-white"
+                  className="flex h-7 w-7 cursor-pointer items-center justify-center text-white/60 transition-colors hover:bg-white/[0.06] hover:text-white"
                 >
                   <ChevronLeft className="h-4 w-4" />
                 </button>
                 {currentIdx >= 0 && (
-                  <span className="hidden font-mono-tech text-[10px] text-white/35 sm:inline px-1">
+                  <span className="hidden font-mono-tech text-[10px] text-white/60 sm:inline px-1">
                     {String(currentIdx + 1).padStart(2, "0")}/
                     {String(allProducts.length).padStart(2, "0")}
                   </span>
@@ -180,7 +180,7 @@ export function ProductDrawer({
                   onClick={() => onSelectSlug(nextProduct.slug)}
                   aria-label={`Next: ${nextProduct.name}`}
                   title={`Next (${nextProduct.name}) · →`}
-                  className="flex h-7 w-7 cursor-pointer items-center justify-center text-white/45 transition-colors hover:bg-white/[0.06] hover:text-white"
+                  className="flex h-7 w-7 cursor-pointer items-center justify-center text-white/60 transition-colors hover:bg-white/[0.06] hover:text-white"
                 >
                   <ChevronRight className="h-4 w-4" />
                 </button>
@@ -190,6 +190,7 @@ export function ProductDrawer({
             <button
               type="button"
               onClick={handleCopyLink}
+              aria-label={copied ? "Copied" : "Share product link"}
               className="inline-flex cursor-pointer items-center gap-1.5 px-1.5 py-1 text-xs text-white/50 transition-colors hover:text-white"
             >
               {copied ? (
@@ -249,6 +250,11 @@ export function ProductDrawer({
               </div>
             )}
           </div>
+
+          <Link className="inline-flex min-h-11 items-center text-sm underline underline-offset-4"
+            to="/signal" search={{ product: renderedProduct.slug }}>
+            {renderedProduct.name} changes on Signal →
+          </Link>
 
           {/* Quiet inline facts (no KPI boxes) */}
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2 border-y border-white/[0.08] py-3.5 font-mono-tech text-xs text-white/55">
@@ -402,7 +408,7 @@ export function ProductDrawer({
           {/* Field notes */}
           {renderedProduct.highlights.length > 0 && (
             <div className="space-y-3 border-t border-white/[0.08] pt-6">
-              <h3 className="anomaly-eyebrow text-white/40">Field notes</h3>
+              <h3 className="anomaly-eyebrow text-white/60">Field notes</h3>
               <ul className="space-y-2.5 text-sm leading-relaxed text-white/75">
                 {renderedProduct.highlights.map((h) => (
                   <li key={h} className="flex items-start gap-3">
@@ -417,7 +423,7 @@ export function ProductDrawer({
           {/* Builders */}
           {renderedProduct.builders.length > 0 && (
             <div className="space-y-3 border-t border-white/[0.08] pt-6">
-              <h3 className="anomaly-eyebrow text-white/40">Builders</h3>
+              <h3 className="anomaly-eyebrow text-white/60">Builders</h3>
               <div className="divide-y divide-white/[0.07]">
                 {renderedProduct.builders.map((b) => {
                   const prof = builderMap.get(b.handle.toLowerCase());
@@ -448,13 +454,13 @@ export function ProductDrawer({
                           <div className="truncate text-sm text-white/90 group-hover:text-white">
                             {b.name}
                           </div>
-                          <div className="truncate font-mono-tech text-[11px] text-white/40">
+                          <div className="truncate font-mono-tech text-[11px] text-white/60">
                             @{b.handle}
                           </div>
                         </div>
                       </div>
                       {b.commits && (
-                        <span className="font-mono-tech shrink-0 text-[11px] text-white/40">
+                        <span className="font-mono-tech shrink-0 text-[11px] text-white/60">
                           {b.commits.toLocaleString()} commits
                         </span>
                       )}
@@ -468,7 +474,7 @@ export function ProductDrawer({
           {/* Related X Dispatches */}
           {relatedDispatches.length > 0 && (
             <div className="space-y-3 border-t border-white/[0.08] pt-6">
-              <h3 className="anomaly-eyebrow text-white/40">
+              <h3 className="anomaly-eyebrow text-white/60">
                 Dispatches ({relatedDispatches.length})
               </h3>
               <div className="divide-y divide-white/[0.07]">
@@ -480,7 +486,7 @@ export function ProductDrawer({
                     rel="noopener noreferrer"
                     className="block py-3.5 transition-colors hover:text-white"
                   >
-                    <div className="mb-1 flex items-center justify-between font-mono-tech text-[11px] text-white/40">
+                    <div className="mb-1 flex items-center justify-between font-mono-tech text-[11px] text-white/60">
                       <span>@{d.builderHandle}</span>
                       <span>{d.date}</span>
                     </div>

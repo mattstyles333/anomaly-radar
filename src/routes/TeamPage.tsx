@@ -30,7 +30,7 @@ function Activity({ stats }: { stats?: BuilderStats }) {
         )}
       </div>
       <svg width="120" height="24" role="img" aria-label="merged PRs, 26 weeks">
-        <polyline points={points.join(" ")} fill="none" stroke="currentColor" />
+        <polyline points={points.join(" ")} fill="none" stroke="currentColor" strokeWidth="1.5" />
         <circle cx="118" cy={y(weeks.at(-1) ?? 0)} r="2" fill="currentColor" />
       </svg>
     </div>
@@ -140,15 +140,15 @@ export function TeamPage({ dataset }: TeamPageProps) {
 
   return (
     <div className="animate-view-enter mx-auto max-w-[1380px] px-5 sm:px-8">
-      <section className="border-b border-white/[0.12] pt-12 pb-8">
-        <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+      <section className="border-b border-white/[0.12] py-8">
+        <div className="grid gap-3">
+          <div className="anomaly-eyebrow">Team · {humanBuilders.length} builders</div>
           <h1 className="anomaly-display text-balance text-4xl sm:text-6xl text-white">
-            The builders, ranked by what they ship.
+            Builders, ranked.
           </h1>
-          <div className="max-w-sm space-y-2 text-[13px] leading-relaxed text-white/48 md:text-right">
+          <div className="space-y-2 text-sm text-(--ink-secondary)">
             <p>
-              Ranked by a formula: merged pull requests in the last 90 days,
-              products they lead, and reach on X. The formula and every number are below.
+              Ranked by pull requests merged in 90 days, products led and followers on X.
             </p>
             {focusedBuilder && (
               <button
@@ -239,7 +239,7 @@ export function TeamPage({ dataset }: TeamPageProps) {
               <div className="space-y-4">
                 <div className="flex items-start justify-between gap-4">
                   <div className="flex items-center gap-4 min-w-0">
-                    <span className={`font-mono-tech w-[2ch] shrink-0 text-[28px] leading-none sm:text-[40px] ${stats && stats.rank <= 3 ? "text-(--ink)" : "text-(--ink-faint)"}`}>
+                    <span className={`font-mono-tech w-[2ch] shrink-0 text-[28px] leading-none sm:text-[40px] ${stats && stats.rank <= 3 ? "text-(--ink)" : "text-(--ink-secondary)"}`}>
                       {stats?.rank}
                     </span>
                     <img
@@ -259,7 +259,7 @@ export function TeamPage({ dataset }: TeamPageProps) {
                         href={b.xUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="font-mono-tech break-all text-xs text-white/45 transition-colors hover:text-white"
+                        className="font-mono-tech break-all text-xs text-(--ink-secondary) transition-colors hover:text-white"
                       >
                         @{b.handle}
                       </a>
@@ -267,7 +267,7 @@ export function TeamPage({ dataset }: TeamPageProps) {
                   </div>
 
                   {b.followers && (
-                    <span className="font-mono-tech text-[11px] text-white/35">
+                    <span className="font-mono-tech text-[11px] text-(--ink-secondary)">
                       {formatNumber(b.followers)}
                     </span>
                   )}
@@ -303,7 +303,7 @@ export function TeamPage({ dataset }: TeamPageProps) {
                             search: { builder: b.handle },
                           })
                         }
-                        className="cursor-pointer font-mono-tech text-[11px] text-white/40 transition-colors hover:text-white"
+                        className="cursor-pointer font-mono-tech text-[11px] text-(--ink-secondary) transition-colors hover:text-white"
                       >
                         +{b.productSlugs.length - 8} more
                       </button>
@@ -312,7 +312,7 @@ export function TeamPage({ dataset }: TeamPageProps) {
                 )}
               </div>
 
-              <div className="mt-6 flex flex-wrap items-center justify-between gap-2 border-t border-white/[0.06] pt-3.5 text-xs text-white/40">
+              <div className="mt-6 flex flex-wrap items-center justify-between gap-2 border-t border-white/[0.06] pt-3.5 text-xs text-(--ink-secondary)">
                 <div className="flex flex-wrap items-center gap-4">
                   {book && (
                     <Link to="/playbook/$handle" params={{ handle: book.handle }}
