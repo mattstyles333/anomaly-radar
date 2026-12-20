@@ -1,0 +1,70 @@
+{
+  "handle": "adamdotdev",
+  "name": "Adam Elmore",
+  "oneLine": "Elmore teaches the cloud from a web developer’s desk, from the first sign-in to a separate home for the live app.",
+  "principles": [
+    {
+      "id": "working-subset",
+      "claim": "Learn a cloud platform by picking the few services your kind of app needs out of hundreds.",
+      "quote": "You need an opinionated, pragmatic view of a vast platform that exists to serve an infinite number of use cases.",
+      "topic": "tools",
+      "whenThen": "When the catalogue feels endless, pick a familiar web framework, deploy one app and inspect the services it used.",
+      "sources": [
+        {
+          "url": "https://proaws.dev/",
+          "title": "ProAWS: Navigate the AWS Maze with Confidence",
+          "kind": "docs",
+          "date": null
+        },
+        {
+          "url": "https://proaws.dev/tutorials/basic-elements-of-aws~hk2qv",
+          "title": "Basic Elements of AWS",
+          "kind": "docs",
+          "date": null
+        }
+      ]
+    },
+    {
+      "id": "separate-accounts",
+      "claim": "Put the live app in its own cloud account so an experiment can’t ship there by mistake.",
+      "quote": "Use AWS Organizations to manage multiple AWS accounts and isolate production resources, preventing accidental deployments and saving headaches in the long run.",
+      "topic": "shipping",
+      "whenThen": "When setting up a project, give development and production separate accounts and a named sign-in profile for each.",
+      "sources": [
+        {
+          "url": "https://proaws.dev/tutorials/basic-elements-of-aws~hk2qv",
+          "title": "Basic Elements of AWS",
+          "kind": "docs",
+          "date": null
+        }
+      ]
+    },
+    {
+      "id": "sign-in",
+      "claim": "Use one sign-in to switch cloud accounts instead of keeping a permanent key for each on your laptop.",
+      "quote": "I don't want to make you feel bad, but if you still have AWS credentials living on your development machine, it's time to move to IAM Identity Center.",
+      "topic": "tools",
+      "whenThen": "When adding a cloud account, connect it to the team’s sign-in and choose it by profile from the command line.",
+      "sources": [
+        {
+          "url": "https://proaws.dev/tips/the-best-way-to-access-your-aws-accounts-g7692",
+          "title": "The best way to access your AWS accounts",
+          "kind": "talk",
+          "date": null
+        },
+        {
+          "url": "https://proaws.dev/tutorials/basic-elements-of-aws~hk2qv",
+          "title": "Basic Elements of AWS",
+          "kind": "docs",
+          "date": null
+        }
+      ]
+    }
+  ],
+  "antiPatterns": [
+    "Starting with a tour of every cloud service.",
+    "Leaving long-lived cloud keys on development machines."
+  ],
+  "tryThis": "Take one small web app. List the cloud services it actually uses, then check which account your development profile opens before you deploy.",
+  "updatedAt": "2026-12-20"
+}

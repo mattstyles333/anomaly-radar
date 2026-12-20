@@ -1,0 +1,57 @@
+{
+  "handle": "kitlangton",
+  "name": "Kit Langton",
+  "oneLine": "Langton gives every part of an app the same way to ask for what it needs, even in a rehearsal.",
+  "principles": [
+    {
+      "id": "one-shape",
+      "claim": "Give people and their AI helpers one repeatable way to put an app together.",
+      "quote": "The resulting uniformity is a useful property, both for us humans and our robot friends.",
+      "topic": "tools",
+      "whenThen": "When adding a service, describe what it offers separately from how it works, just like its neighbours.",
+      "sources": [
+        {
+          "url": "https://kitlangton.com/posts/effect-services/",
+          "title": "Effect and the Near Inexpressible Majesty of Layers",
+          "kind": "blog",
+          "date": "2026-01-29"
+        }
+      ]
+    },
+    {
+      "id": "missing-pieces",
+      "claim": "Make each part pass its list of unmet needs up the chain so a missing piece stops the build.",
+      "quote": "If your program type-checks, every lookup is guaranteed to succeed with the correct type.",
+      "topic": "quality",
+      "whenThen": "When a new feature needs a service, have the compiler track that need until something supplies it.",
+      "sources": [
+        {
+          "url": "https://kitlangton.com/posts/effect-services/",
+          "title": "Effect and the Near Inexpressible Majesty of Layers",
+          "kind": "blog",
+          "date": "2026-01-29"
+        }
+      ]
+    },
+    {
+      "id": "rehearsal",
+      "claim": "Make the stand-in for a service keep the same promises as the real thing.",
+      "quote": "Furthermore, it is trivial (and fun!) to design curated test implementations of our services, rather than artlessly slapping together brittle and ad hoc mocks.",
+      "topic": "quality",
+      "whenThen": "When rehearsing a failure, plug a substitute into the real service’s place and let the compiler check that it fits.",
+      "sources": [
+        {
+          "url": "https://kitlangton.com/posts/effect-services/",
+          "title": "Effect and the Near Inexpressible Majesty of Layers",
+          "kind": "blog",
+          "date": "2026-01-29"
+        }
+      ]
+    }
+  ],
+  "antiPatterns": [
+    "Replacing a service by guessing its file name in a test. A rename can silently leave the real service running."
+  ],
+  "tryThis": "Give a price calculator a choice of two discount services, one always on and one always off. Remove both and see whether the build tells you what’s missing.",
+  "updatedAt": "2026-12-20"
+}
